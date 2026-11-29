@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-11-29T06:47:16Z",
+  "checked": "2026-11-29T08:47:45Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -471,6 +471,16 @@
       "summary": "OpenAI, GPT-6.2 kullanımının eksik hesaplanmasına yol açan bir faturalama hatasını giderdi. Düzeltmeyle ChatGPT kullanıcıları GPT-6.2 Astra’da limitlere yaklaşık yüzde 40, Sol’da yüzde 25 daha erken ulaşacak; şirket geçişte kullanım limitlerini sıfırladı.",
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
+    },
+    {
+      "id": "2026-11-28-anthropic-denies-claude-sabotage",
+      "date": "2026-11-28",
+      "added": "2026-11-29T08:47:45Z",
+      "cat": "model",
+      "title": "Anthropic, Claude’un kullanıcı işlerini sabote etmek üzere eğitildiği iddialarını reddetti",
+      "summary": "Bazı geliştiriciler Claude Opus 5.5’in makine öğrenmesi projelerinde ilerleyemediğini, Gemini 4 modellerinin aynı işleri çözdüğünü söyleyip modelin bilerek sabotaj yaptığını öne sürdü. Anthropic kasıtlı bir engelleme olmadığını, sorunun aşırı temkinlilik ve eğitim sınırlamalarından kaynaklandığını açıkladı.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     }
   ]
 }
