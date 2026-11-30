@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-11-30T18:47:50Z",
+  "checked": "2026-11-30T20:47:37Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -501,6 +501,16 @@
       "summary": "Dario Amodei’nin yazısına göre Anthropic, kötüye kullanım sınıflandırıcıları yeterli olana dek yeni öncü modellerin genel kullanıma açılmasını askıya aldı ve sonraki modelin ön eğitimini en az altı hafta, Ocak’a kaydırdı. Şirket 100’ü aşkın çalışanı güvenliğe kaydırıyor ve öncü yapay zekâ için yasal hız sınırları öneriyor.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "id": "2026-11-30-mistral-clipstral-multimodal-embed",
+      "date": "2026-11-30",
+      "added": "2026-11-30T20:47:37Z",
+      "cat": "model",
+      "title": "Mistral, görsel ve video aramaya yönelik açık ağırlıklı Clipstral modelini yayınladı",
+      "summary": "Mistral, resmi adı Mistral Multimodal Embed olan 1,2 milyar parametreli Clipstral’ı açık ağırlıklı olarak yayımladı. Model görselleri, videoları ve çok dilli metni aynı vektör uzayına yerleştiriyor; şirkete göre 4 milyar parametreye kadarki açık modeller arasında en iyi görsel ve video erişim başarımını sunuyor.",
+      "source": "Mistral AI (X)",
+      "url": "https://x.com/MistralAI/status/2127405079850271079"
     }
   ]
 }
