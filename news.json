@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T16:48:00Z",
+  "checked": "2026-12-01T18:59:17Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -601,6 +601,26 @@
       "summary": "Amazon, re:Invent kapsamında Quick platformuna belge, tablo ve sunu düzenleyicileri ekledi. Ajanların içerik üretip düzenlediği, Office dosyalarını da açabilen uygulamalar Aralık’ta önizlemeye çıkıyor ve Microsoft 365 ile Google Workspace’e doğrudan rakip olarak konumlanıyor.",
       "source": "Amazon",
       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "id": "2026-12-01-amazon-ergo-open-weight",
+      "date": "2026-12-01",
+      "added": "2026-12-01T18:59:17Z",
+      "cat": "model",
+      "title": "Amazon, ilk açık ağırlıklı modeli Ergo’yu yayınladı",
+      "summary": "AWS, ajan tabanlı ve uzun soluklu kodlama işleri için tasarlanan 1,1 trilyon parametreli Ergo modelinin ağırlıklarını Hugging Face’te açtı. Bedrock’ta milyon girdi tokenı 1, çıktı tokenı 3 dolar; Amazon, ABD’li açık modeller arasında kodlama testlerinde ilk sırada olduğunu söylüyor. Model, yeni Trainium3SR sisteminde saniyede 2.200 tokena kadar üretebiliyor.",
+      "source": "GeekWire",
+      "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system"
+    },
+    {
+      "id": "2026-12-01-meta-muse-charm",
+      "date": "2026-12-01",
+      "added": "2026-12-01T18:59:17Z",
+      "cat": "model",
+      "title": "Meta, Muse ajanıyla çalışan 299 dolarlık cihaz Muse Charm’ı satışa çıkardı",
+      "summary": "Meta, yapay zekâ ajanı Muse’a bağlı, sesle kontrol edilen ve küçük ekranlı taşınabilir cihaz Muse Charm’ın ön siparişlerini ABD’de açtı; cihaz 3 Aralık’ta raflarda. Kurulumdan sonra telefona ihtiyaç duymadan not alma, hatırlatma, planlama ve alışveriş gibi işleri yapabiliyor; 5G bağlantısı ilk yıl ücretsiz.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
     }
   ]
 }
