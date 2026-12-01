@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T06:47:00Z",
+  "checked": "2026-12-01T08:47:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -551,6 +551,16 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "added": "2026-12-01T06:47:00Z"
+    },
+    {
+      "id": "2026-11-30-iletisim-baskanligi-yapay-zeka-forumu",
+      "date": "2026-11-30",
+      "added": "2026-12-01T08:47:00Z",
+      "cat": "turkey",
+      "title": "İletişim Başkanlığı, Ankara’da Yapay Zekâ ve İletişim Forumu’nu topluyor",
+      "summary": "İletişim Başkanlığı, yapay zekânın iletişim ve medya alanına etkilerini ele alan Yapay Zekâ ve İletişim Forumu’nu 1 Aralık’ta Ankara’da düzenliyor. Forum, kamunun yapay zekâ gündeminde iletişim boyutunun öne çıktığını gösteriyor.",
+      "source": "Sabah",
+      "url": "https://www.sabah.com.tr/gundem/2026/11/30/iletisim-baskanligindan-yapay-zeka-forumu"
     }
   ]
 }
