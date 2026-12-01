@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T04:47:00Z",
+  "checked": "2026-12-01T06:47:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -521,6 +521,36 @@
       "summary": "Anthropic, henüz yayınlanmamış bir Claude modelinin ürettiği dört matematik makalesini paylaştı. Çalışma, ML-KEM ve ML-DSA gibi standartların dayandığı yapılandırılmış kafeslere karşı kuramsal bir kuantum algoritması öneriyor; ancak saldırı çok büyük anahtar boyutlarında işe yaradığı için bugünkü standartlar güvenli kabul ediliyor.",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+    },
+    {
+      "id": "2026-11-30-claude-projects-beta-team-enterprise",
+      "date": "2026-11-30",
+      "cat": "model",
+      "title": "Claude Projects, işleri paralel iş parçacıklarına bölen yeni haliyle Team ve Enterprise’da",
+      "summary": "Anthropic, yeniden tasarlanan Claude Projects özelliğini Team ve Enterprise planlarında beta olarak açtı. Bir teklif dosyası yanıtlamak ya da kod taşımak gibi büyük bir iş verildiğinde Claude görevi parçalara ayırıp bunları aynı anda yürütüyor; bu da uzun kurumsal işlerin tek sohbette yönetilmesini kolaylaştırıyor.",
+      "source": "Claude",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "added": "2026-12-01T06:47:00Z"
+    },
+    {
+      "id": "2026-11-30-cursor-is-now-grok-build",
+      "date": "2026-11-30",
+      "cat": "model",
+      "title": "SpaceX, satın aldığı Cursor’ı Grok Build adıyla yeniden markaladı",
+      "summary": "SpaceX’in yapay zekâ birimi, yaklaşık 60 milyar dolara satın aldığı kod editörü Cursor’ın artık Grok Build adını taşıyacağını duyurdu. Yeniden yazılan ajan penceresiyle gelen değişiklik, şirketin kodlama araçlarını Grok markası altında topluyor; geliştiricilerin bazı ayarları 7 Aralık’tan önce güncellemesi gerekiyor.",
+      "source": "Grok",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "added": "2026-12-01T06:47:00Z"
+    },
+    {
+      "id": "2026-11-30-openai-superintelligence-limits",
+      "date": "2026-11-30",
+      "cat": "research",
+      "title": "OpenAI, süper zekânın ne kadar ileri gidebileceğine sınır konmasını önerdi",
+      "summary": "Sam Altman ve Greg Brockman, Anthropic’in yapay zekâ gelişimini yavaşlatma çağrısından saatler sonra, laboratuvarların süper zekâya üst sınır koyması gerektiğini savunan bir yazı yayımladı. Ancak öneride sınırın nerede olacağı, devletin rolü ya da nasıl denetleneceği belirtilmedi.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "added": "2026-12-01T06:47:00Z"
     }
   ]
 }
