@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T14:48:00Z",
+  "checked": "2026-12-01T16:48:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -591,6 +591,16 @@
       "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 81 ilde açılacak atölyelerle iki yıl içinde 5 milyon vatandaşa yapay zekâ eğitimi verilmesinin hedeflendiğini açıkladı. Kacır ayrıca 10 bin ileri düzey yapay zekâ uzmanı yetiştirme ve veri merkezlerine 10 milyar dolarlık yatırım hedeflerini paylaştı.",
       "source": "Sabah",
       "url": "https://sabah.com.tr/teknokulis/haberler/2026/12/01/bakan-kacir-acikladi-81-ilde-yapay-zeka-okuryazarligi-atolyeleri-kuruluyor-2-yilda-5-milyon-vatandasa-ulasilacak"
+    },
+    {
+      "id": "2026-12-01-aws-quick-docs-sheets-slides",
+      "date": "2026-12-01",
+      "added": "2026-12-01T16:48:00Z",
+      "cat": "model",
+      "title": "AWS, Quick asistanına yapay zekâ odaklı Docs, Sheets ve Slides uygulamalarını ekledi",
+      "summary": "Amazon, re:Invent kapsamında Quick platformuna belge, tablo ve sunu düzenleyicileri ekledi. Ajanların içerik üretip düzenlediği, Office dosyalarını da açabilen uygulamalar Aralık’ta önizlemeye çıkıyor ve Microsoft 365 ile Google Workspace’e doğrudan rakip olarak konumlanıyor.",
+      "source": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
     }
   ]
 }
