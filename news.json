@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T12:47:00Z",
+  "checked": "2026-12-01T14:48:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -571,6 +571,26 @@
       "summary": "NVIDIA, GTC Washington’da yeni açık ağırlıklı Nemotron 4 ailesini duyurdu; ailenin ilk üyesi Nemotron 4 Super, uzun soluklu kodlama ve kurumsal ajan işleri için 2027 başında gelecek. Şirket ayrıca robotik ve farklı sektörlere yönelik yeni açık modeller ile araçları da tanıttı.",
       "source": "NVIDIA",
       "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+    },
+    {
+      "id": "2026-12-01-aws-claude-on-premises-ai-factories",
+      "date": "2026-12-01",
+      "added": "2026-12-01T14:48:00Z",
+      "cat": "model",
+      "title": "AWS, Claude’u ilk kez müşterilerin kendi veri merkezlerine taşıyor",
+      "summary": "Amazon Web Services, AI Factories hizmetiyle Anthropic’in Claude modellerini müşterilerin kendi tesislerinde çalıştırmaya başlayacak. Claude’un buluta bağlı kalmadan şirket içi altyapıda sunulması ilk kez gerçekleşiyor; bu adım, verisini dışarı çıkaramayan kamu ve düzenlemeye tabi sektörler için önemli bir kapı açıyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "id": "2026-12-01-kacir-yapay-zeka-okuryazarligi-atolyeleri",
+      "date": "2026-12-01",
+      "added": "2026-12-01T14:48:00Z",
+      "cat": "turkey",
+      "title": "Bakan Kacır: 81 ilde yapay zekâ okuryazarlığı atölyeleri kurulacak",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 81 ilde açılacak atölyelerle iki yıl içinde 5 milyon vatandaşa yapay zekâ eğitimi verilmesinin hedeflendiğini açıkladı. Kacır ayrıca 10 bin ileri düzey yapay zekâ uzmanı yetiştirme ve veri merkezlerine 10 milyar dolarlık yatırım hedeflerini paylaştı.",
+      "source": "Sabah",
+      "url": "https://sabah.com.tr/teknokulis/haberler/2026/12/01/bakan-kacir-acikladi-81-ilde-yapay-zeka-okuryazarligi-atolyeleri-kuruluyor-2-yilda-5-milyon-vatandasa-ulasilacak"
     }
   ]
 }
