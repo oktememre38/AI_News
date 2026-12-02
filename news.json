@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-01T20:47:01Z",
+  "checked": "2026-12-02T04:46:59Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -621,6 +621,16 @@
       "summary": "Meta, yapay zekâ ajanı Muse’a bağlı, sesle kontrol edilen ve küçük ekranlı taşınabilir cihaz Muse Charm’ın ön siparişlerini ABD’de açtı; cihaz 3 Aralık’ta raflarda. Kurulumdan sonra telefona ihtiyaç duymadan not alma, hatırlatma, planlama ve alışveriş gibi işleri yapabiliyor; 5G bağlantısı ilk yıl ücretsiz.",
       "source": "MacRumors",
       "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
+    },
+    {
+      "id": "2026-12-01-claude-apple-watch-app",
+      "date": "2026-12-01",
+      "added": "2026-12-02T04:46:59Z",
+      "cat": "model",
+      "title": "Anthropic, Claude’un sesle kullanılan özel Apple Watch uygulamasını çıkardı",
+      "summary": "Claude artık Apple Watch’ta kendi uygulamasıyla çalışıyor ve sesli komutları destekliyor. Ücretsiz dahil tüm abonelik katmanlarında kullanılabiliyor; watchOS 26 ve güncel Claude iPhone uygulaması gerekiyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
     }
   ]
 }
