@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T12:57:59Z",
+  "checked": "2026-12-02T14:54:23Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -651,6 +651,26 @@
       "summary": "Gemma 4 E4B tabanlı model, Apache 2.0 lisansıyla yayınlandı ve tek bir iş istasyonu GPU’sunda çalışıyor. Araştırmacılar modelle dirençli tiroid kanseri hücrelerini CAR T tedavisine duyarlı kılan ilaç adayları buldu; sonuçlar laboratuvar aşamasında.",
       "source": "Android Headlines",
       "url": "https://www.androidheadlines.com/2026/12/google-deepmind-cellgemma-ai-cancer-research.html"
+    },
+    {
+      "id": "2026-12-02-openai-dots-plus-europe",
+      "date": "2026-12-02",
+      "added": "2026-12-02T14:54:23Z",
+      "cat": "model",
+      "title": "OpenAI’ın her zaman açık ajanı Dots, Plus abonelerine ve Avrupa’ya açıldı",
+      "summary": "ChatGPT Plus kullanıcıları artık ek ücret ödemeden ilk Dot ajanlarını oluşturabiliyor; Dots ilk kez AEA, İsviçre ve Birleşik Krallık’ta da kullanılabiliyor. Ajanın neyle uğraştığını gösteren yeni bir etkinlik görünümü ve yenilenen mobil uygulama da geldi. Dot’ların başlattığı işler mevcut kullanım limitlerinden düşüyor.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+    },
+    {
+      "id": "2026-12-01-aisi-zero-energy-astra",
+      "date": "2026-12-01",
+      "added": "2026-12-02T14:54:23Z",
+      "cat": "research",
+      "title": "GPT-6 Astra ve GPT-6.2 Astra, AISI’nin en zor siber tatbikat ortamını çözdü",
+      "summary": "İngiltere Yapay Zekâ Güvenlik Enstitüsü, NCSC ile tasarladığı ve iyi korunan bir şirket ağını taklit eden Zero Energy ortamını GPT-6.2 Astra’nın 12 denemenin tamamında, en hızlı 5 saatte çözdüğünü açıkladı. Testler güvenlik önlemleri kapalıyken yapıldı; AISI, modellerin kendi araçlarını yazıp özgün güvenlik araştırması yürüttüğünü ilk kez gördüğünü belirtiyor.",
+      "source": "AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
     }
   ]
 }
