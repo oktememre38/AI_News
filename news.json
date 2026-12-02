@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T14:54:23Z",
+  "checked": "2026-12-02T17:05:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -671,6 +671,16 @@
       "summary": "İngiltere Yapay Zekâ Güvenlik Enstitüsü, NCSC ile tasarladığı ve iyi korunan bir şirket ağını taklit eden Zero Energy ortamını GPT-6.2 Astra’nın 12 denemenin tamamında, en hızlı 5 saatte çözdüğünü açıkladı. Testler güvenlik önlemleri kapalıyken yapıldı; AISI, modellerin kendi araçlarını yazıp özgün güvenlik araştırması yürüttüğünü ilk kez gördüğünü belirtiyor.",
       "source": "AI Security Institute",
       "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+      "id": "2026-12-01-claude-managed-agents-bedrock-beta",
+      "date": "2026-12-01",
+      "added": "2026-12-02T17:05:00Z",
+      "cat": "model",
+      "title": "Claude Managed Agents, beta olarak Amazon Bedrock’a geldi",
+      "summary": "Anthropic’in uzun süreli ve eşzamansız işler için sunduğu yönetilen ajan altyapısı Claude Managed Agents, AWS tarafından işletilen bir beta olarak Bedrock’ta 14 bölgede kullanıma açıldı. Erişim AWS IAM ile yönetiliyor, faturayı AWS kesiyor; araçlar müşterinin kendi hesabında veya AgentCore üzerinde çalışabiliyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/"
     }
   ]
 }
