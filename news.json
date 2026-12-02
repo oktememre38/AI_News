@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T17:05:00Z",
+  "checked": "2026-12-02T18:48:48Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -681,6 +681,16 @@
       "summary": "Anthropic’in uzun süreli ve eşzamansız işler için sunduğu yönetilen ajan altyapısı Claude Managed Agents, AWS tarafından işletilen bir beta olarak Bedrock’ta 14 bölgede kullanıma açıldı. Erişim AWS IAM ile yönetiliyor, faturayı AWS kesiyor; araçlar müşterinin kendi hesabında veya AgentCore üzerinde çalışabiliyor.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/"
+    },
+    {
+      "id": "2026-12-02-gemini-4-live-translate",
+      "date": "2026-12-02",
+      "added": "2026-12-02T18:48:48Z",
+      "cat": "model",
+      "title": "Google, gerçek zamanlı ses modelleri Gemini 4 Live ve Gemini 4 Live Translate’i yayınladı",
+      "summary": "Gemini 4 Live, önceki sürüme göre üç kattan fazla hızlı yanıt veriyor; ayarlanabilir düşünme seviyesi ve kamera ya da ekran değişince kendiliğinden konuşabilen video desteği getiriyor. Live Translate 70’ten fazla dilde canlı çeviriyi iki saniyenin altında başlatıyor; modeller Gemini uygulaması, Translate, Meet ve Gemini API’de kullanıma açılıyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     }
   ]
 }
