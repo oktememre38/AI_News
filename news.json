@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T18:48:48Z",
+  "checked": "2026-12-02T20:59:00Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -691,6 +691,16 @@
       "summary": "Gemini 4 Live, önceki sürüme göre üç kattan fazla hızlı yanıt veriyor; ayarlanabilir düşünme seviyesi ve kamera ya da ekran değişince kendiliğinden konuşabilen video desteği getiriyor. Live Translate 70’ten fazla dilde canlı çeviriyi iki saniyenin altında başlatıyor; modeller Gemini uygulaması, Translate, Meet ve Gemini API’de kullanıma açılıyor.",
       "source": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "id": "2026-12-02-tubitak-bilge-public-dec-11",
+      "date": "2026-12-02",
+      "added": "2026-12-02T20:59:00Z",
+      "cat": "turkey",
+      "title": "TÜBİTAK’ın Türkçe dil modeli ailesi BİLGE 11 Aralık’ta herkese açılıyor",
+      "summary": "TÜBİTAK BİLGEM’in sıfırdan eğittiği BİLGE modelleri 11 Aralık’ta bilge.gov.tr üzerinden lisans onayıyla indirilebilecek. Ailede 1 ve 9 milyar parametreli temel modeller, 27 milyarlık talimat ve Türkçe-İngilizce çeviri modelleri ile bir anlamsal arama modeli var; kurumlar modelleri verilerini dışarı çıkarmadan yerelde çalıştırabilecek.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-yapay-zekasi-bilge-11-aralikta-halkin-hizmetine-sunulacak/4144961"
     }
   ]
 }
