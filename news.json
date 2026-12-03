@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T14:54:16Z",
+  "checked": "2026-12-03T16:48:18Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -751,6 +751,16 @@
       "summary": "Mistral AI, otomotiv mühendisliğinde çarpışma simülasyonlarını hızlandırmak için petabaytlarca simülasyon verisiyle eğitilen Crashtral’ı duyurdu. Şirket, modelin açık ağırlıklı sunulacağını ve üreticilerin kendi verileriyle ince ayar yapabileceğini, tasarım sürecini yaklaşık bir yıl kısaltabileceğini söylüyor.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+    },
+    {
+      "id": "2026-12-03-deepseek-open-weight-release-limits",
+      "date": "2026-12-03",
+      "added": "2026-12-03T16:48:18Z",
+      "cat": "research",
+      "title": "DeepSeek, en güçlü modellerinin ağırlıklarını açmayabileceği güvenlik politikasını yayımladı",
+      "summary": "DeepSeek, üç kademeli bir risk çerçevesi yayımladı: Siber saldırı, kimyasal-biyolojik tehdit, manipülasyon ya da kontrolden çıkma alanlarında öncü sistemlerle başa baş giden bir model, ancak belgelenmiş bir güvenlik payı gösterilirse indirmeye açılacak. Açık ağırlık hareketinin öncülerinden birinin bu adımı, Çin laboratuvarlarının yaklaşımında belirgin bir değişime işaret ediyor.",
+      "source": "Reuters",
+      "url": "https://wncy.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/"
     }
   ]
 }
