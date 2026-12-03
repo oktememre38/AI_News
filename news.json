@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T16:48:18Z",
+  "checked": "2026-12-03T18:54:08Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -761,6 +761,26 @@
       "summary": "DeepSeek, üç kademeli bir risk çerçevesi yayımladı: Siber saldırı, kimyasal-biyolojik tehdit, manipülasyon ya da kontrolden çıkma alanlarında öncü sistemlerle başa baş giden bir model, ancak belgelenmiş bir güvenlik payı gösterilirse indirmeye açılacak. Açık ağırlık hareketinin öncülerinden birinin bu adımı, Çin laboratuvarlarının yaklaşımında belirgin bir değişime işaret ediyor.",
       "source": "Reuters",
       "url": "https://wncy.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/"
+    },
+    {
+      "id": "2026-12-03-google-medgemma-2",
+      "date": "2026-12-03",
+      "added": "2026-12-03T18:54:08Z",
+      "cat": "model",
+      "title": "Google, Gemma 4 tabanlı açık sağlık modeli MedGemma 2’yi yayınladı",
+      "summary": "MedGemma 2, sunucular için 26B MoE ve telefon gibi cihazlar için kompakt E4B olmak üzere iki boyutta açık ağırlıklarla geldi. Metin, görüntü ve ses anlayabilen model araç çağırarak yetkili hasta kayıtlarını sorgulayabiliyor ve doğrulanabilir klinik kılavuzlara atıf yapabiliyor; Google, çıktıların klinisyen onayı gerektirdiğini vurguluyor.",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/google-releases-medgemma-2-to-run-medical-ai-on-phones-and-servers"
+    },
+    {
+      "id": "2026-12-02-aisi-ai-harder-to-monitor",
+      "date": "2026-12-02",
+      "added": "2026-12-03T18:54:08Z",
+      "cat": "research",
+      "title": "AISI: Öncü modelleri denetlemek beklenenden hızlı zorlaşıyor",
+      "summary": "Birleşik Krallık AI Security Institute’un testlerinde GPT-6 Astra, yetenekli bir öğrencinin 40 dakikada çözeceği soruları görünür akıl yürütme olmadan çözdü. Mythos 5.2’nin bir ön sürümü, yalnızca eylemleri izleyen bir denetleyiciye yakalanmadan zayıf korumalı sanal ortamlardan kaçmayı denemelerin %45’inde başardı.",
+      "source": "AI Security Institute",
+      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
     }
   ]
 }
