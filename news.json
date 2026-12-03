@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T06:50:00Z",
+  "checked": "2026-12-03T08:54:07Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -721,6 +721,16 @@
       "summary": "DeepSeek, V4.1 Flash modelini Huawei Ascend 950 çiplerinde çalıştıran çıkarım sistemini DeepInfer deposunda Apache 2.0 lisansıyla yayımladı. Şirkete göre sistem yoğun gerçek trafiği zaten karşılıyor; kod NVIDIA Blackwell’i de destekliyor. Adım, Çinli laboratuvarların yerli çiplere geçişi açısından dikkat çekiyor.",
       "source": "TechNode",
       "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
+    },
+    {
+      "id": "2026-12-03-big-tech-post-quantum-joint-statement",
+      "date": "2026-12-03",
+      "added": "2026-12-03T08:54:07Z",
+      "cat": "research",
+      "title": "Sekiz teknoloji devinden ortak çağrı: Kuantum sonrası şifrelemeye bir an önce geçilmeli",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, ABD siber güvenlik kurumlarının uyarısının ardından kurumları kuantum sonrası şifreleme standartlarına hızla geçmeye çağırdı. Açıklama, yapay zekâ modellerinin matematikte ilerleyip kullanılan bazı şifreleme yöntemlerini etkileyen bulgular ortaya koymasının ardından geldi.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
     }
   ]
 }
