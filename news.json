@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T12:53:59Z",
+  "checked": "2026-12-03T14:54:16Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -731,6 +731,26 @@
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle, ABD siber güvenlik kurumlarının uyarısının ardından kurumları kuantum sonrası şifreleme standartlarına hızla geçmeye çağırdı. Açıklama, yapay zekâ modellerinin matematikte ilerleyip kullanılan bazı şifreleme yöntemlerini etkileyen bulgular ortaya koymasının ardından geldi.",
       "source": "Fortune",
       "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+    },
+    {
+      "id": "2026-12-03-minimax-m4",
+      "date": "2026-12-03",
+      "added": "2026-12-03T14:54:16Z",
+      "cat": "model",
+      "title": "MiniMax, 3 trilyon parametreli amiral gemisi modeli M4’ü kullanıma açtı",
+      "summary": "MiniMax, uzun soluklu kodlama ve büyük kod tabanları için geliştirdiği 3 trilyon parametreli, 1 milyon token bağlamlı M4 modelini API’sine ve ücretli planlarına ekledi. Model açık ağırlıklı olarak tanımlansa da ağırlıklar henüz yayımlanmadı; fiyatı milyon token başına 0,80 dolar girdi ve 3,10 dolar çıktı.",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/"
+    },
+    {
+      "id": "2026-12-03-mistral-crashtral",
+      "date": "2026-12-03",
+      "added": "2026-12-03T14:54:16Z",
+      "cat": "model",
+      "title": "Mistral, araç çarpışma simülasyonu için ilk fizik modeli Crashtral’ı tanıttı",
+      "summary": "Mistral AI, otomotiv mühendisliğinde çarpışma simülasyonlarını hızlandırmak için petabaytlarca simülasyon verisiyle eğitilen Crashtral’ı duyurdu. Şirket, modelin açık ağırlıklı sunulacağını ve üreticilerin kendi verileriyle ince ayar yapabileceğini, tasarım sürecini yaklaşık bir yıl kısaltabileceğini söylüyor.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
     }
   ]
 }
