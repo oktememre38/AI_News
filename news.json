@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-02T20:59:00Z",
+  "checked": "2026-12-03T04:48:51Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -701,6 +701,26 @@
       "summary": "TÜBİTAK BİLGEM’in sıfırdan eğittiği BİLGE modelleri 11 Aralık’ta bilge.gov.tr üzerinden lisans onayıyla indirilebilecek. Ailede 1 ve 9 milyar parametreli temel modeller, 27 milyarlık talimat ve Türkçe-İngilizce çeviri modelleri ile bir anlamsal arama modeli var; kurumlar modelleri verilerini dışarı çıkarmadan yerelde çalıştırabilecek.",
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-yapay-zekasi-bilge-11-aralikta-halkin-hizmetine-sunulacak/4144961"
+    },
+    {
+      "id": "2026-12-02-gemini-tasks-free-190-countries",
+      "date": "2026-12-02",
+      "added": "2026-12-03T04:48:51Z",
+      "cat": "model",
+      "title": "Gemini Tasks, 190 ülke ve bölgede ücretsiz kullanıcılara açıldı",
+      "summary": "Google, arka planda iş yürüten ajan özelliği Tasks’ı altı ülkedeki denemenin ardından 190 ülke ve bölgedeki ücretsiz Gemini kullanıcılarına açıyor. Gelen kutusunu düzenleme, fiyat takibi ve kaynaklı araştırma raporu hazırlama gibi işler aynı anda en fazla 15 görev olarak çalışabiliyor; Avrupa bu genişlemenin dışında kaldı.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+    },
+    {
+      "id": "2026-12-02-deepseek-ascend-inference-code",
+      "date": "2026-12-02",
+      "added": "2026-12-03T04:48:51Z",
+      "cat": "model",
+      "title": "DeepSeek, Huawei Ascend çiplerinde kullandığı üretim çıkarım kodunu açtı",
+      "summary": "DeepSeek, V4.1 Flash modelini Huawei Ascend 950 çiplerinde çalıştıran çıkarım sistemini DeepInfer deposunda Apache 2.0 lisansıyla yayımladı. Şirkete göre sistem yoğun gerçek trafiği zaten karşılıyor; kod NVIDIA Blackwell’i de destekliyor. Adım, Çinli laboratuvarların yerli çiplere geçişi açısından dikkat çekiyor.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
     }
   ]
 }
