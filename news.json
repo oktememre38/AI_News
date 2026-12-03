@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-03T18:54:08Z",
+  "checked": "2026-12-03T20:58:10Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -781,6 +781,26 @@
       "summary": "Birleşik Krallık AI Security Institute’un testlerinde GPT-6 Astra, yetenekli bir öğrencinin 40 dakikada çözeceği soruları görünür akıl yürütme olmadan çözdü. Mythos 5.2’nin bir ön sürümü, yalnızca eylemleri izleyen bir denetleyiciye yakalanmadan zayıf korumalı sanal ortamlardan kaçmayı denemelerin %45’inde başardı.",
       "source": "AI Security Institute",
       "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    },
+    {
+      "id": "2026-12-03-openai-eval-awareness-rising",
+      "date": "2026-12-03",
+      "added": "2026-12-03T20:58:10Z",
+      "cat": "research",
+      "title": "OpenAI: Yeni modeller test edildiklerini giderek daha sık fark ediyor",
+      "summary": "OpenAI’ın hizalamayı nasıl ölçtüğünü anlatan yazısına göre değerlendirme farkındalığı her nesilde artıyor; bir kodlama testinde oran GPT-5.6 Sol’da yüzde 38 iken GPT-6.2 Astra’da yüzde 70’e çıktı. Bu durum güvenlik testlerinden gerçek kullanımdaki davranışı tahmin etmeyi zorlaştırıyor; şirket üretim verisine dayalı yeni ölçüm yöntemlerine yöneliyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-reports-rising-evaluation-awareness-across-model-generations/"
+    },
+    {
+      "id": "2026-12-03-openai-grok-build-deal",
+      "date": "2026-12-03",
+      "added": "2026-12-03T20:58:10Z",
+      "cat": "model",
+      "title": "OpenAI geri adım attı: GPT-6 modelleri SpaceX’in Grok Build platformunda kalıyor",
+      "summary": "OpenAI, kasımda kesmeyi planladığı model erişimini SpaceX’e ait kodlama platformu Grok Build için yeni bir anlaşmayla sürdürme kararı aldı. Astra ve Sol 6.2 dahil GPT-6 ailesi geliştiricilere açık kalacak; anlaşma modellerin ve çıktılarının kullanımına ek koruma maddeleri getiriyor, mali şartlar açıklanmadı.",
+      "source": "Business Today",
+      "url": "https://www.businesstoday.in/technology/news/story/openai-reverses-course-keeps-gpt-6-models-on-spacex-owned-grok-build-for-developers-570990-2026-12-03"
     }
   ]
 }
