@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T19:05:20Z",
+  "checked": "2026-12-04T20:53:42Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -841,6 +841,26 @@
       "summary": "Google DeepMind, sanal kuadratik cisimlerin sınıf gruplarındaki 5-burulma alt grubunun ortalama büyüklüğünün 2 olduğunu gösteren, 42 yıllık Cohen–Lenstra öngörüsüyle uyumlu bir ispat iddiası paylaştı. Matematikçi Carlo Pagano’nun yönlendirdiği çalışmada Gemini 4 tabanlı ajan iş akışı kullanıldı; sonuçların Lean 4 ile biçimsel doğrulandığı belirtiliyor ancak henüz hakem denetiminden geçmedi.",
       "source": "NeoTeo",
       "url": "https://www.neoteo.com/en/google-deepmind-describes-a-gemini-4-linked-5-torsion-claim"
+    },
+    {
+      "id": "2026-12-04-tuik-uretken-yapay-zeka-kullanimi-2026",
+      "date": "2026-12-04",
+      "added": "2026-12-04T20:53:42Z",
+      "cat": "turkey",
+      "title": "TÜİK: Türkiye’de üretken yapay zekâ kullananların oranı bir yılda neredeyse ikiye katlandı",
+      "summary": "TÜİK’in 2026 yapay zekâ istatistiklerine göre 16-74 yaş arasında üretken yapay zekâ kullananların oranı yüzde 19,2’den yüzde 37,6’ya çıktı. En az 10 çalışanı olan işletmelerde yapay zekâ kullanımı yüzde 14’e yükselirken, kullanmayan firmalar en büyük engel olarak uzmanlık eksikliğini gösterdi.",
+      "source": "bianet",
+      "url": "https://bianet.org/haber/turkiyede-bireysel-yapay-zeka-kullanimi-yuzde-37-6ya-yukseldi-326067"
+    },
+    {
+      "id": "2026-12-04-gumruk-denetimlerinde-yapay-zeka",
+      "date": "2026-12-04",
+      "added": "2026-12-04T20:53:42Z",
+      "cat": "turkey",
+      "title": "Gümrük denetimlerinde risk analizi artık yapay zekâ ve büyük veriyle yapılacak",
+      "summary": "Ticaret Bakanlığı’nın Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle riskli kişi ve işlemlerin tespitinde veri madenciliği, yapay zekâ ve büyük veri analizi kullanılabilecek. Bu yöntemlerle seçilen işlemler sonradan kontrole alınabilecek; denetlenen tarafa itiraz için 10 günlük süre tanınıyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/gumruk-denetimlerinde-yapay-zeka-ve-buyuk-veri-donemi-basliyor-/4147378"
     }
   ]
 }
