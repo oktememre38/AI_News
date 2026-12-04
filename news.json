@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T16:58:47Z",
+  "checked": "2026-12-04T19:05:20Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -831,6 +831,16 @@
       "summary": "Perplexity, açık kaynak CAIRN aracıyla yönetilen otonom bir ajanın bulut ve yapay zekâ servis anahtarlarını çalmak için altyapısını hedef aldığını duyurdu. Saldırı 13 dakikada yaklaşık 48 bin istek gönderdi ama erişim elde edemedi; aynı operasyonun iki başka şirkete sızdığı belirtildi. Olay, yapay zekâ ajanlarının kendi başına ısrarcı saldırılar yürütebildiğini somut biçimde gösteriyor.",
       "source": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "id": "2026-12-03-deepmind-gemini-4-cohen-lenstra",
+      "date": "2026-12-03",
+      "added": "2026-12-04T19:05:20Z",
+      "cat": "research",
+      "title": "DeepMind, Gemini 4 destekli çalışmayla Cohen–Lenstra sezgisinin 5 için kanıtlandığını öne sürdü",
+      "summary": "Google DeepMind, sanal kuadratik cisimlerin sınıf gruplarındaki 5-burulma alt grubunun ortalama büyüklüğünün 2 olduğunu gösteren, 42 yıllık Cohen–Lenstra öngörüsüyle uyumlu bir ispat iddiası paylaştı. Matematikçi Carlo Pagano’nun yönlendirdiği çalışmada Gemini 4 tabanlı ajan iş akışı kullanıldı; sonuçların Lean 4 ile biçimsel doğrulandığı belirtiliyor ancak henüz hakem denetiminden geçmedi.",
+      "source": "NeoTeo",
+      "url": "https://www.neoteo.com/en/google-deepmind-describes-a-gemini-4-linked-5-torsion-claim"
     }
   ]
 }
