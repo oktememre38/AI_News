@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T08:48:37Z",
+  "checked": "2026-12-04T10:59:01Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -811,6 +811,26 @@
       "summary": "Qwen ekibi, toplam 35 milyar parametreli ama her adımda yalnızca 3 milyarını çalıştıran çok kipli MoE modeli Qwen4-35B-A3B’yi Apache 2.0 lisansıyla açtı. 1 milyon token bağlamı destekleyen model, metin, görsel ve video girdisi alıyor; ekip, üç kat büyük Qwen3.8-Flash-Next ile denk performans iddia ediyor. Model yerel donanımda çalıştırılabiliyor.",
       "source": "Qwen (X)",
       "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+    },
+    {
+      "id": "2026-12-03-ai2-molmo-3",
+      "date": "2026-12-03",
+      "added": "2026-12-04T10:59:01Z",
+      "cat": "model",
+      "title": "Ai2, derinlik ve 3B konum anlayabilen açık görsel-dil modeli Molmo 3’ü yayınladı",
+      "summary": "Allen Yapay Zekâ Enstitüsü, 4B ve 8B boyutlarındaki Molmo 3 modellerini eğitim verisi ve koduyla birlikte açtı. Modeller nesnelere uzaklığı tahmin edebiliyor, 3B kutularla nesne konumlayabiliyor ve tek modelde işaretleme ile bölütlemeyi birleştiriyor. Ai2’nin kendi testlerinde birçok mekânsal görevde kapalı öncü modelleri geride bıraktığı bildiriliyor.",
+      "source": "Ai2 (Hugging Face)",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "id": "2026-12-03-perplexity-autonomous-ai-attacker",
+      "date": "2026-12-03",
+      "added": "2026-12-04T10:59:01Z",
+      "cat": "research",
+      "title": "Perplexity, iki hafta süren otonom yapay zekâ saldırısını püskürttüğünü açıkladı",
+      "summary": "Perplexity, açık kaynak CAIRN aracıyla yönetilen otonom bir ajanın bulut ve yapay zekâ servis anahtarlarını çalmak için altyapısını hedef aldığını duyurdu. Saldırı 13 dakikada yaklaşık 48 bin istek gönderdi ama erişim elde edemedi; aynı operasyonun iki başka şirkete sızdığı belirtildi. Olay, yapay zekâ ajanlarının kendi başına ısrarcı saldırılar yürütebildiğini somut biçimde gösteriyor.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
     }
   ]
 }
