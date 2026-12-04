@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T04:54:10Z",
+  "checked": "2026-12-04T06:48:40Z",
   "items": [
     {
       "id": "2026-11-04-chatgpt-images-2-6",
@@ -801,6 +801,16 @@
       "summary": "OpenAI, kasımda kesmeyi planladığı model erişimini SpaceX’e ait kodlama platformu Grok Build için yeni bir anlaşmayla sürdürme kararı aldı. Astra ve Sol 6.2 dahil GPT-6 ailesi geliştiricilere açık kalacak; anlaşma modellerin ve çıktılarının kullanımına ek koruma maddeleri getiriyor, mali şartlar açıklanmadı.",
       "source": "Business Today",
       "url": "https://www.businesstoday.in/technology/news/story/openai-reverses-course-keeps-gpt-6-models-on-spacex-owned-grok-build-for-developers-570990-2026-12-03"
+    },
+    {
+      "id": "2026-12-04-qwen4-35b-a3b-open-weights",
+      "date": "2026-12-04",
+      "added": "2026-12-04T06:48:40Z",
+      "cat": "model",
+      "title": "Alibaba, Qwen4 ailesinin ilk açık ağırlıklı modeli Qwen4-35B-A3B’yi yayınladı",
+      "summary": "Qwen ekibi, toplam 35 milyar parametreli ama her adımda yalnızca 3 milyarını çalıştıran çok kipli MoE modeli Qwen4-35B-A3B’yi Apache 2.0 lisansıyla açtı. 1 milyon token bağlamı destekleyen model, metin, görsel ve video girdisi alıyor; ekip, üç kat büyük Qwen3.8-Flash-Next ile denk performans iddia ediyor. Model yerel donanımda çalıştırılabiliyor.",
+      "source": "Qwen (X)",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
     }
   ]
 }
