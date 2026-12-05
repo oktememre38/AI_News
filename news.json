@@ -1,17 +1,7 @@
 {
   "schema": 1,
-  "checked": "2026-12-04T20:53:42Z",
+  "checked": "2026-12-05T04:53:58Z",
   "items": [
-    {
-      "id": "2026-11-04-chatgpt-images-2-6",
-      "date": "2026-11-04",
-      "added": "2026-11-05T13:39:11Z",
-      "cat": "model",
-      "title": "OpenAI, ChatGPT Images 2.6 ile hareketli GIF üretimini getirdi",
-      "summary": "ChatGPT'nin görsel aracı 2.6 sürümüyle animasyonlu GIF oluşturabiliyor ve kişi, evcil hayvan ya da karakter görsellerini tekrar kullanmak için referans olarak saklayabiliyor. API tarafında yaklaşık altı saniyede görsel üreten GPT-Image-2.6 Flare ile daha tutarlı düzenlemeler ve SVG dışa aktarımı sunan Sunburst modelleri duyuruldu.",
-      "source": "OpenAI",
-      "url": "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901"
-    },
     {
       "id": "2026-11-05-openai-948-linux-root-exploits",
       "date": "2026-11-05",
@@ -861,6 +851,16 @@
       "summary": "Ticaret Bakanlığı’nın Resmi Gazete’de yayımlanan yönetmelik değişikliğiyle riskli kişi ve işlemlerin tespitinde veri madenciliği, yapay zekâ ve büyük veri analizi kullanılabilecek. Bu yöntemlerle seçilen işlemler sonradan kontrole alınabilecek; denetlenen tarafa itiraz için 10 günlük süre tanınıyor.",
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/ekonomi/gumruk-denetimlerinde-yapay-zeka-ve-buyuk-veri-donemi-basliyor-/4147378"
+    },
+    {
+      "id": "2026-12-04-anthropic-capability-pacing-proposal",
+      "date": "2026-12-04",
+      "added": "2026-12-05T04:53:58Z",
+      "cat": "research",
+      "title": "Anthropic, öncü modellerin hızını yalnızca ön eğitim kaybıyla sınırlamaya karşı çıktı",
+      "summary": "Anthropic, ön eğitim kaybı eğrisini paylaşarak OpenAI’ın kayıp tabanlı sınır önerisine yanıt verdi. Jared Kaplan’a göre benzer kayıplı modeller arasında yetenek farkı büyüyebiliyor; şirket kaybın yanında erken yetenek testleri, eğitim sonrası ölçüm, denetimden kaçma testleri ve bağımsız değerlendiriciler öneriyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/"
     }
   ]
 }

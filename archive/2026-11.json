@@ -1,0 +1,12 @@
+[
+  {
+    "id": "2026-11-04-chatgpt-images-2-6",
+    "date": "2026-11-04",
+    "added": "2026-11-05T13:39:11Z",
+    "cat": "model",
+    "title": "OpenAI, ChatGPT Images 2.6 ile hareketli GIF üretimini getirdi",
+    "summary": "ChatGPT'nin görsel aracı 2.6 sürümüyle animasyonlu GIF oluşturabiliyor ve kişi, evcil hayvan ya da karakter görsellerini tekrar kullanmak için referans olarak saklayabiliyor. API tarafında yaklaşık altı saniyede görsel üreten GPT-Image-2.6 Flare ile daha tutarlı düzenlemeler ve SVG dışa aktarımı sunan Sunburst modelleri duyuruldu.",
+    "source": "OpenAI",
+    "url": "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901"
+  }
+]
