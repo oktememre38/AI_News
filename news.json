@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-05T16:54:12Z",
+  "checked": "2026-12-05T18:53:22Z",
   "items": [
     {
       "id": "2026-11-05-openai-948-linux-root-exploits",
@@ -871,6 +871,16 @@
       "summary": "Google, AI Pro ve AI Ultra abonelerinin Arama’daki Yapay Zekâ Modu’nda Gemini 4 Neon ve Gemini 4 Carbon modellerini seçebilmesini sağladı. Varsayılan model ekonomik Gemini 4 Hydrogen olarak kalıyor; model seçimi mobil ve masaüstünde “+” düğmesinden yapılıyor.",
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search"
+    },
+    {
+      "id": "2026-12-05-openai-smooth-4d-poincare-disproof",
+      "date": "2026-12-05",
+      "added": "2026-12-05T18:53:22Z",
+      "cat": "research",
+      "title": "OpenAI, dört boyutlu düzgün Poincaré sanısını çürüttüğünü öne süren altı makale yayımladı",
+      "summary": "OpenAI, matematik deposuna Khovanov homolojisi ve monopol yöntemleriyle egzotik 4-küreler bulunduğunu, dolayısıyla düzgün 4B Poincaré sanısının yanlış olduğunu savunan altı el yazması koydu. Sonuç henüz bağımsız topologlarca doğrulanmadı; yalnızca ana iddianın kısmi bir Lean formalizasyonu var. Doğrulanırsa topolojinin en eski açık sorularından biri yapay zekâ yardımıyla kapanmış olacak.",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
     }
   ]
 }
