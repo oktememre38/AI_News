@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-05T18:53:22Z",
+  "checked": "2026-12-05T20:55:58Z",
   "items": [
     {
       "id": "2026-11-05-openai-948-linux-root-exploits",
@@ -881,6 +881,16 @@
       "summary": "OpenAI, matematik deposuna Khovanov homolojisi ve monopol yöntemleriyle egzotik 4-küreler bulunduğunu, dolayısıyla düzgün 4B Poincaré sanısının yanlış olduğunu savunan altı el yazması koydu. Sonuç henüz bağımsız topologlarca doğrulanmadı; yalnızca ana iddianın kısmi bir Lean formalizasyonu var. Doğrulanırsa topolojinin en eski açık sorularından biri yapay zekâ yardımıyla kapanmış olacak.",
       "source": "OfficeChai",
       "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
+    },
+    {
+      "id": "2026-12-05-openai-anthropic-joint-cryptography-statement",
+      "date": "2026-12-05",
+      "added": "2026-12-05T20:55:58Z",
+      "cat": "research",
+      "title": "OpenAI ve Anthropic, kriptografide buldukları zayıflıklar için ortak açıklama yaptı",
+      "summary": "İki şirket, araştırmacılarının birbirinden bağımsız olarak internet şifrelemesinin matematiğinde zayıflıklar bulduğunu doğruladı; bunların acil bir tehdit olmadığını söyledi. Yöntemleri yayımlamayacaklarını, modellerine erişimi sıkılaştırdıklarını ve kuantum sonrası şifrelemeye geçişin hızlanmasını desteklediklerini açıkladılar.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
     }
   ]
 }
