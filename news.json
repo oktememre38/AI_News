@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-05T06:54:04Z",
+  "checked": "2026-12-05T08:59:16Z",
   "items": [
     {
       "id": "2026-11-05-openai-948-linux-root-exploits",
@@ -861,6 +861,16 @@
       "summary": "Anthropic, ön eğitim kaybı eğrisini paylaşarak OpenAI’ın kayıp tabanlı sınır önerisine yanıt verdi. Jared Kaplan’a göre benzer kayıplı modeller arasında yetenek farkı büyüyebiliyor; şirket kaybın yanında erken yetenek testleri, eğitim sonrası ölçüm, denetimden kaçma testleri ve bağımsız değerlendiriciler öneriyor.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/"
+    },
+    {
+      "id": "2026-12-04-gemini-4-neon-ai-mode-search",
+      "date": "2026-12-04",
+      "added": "2026-12-05T08:59:16Z",
+      "cat": "model",
+      "title": "Google Arama’nın Yapay Zekâ Modu’nda artık Gemini 4 Neon seçilebiliyor",
+      "summary": "Google, AI Pro ve AI Ultra abonelerinin Arama’daki Yapay Zekâ Modu’nda Gemini 4 Neon ve Gemini 4 Carbon modellerini seçebilmesini sağladı. Varsayılan model ekonomik Gemini 4 Hydrogen olarak kalıyor; model seçimi mobil ve masaüstünde “+” düğmesinden yapılıyor.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search"
     }
   ]
 }
