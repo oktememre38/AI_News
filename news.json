@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-06T12:47:32Z",
+  "checked": "2026-12-06T14:47:32Z",
   "items": [
     {
       "id": "2026-11-06-deepmind-rsa-1024-ai-agents",
@@ -811,6 +811,16 @@
       "summary": "Berkeley öncülüğündeki ekip, uzmanların doğruladığı 48 araştırma görevinden oluşan FantasticML ölçütünü yayımladı. Yedi öncü model ajan olarak denendi; en az biri 45 görevde insan rekorunu aştı, Claude Fable 5.2 tek başına 34’ünde başarılı oldu. Kazanan yöntemlerin çoğu ise bilinen tekniklerin birleşimi.",
       "source": "arXiv",
       "url": "https://arxiv.org/html/2612.03329v1"
+    },
+    {
+      "id": "2026-12-02-claude-invariant-subspace",
+      "date": "2026-12-02",
+      "added": "2026-12-06T14:47:32Z",
+      "cat": "research",
+      "title": "Anthropic: Claude, onlarca yıllık değişmez altuzay probleminin cevabının “hayır” olduğunu öne sürdü",
+      "summary": "Anthropic, dahili bir Claude modelinin ℓ² Hilbert uzayında yalnızca önemsiz kapalı değişmez altuzayları olan bir sınırlı operatör kurduğunu açıkladı. İspatın Lean 4 ile biçimsel doğrulaması yayımlandı; ancak makale hakem denetiminden geçmedi ve dışarıdan matematikçi onayı henüz yok.",
+      "source": "Mad Robot",
+      "url": "https://madrobot.blog/2026/12/02/claude-invariant-subspace-problem-counterexample/"
     }
   ]
 }
