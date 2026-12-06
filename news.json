@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-06T06:47:20Z",
+  "checked": "2026-12-06T08:46:30Z",
   "items": [
     {
       "id": "2026-11-06-deepmind-rsa-1024-ai-agents",
@@ -801,6 +801,16 @@
       "summary": "İki şirket, araştırmacılarının birbirinden bağımsız olarak internet şifrelemesinin matematiğinde zayıflıklar bulduğunu doğruladı; bunların acil bir tehdit olmadığını söyledi. Yöntemleri yayımlamayacaklarını, modellerine erişimi sıkılaştırdıklarını ve kuantum sonrası şifrelemeye geçişin hızlanmasını desteklediklerini açıkladılar.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+    },
+    {
+      "id": "2026-12-02-fantasticml-benchmark",
+      "date": "2026-12-02",
+      "added": "2026-12-06T08:46:30Z",
+      "cat": "research",
+      "title": "FantasticML: Yapay zekâ ajanları 48 ML araştırma görevinin 45’inde en iyi insan yöntemini geçti",
+      "summary": "Berkeley öncülüğündeki ekip, uzmanların doğruladığı 48 araştırma görevinden oluşan FantasticML ölçütünü yayımladı. Yedi öncü model ajan olarak denendi; en az biri 45 görevde insan rekorunu aştı, Claude Fable 5.2 tek başına 34’ünde başarılı oldu. Kazanan yöntemlerin çoğu ise bilinen tekniklerin birleşimi.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/html/2612.03329v1"
     }
   ]
 }
