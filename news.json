@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T16:54:00Z",
+  "checked": "2026-12-07T18:48:10Z",
   "items": [
+    {
+      "id": "2026-12-07-alibaba-happywan-video-model",
+      "date": "2026-12-07",
+      "added": "2026-12-07T18:48:10Z",
+      "cat": "model",
+      "title": "Alibaba, tek seferde 45 saniyelik video üreten HappyWan modelini yayınladı",
+      "summary": "HappyWan, tek üretimde 1080p’ye kadar sesli ve 45 saniyeye varan video oluşturuyor; 70 adede kadar görsel, video veya ses referansı alıyor ve mevcut videoyu düzenleyip uzatabiliyor. Model Alibaba Cloud API’lerinin yanı sıra Runway ve fal gibi platformlarda da kullanıma açıldı.",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/alibaba-s-happywan-hits-runway-generating-45-second-videos-in-one-pass"
+    },
     {
       "id": "2026-12-07-meta-muse-eu-launch",
       "date": "2026-12-07",
