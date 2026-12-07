@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T08:53:38Z",
+  "checked": "2026-12-07T10:48:55Z",
   "items": [
+    {
+      "id": "2026-12-07-amodei-global-ai-pause-china",
+      "date": "2026-12-07",
+      "added": "2026-12-07T10:48:55Z",
+      "cat": "research",
+      "title": "Amodei: Yapay zekâyı durdurma ancak Çin dahil küresel ve denetlenebilirse anlamlı",
+      "summary": "Anthropic CEO’su Dario Amodei, ne şirketinin ne de ABD sektörünün tek başına durmaması gerektiğini, Çin’i de kapsayan doğrulanabilir bir küresel duraklamayı ise desteklemeye değer bulduğunu yazdı. Bunun olasılığını çok düşük görüyor ve küresel bir yavaşlamayı daha gerçekçi buluyor.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security"
+    },
     {
       "id": "2026-12-07-fbi-ai-automated-intrusions-warning",
       "date": "2026-12-07",
