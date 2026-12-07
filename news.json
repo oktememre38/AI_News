@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T18:48:10Z",
+  "checked": "2026-12-07T20:53:51Z",
   "items": [
+    {
+      "id": "2026-12-07-cohere-transcribe-2",
+      "date": "2026-12-07",
+      "added": "2026-12-07T20:53:51Z",
+      "cat": "model",
+      "title": "Cohere, açık ağırlıklı konuşma tanıma modeli Transcribe 2’yi ve küçük Nano sürümünü yayınladı",
+      "summary": "2 milyar parametreli Transcribe 2, öncekine göre daha az hata yapıyor; kelime bazında zaman damgası ve otomatik dil algılama ekliyor. 450 milyon parametreli Nano sürümü tüketici cihazlarında çalışabiliyor. Modeller Apache 2.0 lisansıyla açık.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "id": "2026-12-06-ai2-dr-tulu-2",
+      "date": "2026-12-06",
+      "added": "2026-12-07T20:53:51Z",
+      "cat": "research",
+      "title": "Ai2, ucuz bir yapay internette eğittiği açık araştırma ajanı DR Tulu 2’yi yayınladı",
+      "summary": "4 milyar parametreli ajan, 17,52 dolara kurulan benzetilmiş bir arama ortamında eğitildi. Ai2’ye göre 10 testin 9’unda karşılaştırıldığı tüm açık araştırma ajanlarını geçti; bu, canlı web’e bağlı pahalı eğitime bir alternatif sunuyor.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+    },
     {
       "id": "2026-12-07-alibaba-happywan-video-model",
       "date": "2026-12-07",
