@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T12:48:57Z",
+  "checked": "2026-12-07T14:52:58Z",
   "items": [
+    {
+      "id": "2026-12-07-meta-muse-eu-launch",
+      "date": "2026-12-07",
+      "added": "2026-12-07T14:52:58Z",
+      "cat": "model",
+      "title": "Meta’nın kişisel ajanı Muse Avrupa Birliği’nde kullanıma açıldı",
+      "summary": "Meta, seyahat ayarlamak ve e-posta göndermek gibi işleri üstlenen Muse’u AB’de 18 yaş üstüne iOS, Android ve web’de sundu. Temel kullanım ücretsiz, yoğun kullanım için abonelik var; şirket sohbetlerin reklam sistemleriyle paylaşılmadığını söylüyor.",
+      "source": "MarketScreener",
+      "url": "https://www.marketscreener.com/news/meta-launches-muse-ai-agent-in-eu-ce7851d3dd8af326"
+    },
     {
       "id": "2026-12-07-amodei-global-ai-pause-china",
       "date": "2026-12-07",
