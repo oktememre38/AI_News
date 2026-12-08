@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T16:53:30Z",
+  "checked": "2026-12-08T18:48:34Z",
   "items": [
     {
       "id": "2026-12-08-aisi-ai-human-influence-review",
@@ -961,6 +961,36 @@
       "summary": "Anthropic, dahili bir Claude modelinin ℓ² Hilbert uzayında yalnızca önemsiz kapalı değişmez altuzayları olan bir sınırlı operatör kurduğunu açıkladı. İspatın Lean 4 ile biçimsel doğrulaması yayımlandı; ancak makale hakem denetiminden geçmedi ve dışarıdan matematikçi onayı henüz yok.",
       "source": "Mad Robot",
       "url": "https://madrobot.blog/2026/12/02/claude-invariant-subspace-problem-counterexample/"
+    },
+    {
+      "id": "2026-12-08-google-nano-banana-3",
+      "date": "2026-12-08",
+      "added": "2026-12-08T18:48:34Z",
+      "cat": "model",
+      "title": "Google, katmanlı düzenleme getiren görsel modeli Nano Banana 3’ü yayınladı",
+      "summary": "Yeni görsel üretim ve düzenleme modeli, resmi arka plan, nesne ve metin katmanlarına ayırabiliyor ve yalnızca seçilen öğeyi değiştirebiliyor. Gemini uygulaması, Flow, Google Pics ve Google Cloud’da dünya genelinde kullanıma sunuluyor.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced"
+    },
+    {
+      "id": "2026-12-08-anthropic-cryptanalysis-ban",
+      "date": "2026-12-08",
+      "added": "2026-12-08T18:48:34Z",
+      "cat": "model",
+      "title": "Anthropic, Claude’un yaygın şifreleme yöntemlerini kırmak için kullanılmasını yasakladı",
+      "summary": "Güncellenen kullanım politikası, yaygın kriptografiye karşı yeni saldırı yöntemleri geliştirmeyi yasaklıyor; ek güvenlik filtreleri Opus 5.5, Fable 5.2 ve Mythos 5.2’de devrede. Uygulamaya şifreleme eklemek veya koddaki hataları bulmak gibi rutin işler serbest, ancak bazı meşru araştırmalar da engellenebilir.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "id": "2026-12-08-microsoft-smith-ai-legal-limits",
+      "date": "2026-12-08",
+      "added": "2026-12-08T18:48:34Z",
+      "cat": "research",
+      "title": "Microsoft Başkanı, en tehlikeli yapay zekâ yetenekleri için yasal sınır istedi",
+      "summary": "Brad Smith, yapay zekânın kontrolden çıkmaya başladığı uyarısıyla tehlikeli yeteneklerin geliştirilmesine ve kullanımına yasal sınır konmasını önerdi. Bulut sağlayıcılarının işlem gücü alan müşterileri doğrulayıp kötüye kullanımı izlemesini de istiyor.",
+      "source": "News4JAX (AP)",
+      "url": "https://www.news4jax.com/business/2026/12/08/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/"
     }
   ]
 }
