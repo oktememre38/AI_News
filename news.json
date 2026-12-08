@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T18:48:34Z",
+  "checked": "2026-12-08T20:54:37Z",
   "items": [
+    {
+      "id": "2026-12-07-remote-labor-index-fable-5-2",
+      "date": "2026-12-07",
+      "added": "2026-12-08T20:54:37Z",
+      "cat": "research",
+      "title": "Uzaktan iş testinde sıçrama: Claude Fable 5.2 projelerin %41’ini tamamladı",
+      "summary": "Center for AI Safety ile Scale AI’ın gerçek serbest çalışan projelerinden oluşan Remote Labor Index ölçütünde Fable 5.2 %41,3’e ulaştı; ölçüt Ekim 2025’te başladığında en iyi sonuç %2,5’ti. Sonuçlar henüz hakem denetiminden geçmedi ve işverenlerin gerçek kullanımını değil model yeteneğini ölçüyor.",
+      "source": "Matrix News",
+      "url": "https://web.matrixnews.in/news/bvcabpc2oudww/anthropic-model-automates-41-3-percent-of-tasks-in-remote-work-test"
+    },
+    {
+      "id": "2026-12-07-gemini-4-api-prices-double",
+      "date": "2026-12-07",
+      "added": "2026-12-08T20:54:37Z",
+      "cat": "model",
+      "title": "Gemini 4 Carbon ve Argon’da indirim bitti, API fiyatı iki katına çıktı",
+      "summary": "Tanıtım indiriminin sona ermesiyle iki modelde milyon token başına girdi 4, çıktı 20 dolara yükseldi. Google 15 Aralık’tan itibaren Argon isteklerini Carbon’a yönlendirecek; Gemini 3.8 Flash’ın fiyatı da 1 Ocak 2027’de iki katına çıkacak.",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+    },
+    {
+      "id": "2026-12-08-meta-muse-ember-1-1",
+      "date": "2026-12-08",
+      "added": "2026-12-08T20:54:37Z",
+      "cat": "model",
+      "title": "Meta, küçük modeli Muse Ember 1.1’i daha düşük fiyatla yayınladı",
+      "summary": "Meta, kapalı ve yalnızca API üzerinden sunulan Muse Ember 1.1’i çıkardı; şirkete göre kodlama ve ajan testlerinde puanlar yükselirken görev başına maliyet yaklaşık yarıya iniyor. Model 15 Aralık’a kadar Meta API’sinde ücretsiz; sonrasında milyon token başına girdi 0,07, çıktı 0,35 dolar olacak.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half"
+    },
     {
       "id": "2026-12-08-aisi-ai-human-influence-review",
       "date": "2026-12-08",
