@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-07T20:53:51Z",
+  "checked": "2026-12-08T04:58:21Z",
   "items": [
+    {
+      "id": "2026-12-08-alpoge-claude-abc-claim",
+      "date": "2026-12-08",
+      "added": "2026-12-08T04:58:21Z",
+      "cat": "research",
+      "title": "Anthropic’li matematikçi, abc sanısını Claude yardımıyla ispatladığını öne sürdü",
+      "summary": "Levent Alpöge, adını açıklamadığı bir meslektaşıyla Claude’dan yoğun biçimde yararlanarak abc ve Vojta sanıları dahil bir dizi sayılar kuramı sonucuna ulaştığını duyurdu. Paylaşılan dosyalarda tam ispatlar değil yalnızca teorem ifadeleri var; iddia bağımsız olarak doğrulanmış değil.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs"
+    },
+    {
+      "id": "2026-12-07-meta-mini-frontier-lab",
+      "date": "2026-12-07",
+      "added": "2026-12-08T04:58:21Z",
+      "cat": "research",
+      "title": "Meta’nın yeni testi: Ajanlar model eğitme işlerinde uzman düzeyine nadiren ulaşıyor",
+      "summary": "Meta FAIR ve üniversite ortakları, ajanların dil modeli eğitimini otomatikleştirip otomatikleştiremediğini ölçen 29 görevlik açık kaynak Mini-Frontier-Lab testini yayınladı. En iyi sonucu veren Claude Fable 5.2 bile hedef düzeye denemelerin yalnızca yüzde 3,4’ünde erişebildi.",
+      "source": "Emergent",
+      "url": "https://emergent.sh/news/meta-fair-mini-frontier-lab-top-agent-clears"
+    },
     {
       "id": "2026-12-07-cohere-transcribe-2",
       "date": "2026-12-07",
