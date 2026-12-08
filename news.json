@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T10:48:41Z",
+  "checked": "2026-12-08T12:54:10Z",
   "items": [
+    {
+      "id": "2026-12-07-minimax-m4-cryptanalysis-limits",
+      "date": "2026-12-07",
+      "added": "2026-12-08T12:54:10Z",
+      "cat": "model",
+      "title": "MiniMax, şifre kırma kaygısıyla M4’e kısıtlama getirdi ve açık sürümü erteledi",
+      "summary": "MiniMax, modellerinin ileri kriptanaliz yeteneklerini yalnızca doğrulanmış araştırmacı ve kurumlara açacağını, M4’ün ağırlıklarının yayınlanmasını da ertelediğini bildirdi. Şirket, yapay zekânın dijital altyapıdaki açıkların bulunmasını hızlandırabileceğinden endişeli.",
+      "source": "ForkLog",
+      "url": "https://forklog.com/en/minimax-limits-ai-model-access-over-cryptography-concerns/"
+    },
     {
       "id": "2026-12-07-github-copilot-fusion-ga",
       "date": "2026-12-07",
