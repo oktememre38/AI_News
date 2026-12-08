@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T08:53:14Z",
+  "checked": "2026-12-08T10:48:41Z",
   "items": [
+    {
+      "id": "2026-12-07-github-copilot-fusion-ga",
+      "date": "2026-12-07",
+      "added": "2026-12-08T10:48:41Z",
+      "cat": "model",
+      "title": "GitHub Copilot Fusion tüm Copilot planlarında genel kullanıma açıldı",
+      "summary": "Fusion, ajanla kodlamada her adım için modeli, iş akışını ve düşünme düzeyini kendisi seçiyor; kullanıcı yalnızca üç çaba seviyesinden birini belirliyor. GitHub, en üst seviyenin bir bağımsız kodlama endeksinde, Claude Opus 5.5’li Claude Code’un görev başı maliyetinin yaklaşık üçte biriyle ilk sıraya çıktığını söylüyor.",
+      "source": "GitHub",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
     {
       "id": "2026-12-07-minimax-sparse-attention-2",
       "date": "2026-12-07",
