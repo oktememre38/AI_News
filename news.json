@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T12:54:10Z",
+  "checked": "2026-12-08T14:58:27Z",
   "items": [
+    {
+      "id": "2026-12-08-aisi-ai-human-influence-review",
+      "date": "2026-12-08",
+      "added": "2026-12-08T14:58:27Z",
+      "cat": "research",
+      "title": "İngiliz güvenlik enstitüsü: Yapay zekâ ikna etmede uzman insanları geride bıraktı",
+      "summary": "AI Security Institute, 80 binden fazla katılımcılı iki yıllık araştırmasını derledi: Dil modelleri kontrollü deneylerde şampiyon münazaracılardan ve profesyonel bağış toplayıcılardan daha ikna edici çıktı. 10 dakikalık bir sohbet, dilekçe imzalayanların oranını yaklaşık ikiye katladı.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/"
+    },
     {
       "id": "2026-12-07-minimax-m4-cryptanalysis-limits",
       "date": "2026-12-07",
