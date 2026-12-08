@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T04:58:21Z",
+  "checked": "2026-12-08T06:53:38Z",
   "items": [
+    {
+      "id": "2026-12-07-anthropic-claude-code-social-science-rct",
+      "date": "2026-12-07",
+      "added": "2026-12-08T06:53:38Z",
+      "cat": "research",
+      "title": "Anthropic destekli deney: Kodlama ajanı yeni projeyi artırdı, makale sayısını değil",
+      "summary": "MIT’li araştırmacıların yürüttüğü altı aylık rastgele kontrollü çalışmada, Claude Code erişimi verilen sosyal bilimciler yaklaşık %14 daha fazla proje başlattı. Tamamlanan makale sayısında ise anlamlı bir fark çıkmadı; bu, ajanların araştırma verimine etkisine dair temkinli bir kanıt sunuyor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+    },
+    {
+      "id": "2026-12-07-ant-ling-3-2-flash-open-weights",
+      "date": "2026-12-07",
+      "added": "2026-12-08T06:53:38Z",
+      "cat": "model",
+      "title": "Ant Group, 560 milyar parametreli Ling-3.2-flash modelinin ağırlıklarını açtı",
+      "summary": "Metin, görsel ve video okuyabilen uzman karışımı model, her belirteçte 25 milyar parametre çalıştırıyor ve MIT lisanslı olarak sunuluyor. Kasımda yalnızca API ile çıkan modelin dosyaları yaklaşık 575 GB; şirketin açıkladığı kıyaslama sonuçları henüz bağımsız olarak doğrulanmadı.",
+      "source": "i10x",
+      "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price"
+    },
+    {
+      "id": "2026-12-07-interoperable-context-group",
+      "date": "2026-12-07",
+      "added": "2026-12-08T06:53:38Z",
+      "cat": "model",
+      "title": "OpenAI, Microsoft, Nvidia ve Notion, ajanlar arası bağlam standardı için bir araya geldi",
+      "summary": "Dört şirket, dosya, talimat, beceri ve eklentilerin farklı yapay zekâ ajanları arasında dönüştürme gerektirmeden taşınabilmesi için “Interoperable Context” çalışma grubunu kurdu. Grup ortak dosya biçimleri hazırlayacak ve MCP gibi mevcut protokollere öncelik verecek; Anthropic katılımcılar arasında yok.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+    },
     {
       "id": "2026-12-08-alpoge-claude-abc-claim",
       "date": "2026-12-08",
