@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-08T06:53:38Z",
+  "checked": "2026-12-08T08:53:14Z",
   "items": [
+    {
+      "id": "2026-12-07-minimax-sparse-attention-2",
+      "date": "2026-12-07",
+      "added": "2026-12-08T08:53:14Z",
+      "cat": "research",
+      "title": "MiniMax, M4’ün uzun bağlamı hızlandıran seyrek dikkat yöntemi MSA2’yi anlattı",
+      "summary": "Makaleye göre donanım sınırları gözetilerek tasarlanan yöntem, belirteç başına KV önbelleğini M3’e kıyasla dörtte bire indiriyor ve önceki tasarıma göre FP8 çözümlemede 8 kata kadar işlem hızı sağlıyor. Bu, uzun bağlamlı modelleri çalıştırma maliyetini düşürebilir; rakamlar şirketin kendi ölçümleri.",
+      "source": "Emergent",
+      "url": "https://emergent.sh/news/minimax-msa2-paper-claims-4-48x-fp8-prefill"
+    },
     {
       "id": "2026-12-07-anthropic-claude-code-social-science-rct",
       "date": "2026-12-07",
