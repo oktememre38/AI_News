@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T16:46:35Z",
+  "checked": "2026-12-09T18:46:36Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1041,6 +1041,16 @@
       "summary": "Gemini ajanı Gmail, Chat, Docs, Sheets ve Slides içinde hedef verildiğinde işleri bulutta yürütüyor; kullanıcılar komutla özel “mini” ajanlar oluşturabiliyor. Ajan Google modellerinin yanı sıra Claude ve OpenAI modellerini de kullanabiliyor; kurulum önce Business planlarında başlıyor.",
       "source": "9to5Google",
       "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    },
+    {
+      "id": "2026-12-09-meta-muse-messenger",
+      "date": "2026-12-09",
+      "added": "2026-12-09T18:46:36Z",
+      "cat": "model",
+      "title": "Meta, Muse ajanını Messenger ve Facebook sohbetlerine getirdi",
+      "summary": "Meta, kişisel yapay zekâ ajanı Muse’u Messenger uygulamasında ve Facebook’ta kullanıma açtı. Muse daha önce Instagram mesajlarına ve WhatsApp’a gelmişti; Meta 10 milyondan fazla kullanıcıya ulaştığını, en çok alışveriş için kullanıldığını söylüyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
     }
   ]
 }
