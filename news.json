@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T10:47:26Z",
+  "checked": "2026-12-09T12:52:38Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1021,6 +1021,16 @@
       "summary": "Brad Smith, yapay zekânın kontrolden çıkmaya başladığı uyarısıyla tehlikeli yeteneklerin geliştirilmesine ve kullanımına yasal sınır konmasını önerdi. Bulut sağlayıcılarının işlem gücü alan müşterileri doğrulayıp kötüye kullanımı izlemesini de istiyor.",
       "source": "News4JAX (AP)",
       "url": "https://www.news4jax.com/business/2026/12/08/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/"
+    },
+    {
+      "id": "2026-12-08-claude-dwarf-planet-candidate",
+      "date": "2026-12-08",
+      "added": "2026-12-09T12:52:38Z",
+      "cat": "research",
+      "title": "Claude, halka açık teleskop verilerinde cüce gezegen adayı buldu",
+      "summary": "Anthropic, bir gökbilimcinin Claude ile arşiv görüntülerini tarayarak Neptün ötesinde 700–900 km çapında parlak bir cüce gezegen adayı bulduğunu duyurdu. Claude, görüntüleri kaydırıp üst üste bindiren bir yazılım yazdı ve nesne birden çok teleskop verisinde doğrulandı.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
     }
   ]
 }
