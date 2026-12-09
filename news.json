@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T12:52:38Z",
+  "checked": "2026-12-09T14:47:12Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1031,6 +1031,16 @@
       "summary": "Anthropic, bir gökbilimcinin Claude ile arşiv görüntülerini tarayarak Neptün ötesinde 700–900 km çapında parlak bir cüce gezegen adayı bulduğunu duyurdu. Claude, görüntüleri kaydırıp üst üste bindiren bir yazılım yazdı ve nesne birden çok teleskop verisinde doğrulandı.",
       "source": "Anthropic",
       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "id": "2026-12-09-gemini-agent-workspace",
+      "date": "2026-12-09",
+      "added": "2026-12-09T14:47:12Z",
+      "cat": "model",
+      "title": "Google, Gemini ajanını ve “minis” özelliğini Workspace’te küresel olarak açtı",
+      "summary": "Gemini ajanı Gmail, Chat, Docs, Sheets ve Slides içinde hedef verildiğinde işleri bulutta yürütüyor; kullanıcılar komutla özel “mini” ajanlar oluşturabiliyor. Ajan Google modellerinin yanı sıra Claude ve OpenAI modellerini de kullanabiliyor; kurulum önce Business planlarında başlıyor.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
     }
   ]
 }
