@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-09T18:46:36Z",
+  "checked": "2026-12-09T20:46:34Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1051,6 +1051,26 @@
       "summary": "Meta, kişisel yapay zekâ ajanı Muse’u Messenger uygulamasında ve Facebook’ta kullanıma açtı. Muse daha önce Instagram mesajlarına ve WhatsApp’a gelmişti; Meta 10 milyondan fazla kullanıcıya ulaştığını, en çok alışveriş için kullanıldığını söylüyor.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+      "id": "2026-12-09-claude-explore-page",
+      "date": "2026-12-09",
+      "added": "2026-12-09T20:46:34Z",
+      "cat": "model",
+      "title": "Claude’a “Explore” sayfası geldi: Ekipler Claude ile yaptıkları araçları paylaşabiliyor",
+      "summary": "Anthropic, kullanıcıların Claude ile ürettiği panoları, hesaplayıcıları ve takip araçlarını bulup kendi kopyasını yapabildiği Explore sayfasını beta olarak açtı. Team ve Enterprise şirketleri kendi Explore sayfasını alıyor, herkese açık sayfa ise seçilmiş işleri gösteriyor. Web ve masaüstünde kullanılabiliyor; herkese açık sayfa AB ve Birleşik Krallık’ta yok.",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+    },
+    {
+      "id": "2026-12-09-aisi-kimi-k31-pro-cyber",
+      "date": "2026-12-09",
+      "added": "2026-12-09T20:46:34Z",
+      "cat": "research",
+      "title": "İngiliz AISI: Açık ağırlıklı Kimi K3.1 Pro siber testlerde Claude Mythos 5 ile başa baş",
+      "summary": "UK AI Security Institute’un yeni simüle şirket ağlarında Kimi K3.1 Pro, Mythos 5 ile benzer sonuç verdi ve hiçbir siber görevi reddetmedi. Başarılı bir saldırının maliyeti yaklaşık 42 dolar çıktı; en zor ağı hiçbir model aşamadı. Kurum, en iyi açık modellerin kapalı modellerin 4–7 ay gerisinde kaldığını belirtiyor.",
+      "source": "The Record",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi"
     }
   ]
 }
