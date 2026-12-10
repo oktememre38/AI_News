@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T16:58:43Z",
+  "checked": "2026-12-10T18:48:11Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1141,6 +1141,16 @@
       "summary": "ABD Ulusal Standartlar ve Teknoloji Enstitüsü, kurumların yapay zekâ risklerini yönetmek için kullandığı çerçeveyi “Süper Zekâ Risk Yönetim Çerçevesi 2.0” adıyla yeniledi. Taslak, Beyaz Saray’ın Yapay Zekâ Eylem Planı’na yanıt olarak hazırlandı; görüşler 8 Şubat 2027’ye kadar toplanacak, 15 Aralık’ta tanıtım semineri yapılacak.",
       "source": "NIST",
       "url": "https://www.nist.gov/super-intelligence/nist-information-technology-laboratory-itl-si-program"
+    },
+    {
+      "id": "2026-12-10-gemini-transcribe-1",
+      "date": "2026-12-10",
+      "added": "2026-12-10T18:48:11Z",
+      "cat": "model",
+      "title": "Google, yeni konuşmadan metne modelleri Gemini Transcribe 1 ve Transcribe Live 1’i yayınladı",
+      "summary": "Google’ın iki yeni modeli canlı görüşmeler ile 8 saate kadar kayıtları daha doğru yazıya döküyor; canlı sürüm 88, toplu sürüm 93 dili destekliyor. Modeller Gemini API, AI Studio, Gemini uygulaması ve YouTube altyazılarında kullanıma açıldı; Gemini 3.5 Transcribe’ın yerini alıyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
     }
   ]
 }
