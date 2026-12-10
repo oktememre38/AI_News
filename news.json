@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T10:53:45Z",
+  "checked": "2026-12-10T12:48:28Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1121,6 +1121,16 @@
       "summary": "Anthropic, Messages API’de asenkron araç desteğini kullanıma açtı; uygulama uzun süren bir araç çağrısını “çalışıyor” durumuyla hemen yanıtlayabiliyor, sonuç hazır olunca gönderiyor. Claude bu sürede başka işlere devam edebiliyor. Aynı özellik Claude Managed Agents’ta beta olarak sunuldu; uzun soluklu ajan iş akışlarını hızlandırması bekleniyor.",
       "source": "Anthropic",
       "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
+    {
+      "id": "2026-12-10-google-samsung-gemini-eyewear-on-sale",
+      "date": "2026-12-10",
+      "added": "2026-12-10T12:48:28Z",
+      "cat": "model",
+      "title": "Google ve Samsung’un Gemini destekli akıllı gözlükleri ABD’de satışa çıktı",
+      "summary": "Samsung üretimi, Warby Parker ve Gentle Monster tasarımlı Android XR gözlükleri bir aylık ön siparişin ardından 395 dolardan başlayan fiyatla ABD’de satışa sunuldu. Gözlükler “Hey Gemini” ile sesli yardım, 70’ten fazla dilde anlık çeviri ve 12 MP kamera sunuyor; Güney Kore’de ilk ön sipariş stokları tükendi.",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/"
     }
   ]
 }
