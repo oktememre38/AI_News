@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T18:48:11Z",
+  "checked": "2026-12-10T20:58:42Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1151,6 +1151,16 @@
       "summary": "Google’ın iki yeni modeli canlı görüşmeler ile 8 saate kadar kayıtları daha doğru yazıya döküyor; canlı sürüm 88, toplu sürüm 93 dili destekliyor. Modeller Gemini API, AI Studio, Gemini uygulaması ve YouTube altyazılarında kullanıma açıldı; Gemini 3.5 Transcribe’ın yerini alıyor.",
       "source": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "2026-12-10-claude-duet-out-of-preview",
+      "date": "2026-12-10",
+      "added": "2026-12-10T20:58:42Z",
+      "cat": "model",
+      "title": "Claude Duet önizlemeden çıktı: Bekleme listesi kalktı, 150’den fazla ülkede kullanımda",
+      "summary": "Anthropic’in e-posta, takvim ve belgeleri izleyip kendi bulut bilgisayarında işleri kendiliğinden yürüten ajanı Claude Duet, Pro, Max, Ultra ve Team planlarında bekleme listesi olmadan açıldı. Varsayılan model Opus 5.5; ajan artık daha az onay istiyor, Claude Code oturumlarıyla birlikte çalışabiliyor. AB, İngiltere ve İsviçre sırada.",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
     }
   ]
 }
