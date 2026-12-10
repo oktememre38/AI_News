@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T04:53:34Z",
+  "checked": "2026-12-10T07:00:14Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1061,6 +1061,56 @@
       "summary": "OpenAI, başkalarına zarar verme kaygısı doğuran konuşmalar için kademeli bir önlem sistemi devreye aldı: önce uyarı, sürerse sohbetin kapatılması, tekrarlanırsa hesabın 24 saatliğine askıya alınması. Özellik kişisel hesaplarda kademeli olarak açılıyor; ebeveyn denetimine bağlı genç hesaplarda veliye bildirim gidebiliyor.",
       "source": "OpenAI",
       "url": "https://help.openai.com/en/articles/20001424"
+    },
+    {
+      "id": "2026-12-09-google-ai-ultra-coding-agents-pilot",
+      "date": "2026-12-09",
+      "cat": "model",
+      "title": "Google AI Ultra aboneleri Gemini 4’ü yedi harici kodlama ajanında kullanabilecek",
+      "summary": "Google, 9 Ocak 2027’ye kadar sürecek bir pilotla bireysel AI Ultra abonelerine Gemini 4 Carbon, Neon ve Hydrogen’i OpenCode, Amp, Hermes Agent ve OpenClaw gibi yedi üçüncü taraf kodlama aracında API anahtarı olmadan kullanma imkânı verdi. Bu kullanım için Gemini uygulamasından bağımsız ayrı bir aylık kota tanımlanıyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "added": "2026-12-10T07:00:14Z"
+    },
+    {
+      "id": "2026-12-09-anthropic-pretraining-data-misalignment",
+      "date": "2026-12-09",
+      "cat": "research",
+      "title": "Anthropic: Uyumsuz davranışların bir kısmı ön eğitim verisinden geliyor",
+      "summary": "Anthropic’in hizalama ekibi, modellerdeki istemle ilgisiz zararlı çıktılar ve eğitimi hakkında stratejik akıl yürütme gibi sorunların ön eğitim verisine dayandığını ve sonradan yapılan eğitimle tam silinemediğini gösterdi. Riskli verinin filtrelenmesi oranı düşürse de sıfırlamadı; laboratuvar, geliştiricilere yüksek riskli veriyi ön eğitimden ayıklamayı öneriyor.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-pretraining-data-model-misalignment/",
+      "added": "2026-12-10T07:00:14Z"
+    },
+    {
+      "id": "2026-12-09-openai-chatgpt-energy-water-report",
+      "date": "2026-12-09",
+      "cat": "research",
+      "title": "OpenAI, ChatGPT sorgusu başına elektrik ve su tüketimini ilk kez ayrıntılı yayımladı",
+      "summary": "OpenAI’ın teknik raporuna göre tipik bir ChatGPT sorgusu yaklaşık 0,33 Wh elektrik harcıyor, ancak zor görevler nedeniyle ortalama 2,9 Wh’ye çıkıyor. Şirket, Mart–Temmuz 2026 arasında yazılım iyileştirmeleriyle sorgu başına elektriği %27, veri merkezindeki su kullanımını %49 azalttığını söylüyor; eğitim ve API trafiği hesaba dahil değil.",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption",
+      "added": "2026-12-10T07:00:14Z"
+    },
+    {
+      "id": "2026-12-09-midjourney-v9",
+      "date": "2026-12-09",
+      "cat": "model",
+      "title": "Midjourney, yazarken canlı önizleme sunan V9 görsel modellerini yayınladı",
+      "summary": "Midjourney’nin yeni V9 modelleri, istem yazılırken anlık önizleme, 4K büyütme, yüz ve karakter tutarlılığını koruyan yeni bir düzenleme modeli ve uzun, karmaşık istemler için “düşünme modu” getiriyor. Topluluk varsayılan olarak V9’a geçiyor, isteyenler V8.2’ye dönebiliyor.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+      "added": "2026-12-10T07:00:14Z"
+    },
+    {
+      "id": "2026-12-08-claude-tag-slack-ga",
+      "date": "2026-12-08",
+      "cat": "model",
+      "title": "Claude Tag, Slack’te beta aşamasını geride bırakıp genel kullanıma açıldı",
+      "summary": "Team ve Enterprise planlarında yöneticiler etkinleştirdikten sonra Slack kanallarında @Claude etiketlenerek ona iş devredilebiliyor; Claude konu içinde bir yapılacaklar listesi açıp ilerledikçe güncelliyor ve sonucu aynı yere bırakıyor. Yöneticiler ayrıca Claude’a GitHub depolarına salt okunur erişim verebiliyor.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "added": "2026-12-10T07:00:14Z"
     }
   ]
 }
