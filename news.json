@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T07:00:14Z",
+  "checked": "2026-12-10T10:53:45Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1111,6 +1111,16 @@
       "source": "Anthropic",
       "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
       "added": "2026-12-10T07:00:14Z"
+    },
+    {
+      "id": "2026-12-09-claude-async-tools",
+      "date": "2026-12-09",
+      "added": "2026-12-10T10:53:45Z",
+      "cat": "model",
+      "title": "Claude API’ye asenkron araçlar geldi: Yavaş araç çalışırken Claude işe devam ediyor",
+      "summary": "Anthropic, Messages API’de asenkron araç desteğini kullanıma açtı; uygulama uzun süren bir araç çağrısını “çalışıyor” durumuyla hemen yanıtlayabiliyor, sonuç hazır olunca gönderiyor. Claude bu sürede başka işlere devam edebiliyor. Aynı özellik Claude Managed Agents’ta beta olarak sunuldu; uzun soluklu ajan iş akışlarını hızlandırması bekleniyor.",
+      "source": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
     }
   ]
 }
