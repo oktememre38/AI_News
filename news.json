@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T12:48:28Z",
+  "checked": "2026-12-10T14:59:40Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1131,6 +1131,16 @@
       "summary": "Samsung üretimi, Warby Parker ve Gentle Monster tasarımlı Android XR gözlükleri bir aylık ön siparişin ardından 395 dolardan başlayan fiyatla ABD’de satışa sunuldu. Gözlükler “Hey Gemini” ile sesli yardım, 70’ten fazla dilde anlık çeviri ve 12 MP kamera sunuyor; Güney Kore’de ilk ön sipariş stokları tükendi.",
       "source": "Android Authority",
       "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/"
+    },
+    {
+      "id": "2026-12-09-nist-si-rmf-2-draft",
+      "date": "2026-12-09",
+      "added": "2026-12-10T14:59:40Z",
+      "cat": "research",
+      "title": "NIST, 2023 tarihli yapay zekâ risk çerçevesinin ilk güncellemesi SI RMF 2.0 taslağını yayımladı",
+      "summary": "ABD Ulusal Standartlar ve Teknoloji Enstitüsü, kurumların yapay zekâ risklerini yönetmek için kullandığı çerçeveyi “Süper Zekâ Risk Yönetim Çerçevesi 2.0” adıyla yeniledi. Taslak, Beyaz Saray’ın Yapay Zekâ Eylem Planı’na yanıt olarak hazırlandı; görüşler 8 Şubat 2027’ye kadar toplanacak, 15 Aralık’ta tanıtım semineri yapılacak.",
+      "source": "NIST",
+      "url": "https://www.nist.gov/super-intelligence/nist-information-technology-laboratory-itl-si-program"
     }
   ]
 }
