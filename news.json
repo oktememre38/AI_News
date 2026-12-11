@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T04:52:52Z",
+  "checked": "2026-12-11T06:59:00Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1121,6 +1121,36 @@
       "summary": "Anthropic, ağustostaki risk raporunu güncelledi: “Model 7” adlı iç modeli çok daha yetenekli olduğu için otomatik yapay zekâ Ar-Ge riskini artık düşük saymıyor. Uyumsuz davranış riski hâlâ düşük kabul ediliyor ama arttığı belirtiliyor. Şirket, sonraki modelin ön eğitimini güvenlik nedeniyle ocağa ertelemişti.",
       "source": "Reuters",
       "url": "https://investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823"
+    },
+    {
+      "id": "2026-12-10-alphafold-kinome",
+      "date": "2026-12-10",
+      "added": "2026-12-11T06:59:00Z",
+      "cat": "research",
+      "title": "DeepMind’ın AlphaFold Kinome’u, hücre içi sinyal ağlarını 150 milyon tahminle haritaladı",
+      "summary": "AlphaFold Kinome, bir proteindeki belirli bir bölgeyi hangi kinazın fosforladığını güven puanıyla sıralıyor; insan, fare, sinek, solucan ve iki maya türü için 150 milyonu aşkın tahmin üretti. Tahminler ticari olmayan araştırmalar için AlphaFold Veritabanı’nda ücretsiz; DeepMind’a göre doğru kinaz laboratuvar taramalarından çok daha üst sıralarda çıkıyor.",
+      "source": "Let’s Data Science",
+      "url": "https://letsdatascience.com/news/deepmind-releases-alphafold-kinome-to-predict-cell-signaling-e0e90958"
+    },
+    {
+      "id": "2026-12-10-synthid-detector-c2pa-verify-api",
+      "date": "2026-12-10",
+      "added": "2026-12-11T06:59:00Z",
+      "cat": "model",
+      "title": "SynthID Detector artık C2PA içerik kimliklerini de denetliyor, Verify AI API genel kullanımda",
+      "summary": "Google’ın SynthID Detector aracı, yüklenen görsel, video ve seslerde filigranın yanı sıra C2PA içerik kimlik bilgilerini de kontrol ediyor; HeyGen yeni ortak olarak katıldı. Google Cloud’un görseller için C2PA denetimini ve genel yapay zekâ tespitini tek çağrıda birleştiren Verify AI API’si de genel kullanıma açıldı.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "id": "2026-12-10-uk-aisi-frontier-best-practices-drafts",
+      "date": "2026-12-10",
+      "added": "2026-12-11T06:59:00Z",
+      "cat": "research",
+      "title": "İngiliz AISI, öncü yapay zekâ laboratuvarları için üç gönüllü güvenlik uygulaması taslağı yayımladı",
+      "summary": "Taslaklar; iç kullanımdaki modellerin izlenmesini, yapay zekânın kendi Ar-Ge’sine ne kadar katkı verdiğinin şeffaf raporlanmasını ve büyük eğitim çalışmaları gibi yüksek riskli işlerin bağımsız incelemeyle belgelenmesini öneriyor. Kurallar bağlayıcı değil; laboratuvarlardan en az aylık kamuya açık güncelleme isteniyor ve görüşler önümüzdeki aylarda toplanacak.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/uk-aisi-drafts-first-rules-of-the-road-for-frontier-ai-labs-internal-work/"
     }
   ]
 }
