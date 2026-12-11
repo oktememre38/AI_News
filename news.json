@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T10:46:00Z",
+  "checked": "2026-12-11T12:54:21Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1171,6 +1171,16 @@
       "summary": "OpenAI, ChatGPT’nin Advanced ve Standard ses seçeneklerini 11 Aralık’ta emekliye ayırdı; tüm kullanıcılar GPT-Live’a taşındı. Ücretsiz ve Go planlar küçük Quip modelini, Plus ve üstü tam GPT-Live-1.1’i kullanıyor. Aynı gün API’de GPT-5 ve o3 ailesinin eski sürümleri de kapatıldı.",
       "source": "Notebookcheck",
       "url": "https://www.notebookcheck.net/ChatGPT-voice-now-runs-only-on-GPT-Live-What-changes-for-you.1474929.0.html"
+    },
+    {
+      "id": "2026-12-10-apple-homeview-ai-apps",
+      "date": "2026-12-10",
+      "added": "2026-12-11T12:54:21Z",
+      "cat": "model",
+      "title": "Apple HomeView 27.3 ile ev ekranına ChatGPT, Claude ve Gemini geldi",
+      "summary": "Apple’ın akıllı ev ekranı HomeView, 27.3 güncellemesiyle ilk kez üçüncü taraf yapay zekâ uygulamalarını çalıştırabiliyor. CarPlay desteği olan ChatGPT, Claude, Gemini, Grok, Copilot ve Perplexity gibi asistanlar, iOS 27.3’lü bir iPhone bağlıyken ekranda sesli sohbetle kullanılabiliyor; uyandırma sözcüğü yok, uygulamayı açmak gerekiyor.",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
     }
   ]
 }
