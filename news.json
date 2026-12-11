@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T18:47:23Z",
+  "checked": "2026-12-11T20:47:23Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1201,6 +1201,16 @@
       "summary": "Meta Superintelligence Labs’ın Brain Perception Decoder sistemi, 30 saniyelik beyin aktivitesinden video, ses ve konuşma dökümü oluşturuyor ve 17 ölçütün 16’sında önceki yöntemleri geçti. Çıktılar sahnenin ana hatlarını yakalasa da yüzleri ve sözcükleri tam korumuyor; çalışma yalnızca dört katılımcıyla yapıldı ve hakemli değil.",
       "source": "OfficeChai",
       "url": "https://officechai.com/ai/metas-brain-perception-decoder-reconstructs-movies-people-watched-from-their-fmri-scans-video-sound-and-dialogue-together/"
+    },
+    {
+      "id": "2026-12-11-openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "added": "2026-12-11T20:47:23Z",
+      "cat": "model",
+      "title": "OpenAI, GPT-6.2’nin eleştirilmesinin ardından GPT-6.3 Astra’yı yayınladı",
+      "summary": "GPT-6.3 Astra ses ve videoyu doğrudan algılıyor; Codex ve Responses API’de saatlerce, bazen 24 saatten fazla çalışabilen “Persistent” mod geldi. ChatGPT ve Codex’te ücretli planların kullanım hakkı 3 katına çıktı, API fiyatı aynı kaldı ($8 girdi / $40 çıktı) ve hız %25 arttı.",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
     }
   ]
 }
