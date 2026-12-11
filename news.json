@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T12:54:21Z",
+  "checked": "2026-12-11T14:54:11Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -1181,6 +1181,26 @@
       "summary": "Apple’ın akıllı ev ekranı HomeView, 27.3 güncellemesiyle ilk kez üçüncü taraf yapay zekâ uygulamalarını çalıştırabiliyor. CarPlay desteği olan ChatGPT, Claude, Gemini, Grok, Copilot ve Perplexity gibi asistanlar, iOS 27.3’lü bir iPhone bağlıyken ekranda sesli sohbetle kullanılabiliyor; uyandırma sözcüğü yok, uygulamayı açmak gerekiyor.",
       "source": "MacRumors",
       "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+    },
+    {
+      "id": "2026-12-10-openai-cryoanalysisbench",
+      "date": "2026-12-10",
+      "added": "2026-12-11T14:54:11Z",
+      "cat": "research",
+      "title": "OpenAI: GPT-6.2 Astra, kriyo-elektron mikroskobu verisinden protein yapılarını uzman düzeyine yakın çıkarabiliyor",
+      "summary": "OpenAI ve Ligo Biosciences, 100 görevlik CryoAnalysisBench testini yayımladı. GPT-6.2 Astra ham mikroskop kayıtlarından yoğunluk haritası ve atom modeli kurdu; üç standart örnekte çözünürlük, kayıtlı değerlere 0,1 Å kadar yaklaştı. Başarı çoğunlukla kolay komplekslerde; ekip bunu rutin bir araç değil, ön baskı düzeyinde bir sonuç olarak sunuyor.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    {
+      "id": "2026-12-10-meta-brain-perception-decoder",
+      "date": "2026-12-10",
+      "added": "2026-12-11T14:54:11Z",
+      "cat": "research",
+      "title": "Meta’nın beyin çözücüsü, fMRI taramalarından izlenen filmin görüntüsünü, sesini ve diyaloğunu yeniden üretti",
+      "summary": "Meta Superintelligence Labs’ın Brain Perception Decoder sistemi, 30 saniyelik beyin aktivitesinden video, ses ve konuşma dökümü oluşturuyor ve 17 ölçütün 16’sında önceki yöntemleri geçti. Çıktılar sahnenin ana hatlarını yakalasa da yüzleri ve sözcükleri tam korumuyor; çalışma yalnızca dört katılımcıyla yapıldı ve hakemli değil.",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/metas-brain-perception-decoder-reconstructs-movies-people-watched-from-their-fmri-scans-video-sound-and-dialogue-together/"
     }
   ]
 }
