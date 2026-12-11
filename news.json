@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-10T20:58:42Z",
+  "checked": "2026-12-11T04:52:52Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -181,56 +181,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-10-gemini-4-carbon",
-      "date": "2026-11-10",
-      "added": "2026-11-10T18:46:34Z",
-      "cat": "model",
-      "title": "Google, en güçlü modeli Gemini 4 Carbon'u kullanıma açtı",
-      "summary": "Google, Gemini 4 ailesinin en güçlü modeli olarak tanıttığı Carbon'un artık erişilebilir olduğunu duyurdu. Model uzun soluklu görevler ve çok adımlı akıl yürütme için tasarlandı; Argon'a göre en zor problemler için konumlanıyor.",
-      "source": "Google (X)",
-      "url": "https://x.com/Google/status/2120186185423159331"
-    },
-    {
-      "id": "2026-11-10-claude-sheets-whiteboards",
-      "date": "2026-11-10",
-      "added": "2026-11-10T20:46:38Z",
-      "cat": "model",
-      "title": "Claude’a Whiteboards, Sheets ve canlı veri panoları geliyor",
-      "summary": "Anthropic, Claude içinde ekibin birlikte düzenleyebileceği beyaz tahtalar, formüllü tablolar ve veri panoları sunmaya başladı. Özellikler ücretli planlarda beta olarak kademeli açılıyor; paylaşılan duyuruya göre Claude, kısa sürede çalışan bir takipçi tablosu ya da bütçe de hazırlayabiliyor.",
-      "source": "Claude (X)",
-      "url": "https://x.com/claudeai/status/2120206365759094857"
-    },
-    {
-      "id": "2026-11-10-gemini-robotics-2-5",
-      "date": "2026-11-10",
-      "added": "2026-11-11T05:06:12Z",
-      "cat": "model",
-      "title": "Google DeepMind, fiziksel yapay zekâ modeli Gemini Robotics 2.5’i duyurdu",
-      "summary": "DeepMind’ın resmi paylaşımına göre yeni robotik model yüzlerce gündelik beceriyi öğrenebiliyor; çamaşır katlama, pasta servis etme ve fabrikada otomobil parçası ayıklama gibi işleri yapabiliyor. Model, Gemini ailesinin fiziksel dünyadaki ajan yeteneklerini bir adım ileri taşıyor.",
-      "source": "Google DeepMind (X)",
-      "url": "https://x.com/GoogleDeepMind/status/2120169787896525104"
-    },
-    {
-      "id": "2026-11-10-minimax-h3-image",
-      "date": "2026-11-10",
-      "added": "2026-11-11T10:48:00Z",
-      "cat": "model",
-      "title": "MiniMax, açık ağırlıklı görsel üretim modeli H3-Image’ı yayınladı",
-      "summary": "MiniMax, 16 milyon piksellik (4K) görselleri yaklaşık 10 saniyede üreten H3-Image modelini duyurdu. Model tek istekte 16 referans görseli destekliyor ve ağırlıkları açık; API, MiniMax Code ve Hailuo AI üzerinden de kullanılabiliyor.",
-      "source": "MiniMax (X)",
-      "url": "https://x.com/MiniMax_AI/status/2120179737695826420"
-    },
-    {
-      "id": "2026-11-10-deepmind-alphaproof-code-signal",
-      "date": "2026-11-10",
-      "added": "2026-11-11T16:47:00Z",
-      "cat": "research",
-      "title": "DeepMind, Signal protokolünün makine kodunun güvenlik özelliklerini yapay zekâyla doğruladı",
-      "summary": "Google DeepMind'dan Pushmeet Kohli, ekibinin Signal mesajlaşma protokolünün altındaki makine kodunun temel güvenlik özelliklerini biçimsel olarak kanıtladığını duyurdu. Yaygın kullanılan bir protokolün gerçek üretim kodunun ilk kez biçimsel doğrulanması olarak sunuluyor.",
-      "source": "Pushmeet Kohli (X)",
-      "url": "https://x.com/pushmeet/status/2120127611137634376"
     },
     {
       "id": "2026-11-11-gemini-decision-1",
@@ -1161,6 +1111,16 @@
       "summary": "Anthropic’in e-posta, takvim ve belgeleri izleyip kendi bulut bilgisayarında işleri kendiliğinden yürüten ajanı Claude Duet, Pro, Max, Ultra ve Team planlarında bekleme listesi olmadan açıldı. Varsayılan model Opus 5.5; ajan artık daha az onay istiyor, Claude Code oturumlarıyla birlikte çalışabiliyor. AB, İngiltere ve İsviçre sırada.",
       "source": "Anthropic",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "id": "2026-12-10-anthropic-risk-report-update",
+      "date": "2026-12-10",
+      "added": "2026-12-11T04:52:52Z",
+      "cat": "research",
+      "title": "Anthropic, yapay zekânın kendi halefini geliştirme riskini “düşük”ten “belirsiz”e çıkardı",
+      "summary": "Anthropic, ağustostaki risk raporunu güncelledi: “Model 7” adlı iç modeli çok daha yetenekli olduğu için otomatik yapay zekâ Ar-Ge riskini artık düşük saymıyor. Uyumsuz davranış riski hâlâ düşük kabul ediliyor ama arttığı belirtiliyor. Şirket, sonraki modelin ön eğitimini güvenlik nedeniyle ocağa ertelemişti.",
+      "source": "Reuters",
+      "url": "https://investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823"
     }
   ]
 }
