@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-11T20:47:23Z",
+  "checked": "2026-12-12T04:52:38Z",
   "items": [
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
@@ -181,26 +181,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-11-gemini-decision-1",
-      "date": "2026-11-11",
-      "added": "2026-11-11T20:47:03Z",
-      "cat": "model",
-      "title": "Google, kapalı uçlu seçimler için tasarlanan Gemini Decision 1 modelini API’ye getirdi",
-      "summary": "Gemini Decisions API, metin üretmek yerine tek geçişte en fazla 1.000 kapalı uçlu soruyu puanlayan yeni Gemini Decision 1 modeline dayanıyor. Metin, görsel, ses, video ve PDF girdilerini destekliyor; 256 bin bağlam penceresi var ve 1 milyon girdi token’ı 0,10 dolar. Google AI Studio’da ücretsiz denenebiliyor.",
-      "source": "Google (X)",
-      "url": "https://x.com/sundarpichai/status/2120581155078729728"
-    },
-    {
-      "id": "2026-11-11-alphagenome-2",
-      "date": "2026-11-11",
-      "added": "2026-11-12T06:47:22Z",
-      "cat": "research",
-      "title": "DeepMind, DNA dizilimi modeli AlphaGenome 2'yi duyurdu",
-      "summary": "Demis Hassabis, DNA varyantlarının hastalıklarla ilişkili etkilerini farklı hücre tiplerine göre tahmin eden AlphaGenome 2 modelini duyurdu. Model, karmaşık hastalıkların anlaşılmasına katkı sağlamayı hedefliyor ve akademik araştırma için API üzerinden erişime açık.",
-      "source": "Demis Hassabis (X)",
-      "url": "https://x.com/demishassabis/status/2120565316619284734"
     },
     {
       "id": "2026-11-12-gemini-4-hydrogen",
@@ -1211,6 +1191,16 @@
       "summary": "GPT-6.3 Astra ses ve videoyu doğrudan algılıyor; Codex ve Responses API’de saatlerce, bazen 24 saatten fazla çalışabilen “Persistent” mod geldi. ChatGPT ve Codex’te ücretli planların kullanım hakkı 3 katına çıktı, API fiyatı aynı kaldı ($8 girdi / $40 çıktı) ve hız %25 arttı.",
       "source": "VentureBeat",
       "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "id": "2026-12-11-anthropic-ai-explosion-2029-paper",
+      "date": "2026-12-11",
+      "added": "2026-12-12T04:52:38Z",
+      "cat": "research",
+      "title": "Anthropic çalışma belgesi: 219 senaryonun tamamında yapay zekâ ilerlemesi hızlanıyor",
+      "summary": "Anthropic ekonomistleri ve bir Stanford profesörünün hazırladığı belge, yapay zekânın kendi halefini geliştirmeye yaklaşıp yaklaşmadığını simüle ediyor. Çoğu senaryoda yapay zekâ 2028 sonu–2029 başında en iyi insan uzmanları aşabilecek düzeye ulaşıyor. Yazarlar rakamların belirsiz olduğunu ve görüşlerin Anthropic’in resmi görüşü olmadığını belirtiyor.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
     }
   ]
 }
