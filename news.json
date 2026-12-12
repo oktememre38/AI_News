@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T06:59:16Z",
+  "checked": "2026-12-12T08:49:45Z",
   "items": [
+    {
+      "id": "2026-12-10-microsoft-mai-code-2-1",
+      "date": "2026-12-10",
+      "added": "2026-12-12T08:49:45Z",
+      "cat": "model",
+      "title": "Microsoft, kodlama modeli MAI Code 2.1’i GitHub Copilot’a getirdi",
+      "summary": "Model, Artificial Analysis’in kodlama ajanı endeksinde 53 puanla GPT-6.2 Astra’yı yakaladı; promosyon fiyatlarıyla görev başı tahmini maliyeti 0,52 dolar. Şimdilik GitHub Copilot’ta seçilebiliyor; Microsoft’un kendi modellerinin fiyat-performansta hızla yaklaştığını gösteriyor.",
+      "source": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/72774"
+    },
+    {
+      "id": "2026-12-11-google-gemini-q-stability-proof",
+      "date": "2026-12-11",
+      "added": "2026-12-12T08:49:45Z",
+      "cat": "research",
+      "title": "Google, Gemini yardımıyla bir matematik sanısını makine denetimli olarak ispatladı",
+      "summary": "Google Research ekibi, Boole fonksiyonlarıyla ilgili simetrik q-kararlılık sanısını geniş bir parametre aralığında ispatladığını duyurdu; insanlar planı kurdu, Gemini ajanları ispat ve Lean kodunda yardım etti. Yaklaşık 170 GiB’lık biçimsel ispat, yapay zekâ destekli matematiğin ulaştığı ölçeği gösteriyor.",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/google-research-uses-gemini-to-formally-prove-a-170-gib-math-conjecture"
+    },
     {
       "id": "2026-12-11-deepmind-canos-grid-congestion",
       "date": "2026-12-11",
