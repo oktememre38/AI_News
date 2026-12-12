@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T14:53:51Z",
+  "checked": "2026-12-12T16:55:15Z",
   "items": [
     {
       "id": "2026-12-12-kvkk-ai-data-protection-warning",
@@ -1291,6 +1291,16 @@
       "summary": "Anthropic ekonomistleri ve bir Stanford profesörünün hazırladığı belge, yapay zekânın kendi halefini geliştirmeye yaklaşıp yaklaşmadığını simüle ediyor. Çoğu senaryoda yapay zekâ 2028 sonu–2029 başında en iyi insan uzmanları aşabilecek düzeye ulaşıyor. Yazarlar rakamların belirsiz olduğunu ve görüşlerin Anthropic’in resmi görüşü olmadığını belirtiyor.",
       "source": "The Decoder",
       "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+    },
+    {
+      "id": "2026-12-11-openai-gpt-5-o3-api-shutdown",
+      "date": "2026-12-11",
+      "added": "2026-12-12T16:55:15Z",
+      "cat": "model",
+      "title": "OpenAI, GPT-5 ailesini ve o3 modellerini API’den kaldırıyor",
+      "summary": "Haziranda duyurulan takvime göre gpt-5, mini, nano, pro ile o3 ve o3-pro 11 Aralık’ta kapatılıyor. Bu modelleri hâlâ çağıran uygulamaların GPT-6.2 Sol, GPT-6.1 Terra veya GPT-6 Luna gibi önerilen yenilerine geçmesi gerekiyor.",
+      "source": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
     }
   ]
 }
