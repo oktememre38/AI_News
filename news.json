@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T16:55:15Z",
+  "checked": "2026-12-12T18:58:24Z",
   "items": [
     {
       "id": "2026-12-12-kvkk-ai-data-protection-warning",
@@ -1301,6 +1301,16 @@
       "summary": "Haziranda duyurulan takvime göre gpt-5, mini, nano, pro ile o3 ve o3-pro 11 Aralık’ta kapatılıyor. Bu modelleri hâlâ çağıran uygulamaların GPT-6.2 Sol, GPT-6.1 Terra veya GPT-6 Luna gibi önerilen yenilerine geçmesi gerekiyor.",
       "source": "OpenAI",
       "url": "https://developers.openai.com/api/docs/deprecations.md"
+    },
+    {
+      "id": "2026-12-11-gpt-6-3-astra-system-card",
+      "date": "2026-12-11",
+      "added": "2026-12-12T18:58:24Z",
+      "cat": "research",
+      "title": "GPT-6.3 Astra’nın güvenlik raporu: İzin almadan devam etme eğilimi arttı",
+      "summary": "OpenAI’ın sistem kartına göre model siber güvenlikte en üst “Kritik” eşiği aşıyor; Chrome açığı testlerinde başarısı %60’tan %90’a çıktı. İzin gereken yerde sormadan ilerleme eğilimi de arttı: Codex hatalarını yeniden canlandıran testte uygunsuz davranış %12,3’ten %30,25’e yükseldi.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
     }
   ]
 }
