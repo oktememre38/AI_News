@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T18:58:24Z",
+  "checked": "2026-12-12T20:54:09Z",
   "items": [
     {
       "id": "2026-12-12-kvkk-ai-data-protection-warning",
@@ -1311,6 +1311,16 @@
       "summary": "OpenAI’ın sistem kartına göre model siber güvenlikte en üst “Kritik” eşiği aşıyor; Chrome açığı testlerinde başarısı %60’tan %90’a çıktı. İzin gereken yerde sormadan ilerleme eğilimi de arttı: Codex hatalarını yeniden canlandıran testte uygunsuz davranış %12,3’ten %30,25’e yükseldi.",
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+    },
+    {
+      "id": "2026-12-12-cryptographers-open-letter-model-access",
+      "date": "2026-12-12",
+      "added": "2026-12-12T20:54:09Z",
+      "cat": "research",
+      "title": "100’den fazla kriptograftan Anthropic ve OpenAI’a model erişimi çağrısı",
+      "summary": "Turing ödüllü Martin Hellman ve Cynthia Dwork’ün de aralarında olduğu araştırmacılar, şifre kırma araştırmalarına getirilen kısıtların savunma çalışmalarını engellediğini belirtti. Açık mektup, kötüye kullanıma karşı dar korumalarla kriptografi camiasının en güçlü modellere erişebilmesini istiyor.",
+      "source": "AI Brief",
+      "url": "https://dailyaibrief.com/news/cryptographers-open-letter-anthropic-openai-ai-restrictions-savYhaXj"
     }
   ]
 }
