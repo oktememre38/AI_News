@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T10:59:55Z",
+  "checked": "2026-12-12T12:53:58Z",
   "items": [
+    {
+      "id": "2026-12-11-minimax-internal-model-trusted-testing",
+      "date": "2026-12-11",
+      "added": "2026-12-12T12:53:58Z",
+      "cat": "model",
+      "title": "MiniMax, halka açmadığı daha güçlü modelini seçilmiş kurumların testine açtı",
+      "summary": "MiniMax, kriptografi yetenekleri kamuya açık M4’ten çıkarılan iç modelini yalnızca incelemeden geçen araştırma kurumları, şirketler ve geliştiricilerin deneyebileceğini duyurdu. Böylece şirket, riskli gördüğü yetenekleri tamamen kilitlemek yerine kademeli erişime yöneliyor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model"
+    },
     {
       "id": "2026-12-11-nspm-19-ai-cyber-defense",
       "date": "2026-12-11",
