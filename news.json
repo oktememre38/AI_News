@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T12:53:58Z",
+  "checked": "2026-12-12T14:53:51Z",
   "items": [
+    {
+      "id": "2026-12-12-kvkk-ai-data-protection-warning",
+      "date": "2026-12-12",
+      "added": "2026-12-12T14:53:51Z",
+      "cat": "turkey",
+      "title": "KVKK Başkanı: Yapay zekâ kullanmak veri koruma sorumluluğunu kaldırmıyor",
+      "summary": "KVKK Başkanı Faruk Bilir, yapay zekâyla yapılan veri işlemenin her aşamasında 6698 sayılı kanunun ilkelerine uyulması gerektiğini hatırlattı. Algoritmik kararlarda şeffaflık ve hesap verebilirlik isteyen Bilir yeni bir düzenleme açıklamadı; uyarı, yapay zekâ kullanan kurumları ilgilendiriyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/kvkk-baskani-bilirden-yapay-zeka-kullanimi-veri-koruma-yukumlulugunu-ortadan-kaldirmaz-uyarisi/4156569"
+    },
     {
       "id": "2026-12-11-minimax-internal-model-trusted-testing",
       "date": "2026-12-11",
