@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T04:52:38Z",
+  "checked": "2026-12-12T06:59:16Z",
   "items": [
+    {
+      "id": "2026-12-11-deepmind-canos-grid-congestion",
+      "date": "2026-12-11",
+      "added": "2026-12-12T06:59:16Z",
+      "cat": "research",
+      "title": "DeepMind’ın yeni modelleri elektrik şebekesindeki tıkanıklığı milisaniyeler içinde hafifletiyor",
+      "summary": "Google DeepMind, aşırı yüklenen iletim hatlarını mevcut ekipmanla rahatlatacak ayarları bulan CANOS-PST ve CANOS-Switch modellerini tanıttı. Simülasyonlarda aşırı yükler sırasıyla %31 ve %21 azaldı; ancak modeller henüz gerçek kontrol odalarında kullanıma hazır değil.",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+      "id": "2026-12-10-gemini-app-plugins",
+      "date": "2026-12-10",
+      "added": "2026-12-12T06:59:16Z",
+      "cat": "model",
+      "title": "Gemini uygulamasına konu bazlı eklentiler geldi",
+      "summary": "Google, bağlı uygulamaları ve becerileri tek pakette toplayan eklentileri Gemini uygulamasında sunmaya başladı. İlk üçü üretkenlik, seyahat planlama ve rezervasyon ile işletme odaklı; kullanıcılar bunları sohbette @ ile çağırarak çok adımlı işleri yaptırabiliyor.",
+      "source": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+    },
     {
       "id": "2026-12-07-remote-labor-index-fable-5-2",
       "date": "2026-12-07",
