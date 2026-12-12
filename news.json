@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T08:49:45Z",
+  "checked": "2026-12-12T10:59:55Z",
   "items": [
+    {
+      "id": "2026-12-11-nspm-19-ai-cyber-defense",
+      "date": "2026-12-11",
+      "added": "2026-12-12T10:59:55Z",
+      "cat": "research",
+      "title": "Trump, federal ağların savunmasında yapay zekâ kullanımını artıran muhtırayı imzaladı",
+      "summary": "NSPM-19 adlı ulusal güvenlik muhtırası, kurumlardan devlet sistemleri ve kritik altyapı için yapay zekâ araçlarını yaygınlaştırmasını istiyor. Sivil kurumlar internete açık sistemlerini 30 günde envanterleyecek, risk değerlendirmesini ise 90 günde tamamlayacak.",
+      "source": "A News",
+      "url": "https://www.anews.com.tr/world/2026/12/12/trump-signs-memorandum-to-strengthen-us-cybersecurity-against-ai-threats"
+    },
+    {
+      "id": "2026-12-11-maryland-ai-cyber-emergency",
+      "date": "2026-12-11",
+      "added": "2026-12-12T10:59:55Z",
+      "cat": "research",
+      "title": "Maryland, yapay zekâ destekli siber saldırılar üzerine olağanüstü hal ilan etti",
+      "summary": "Eyalet, işsizlik sigortası sistemini de vuran ve birkaç eyaleti etkileyen saldırılar sonrası sistemi geçici olarak kapattı. Yönetime göre saldırganlar gelişmiş yapay zekâ araçlarıyla açıkları savunmadan hızlı bulup kullanıyor; Ulusal Muhafızların siber birimleri devrede.",
+      "source": "Maryland Valiliği",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    {
+      "id": "2026-12-11-california-ai-shutoff-order",
+      "date": "2026-12-11",
+      "added": "2026-12-12T10:59:55Z",
+      "cat": "research",
+      "title": "Kaliforniya, yapay zekâ için acil kapatma hazırlığı emrediyor",
+      "summary": "Vali Newsom’un imzaladığı emir, eyalet kurumlarından tehlikeli yapay zekâ sistemleri için acil kapatma protokolleri, kendini geliştirme yeteneğine ilişkin bildirim ölçütleri ve daha güçlü şifreleme istiyor. Emir tek başına şirketlerin modellerini kapatma yetkisi vermiyor; olası yasalara zemin hazırlıyor.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/newsom-executive-order-ai-emergency-shutoffs/"
+    },
     {
       "id": "2026-12-10-microsoft-mai-code-2-1",
       "date": "2026-12-10",
