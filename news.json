@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-13T12:49:32Z",
+  "checked": "2026-12-13T14:48:47Z",
   "items": [
+    {
+      "id": "2026-12-13-openai-erh-lean-check-sutherland",
+      "date": "2026-12-13",
+      "added": "2026-12-13T14:48:47Z",
+      "cat": "research",
+      "title": "MIT matematikçisi: OpenAI’ın Riemann ispatındaki Lean kanıtı testlerden geçti",
+      "summary": "Andrew Sutherland’in kontrollerinde OpenAI’ın genişletilmiş Riemann hipotezine ait Lean kanıtı tüm testleri geçti. Ancak bu, kodda yazılı ifadeleri doğruluyor; makaledeki iddialarla örtüşüp örtüşmediği ayrı bir soru. Clay Enstitüsü de biçimsel doğrulamanın tek başına yetmeyeceğini, insan incelemesi gerektiğini vurguladı.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
     {
       "id": "2026-12-13-australia-pm-ai-firms-cyberattacks",
       "date": "2026-12-13",
