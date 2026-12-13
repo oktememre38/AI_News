@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-12T20:54:09Z",
+  "checked": "2026-12-13T05:09:08Z",
   "items": [
+    {
+      "id": "2026-12-12-openai-riemann-abc-manuscripts",
+      "date": "2026-12-12",
+      "added": "2026-12-13T05:09:08Z",
+      "cat": "research",
+      "title": "OpenAI, genişletilmiş Riemann hipotezi ve abc sanısını ispatladığını öne sürdü",
+      "summary": "OpenAI, açık matematik deposuna genişletilmiş Riemann hipotezi, abc sanısı ve Schanuel sanısı için ispat iddiası içeren 12 yeni makale ekledi. Sonuçların çoğu yayımlanmamış bir iç modelden geliyor. İddialar henüz matematikçilerce doğrulanmadı; depoda yalnızca bir kısmının Lean ile makine denetimli ispatı var.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
+    },
     {
       "id": "2026-12-12-kvkk-ai-data-protection-warning",
       "date": "2026-12-12",
@@ -271,36 +281,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-12-gemini-4-hydrogen",
-      "date": "2026-11-12",
-      "added": "2026-11-12T18:50:00Z",
-      "cat": "model",
-      "title": "Google, hızlı ve ekonomik Gemini 4 Hydrogen modelini yayınladı",
-      "summary": "Google DeepMind, günlük kodlama ve ajan iş akışları için tasarlanan Gemini 4 Hydrogen’i duyurdu. Model, 3.8 Flash’a göre görevleri yaklaşık 2,5 kat hızlı bitiriyor, dört düşünme seviyesi sunuyor ve Carbon ile Argon’un yanında ya da tek başına kullanılabiliyor.",
-      "source": "Google DeepMind (X)",
-      "url": "https://x.com/GoogleDeepMind/status/2120940338869055788"
-    },
-    {
-      "id": "2026-11-12-claude-meetings",
-      "date": "2026-11-12",
-      "added": "2026-11-13T12:48:00Z",
-      "cat": "model",
-      "title": "Claude Meetings: Claude artık ekibin görüntülü toplantısına katılıyor",
-      "summary": "Anthropic, Claude’u görüntülü görüşmeye ekleyip toplantı sürerken belge, beyaz tahta ve benzeri çıktılar hazırlatmayı sağlayan Claude Meetings özelliğini duyurdu. Özellik Team ve Enterprise planlarında beta olarak kademeli şekilde açılıyor.",
-      "source": "Claude (X)",
-      "url": "https://x.com/claudeai/status/2120973994191094179"
-    },
-    {
-      "id": "2026-11-12-claude-managed-agents-self-hosted",
-      "date": "2026-11-12",
-      "added": "2026-11-13T18:46:56Z",
-      "cat": "model",
-      "title": "Claude Managed Agents kendi altyapınızda çalıştırılabilecek: özel beta başladı",
-      "summary": "Anthropic, Claude Managed Agents için kendi kendine barındırma seçeneğini özel beta olarak açtı. Kurumlar ajan altyapısını, kum havuzlarını ve oturum geçmişini kendi bulutlarında ya da şirket içinde tutabiliyor; Claude'a giden isteklerin nereye yönlendirileceğini de seçebiliyor.",
-      "source": "ClaudeDevs (X)",
-      "url": "https://x.com/ClaudeDevs/status/2120938988165091693"
     },
     {
       "id": "2026-11-16-qwen4-max",
