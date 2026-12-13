@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-13T08:53:42Z",
+  "checked": "2026-12-13T10:53:45Z",
   "items": [
+    {
+      "id": "2026-12-13-australia-pm-ai-firms-cyberattacks",
+      "date": "2026-12-13",
+      "added": "2026-12-13T10:53:45Z",
+      "cat": "research",
+      "title": "Avustralya Başbakanı, ABD’li yapay zekâ şirketlerini siber saldırılara karşı göreve çağırdı",
+      "summary": "G20 zirvesi için Miami’ye gelen Anthony Albanese, yapay zekâ şirketlerinin küresel saldırı dalgasını hızlandıran değil çözen taraf olması ve denetimin insanda kalması gerektiğini söyledi. Zirve öncesinde Dario Amodei, Sam Altman ve Sundar Pichai ile görüşmesi planlanıyor; Avustralya’da büyük kurumlar son dönemde saldırıya uğramıştı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/en/asia-pacific/australian-premier-urges-us-ai-companies-to-help-combat-global-hacking-wave-ahead-of-g20-summit/4157189"
+    },
     {
       "id": "2026-12-12-openai-riemann-abc-manuscripts",
       "date": "2026-12-12",
