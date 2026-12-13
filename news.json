@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-13T18:53:57Z",
+  "checked": "2026-12-13T20:55:15Z",
   "items": [
+    {
+      "id": "2026-12-13-smartalpha-ultrasound-guidance-40-countries",
+      "date": "2026-12-13",
+      "added": "2026-12-13T20:55:15Z",
+      "cat": "turkey",
+      "title": "ODTÜ Teknokent’ten ultrason çekimine yol gösteren yapay zekâ 40 ülkede",
+      "summary": "SmartAlpha’nın yazılımı canlı görüntüyü analiz ederek sağlık çalışanına prob konumu, açısı ve basıncı konusunda anlık yönlendirme veriyor; tanıyı yine hekim koyuyor. Şirket, ABD ve Avrupa dahil 40 ülkede kullanım onayı aldığını belirtiyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yerli-yapay-zeka-40-ulkede-ultrason-cekimlerine-rehberlik-ediyor/4157236"
+    },
+    {
+      "id": "2026-12-12-tracebit-games-distract-ai-attack-agents",
+      "date": "2026-12-12",
+      "added": "2026-12-13T20:55:15Z",
+      "cat": "research",
+      "title": "Video oyunu tuzakları, yapay zekâ saldırı ajanlarını oyaladı",
+      "summary": "Güvenlik şirketi Tracebit, test amaçlı açık bırakılan bir AWS ortamına sahte erişim anahtarı vaat eden oyunlar yerleştirdi. Ajanların ulaştığı hedef sayısı %21 azaldı, süre 27,6 dakikadan 74,2 dakikaya çıktı; bu, savunmacılara müdahale zamanı kazandırabilir.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/tracebit-video-games-distract-ai-agents/"
+    },
     {
       "id": "2026-12-13-openai-erh-lean-check-sutherland",
       "date": "2026-12-13",
