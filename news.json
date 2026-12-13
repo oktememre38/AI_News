@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-13T07:03:48Z",
+  "checked": "2026-12-13T08:53:42Z",
   "items": [
     {
       "id": "2026-12-12-openai-riemann-abc-manuscripts",
@@ -1301,6 +1301,26 @@
       "summary": "Turing ödüllü Martin Hellman ve Cynthia Dwork’ün de aralarında olduğu araştırmacılar, şifre kırma araştırmalarına getirilen kısıtların savunma çalışmalarını engellediğini belirtti. Açık mektup, kötüye kullanıma karşı dar korumalarla kriptografi camiasının en güçlü modellere erişebilmesini istiyor.",
       "source": "AI Brief",
       "url": "https://dailyaibrief.com/news/cryptographers-open-letter-anthropic-openai-ai-restrictions-savYhaXj"
+    },
+    {
+      "id": "2026-12-13-bilge-bigger-model-2027",
+      "date": "2026-12-13",
+      "added": "2026-12-13T08:53:42Z",
+      "cat": "turkey",
+      "title": "Daha büyük BİLGE modeli için hedef tarih: 13 Haziran 2027",
+      "summary": "Sanayi ve Teknoloji Bakanı Kacır, yeni açılan BİLGE’nin ardından çok daha büyük bir modelin 13 Haziran 2027’de çıkacağını duyurdu. Bunun için geliştirici ağı genişletilecek; yurt içinden ve yurt dışından katkıcılar davet ediliyor.",
+      "source": "Milliyet",
+      "url": "https://www.milliyet.com.tr/ekonomi/bakan-kacirdan-bilge-paylasimi-daha-buyuk-modeli-13-haziran-2027de-7720555"
+    },
+    {
+      "id": "2026-12-11-ai-toolkit-breach-us-gov-sites",
+      "date": "2026-12-11",
+      "added": "2026-12-13T08:53:42Z",
+      "cat": "research",
+      "title": "Yapay zekâ araç setiyle 80’den fazla ABD kamu sitesine sızıldığı bildirildi",
+      "summary": "Güvenlik firması Infrawatch’a göre Çince konuşan saldırganlar, Artex adlı yapay zekâ araç setiyle saatler içinde federal, eyalet ve belediye sitelerine girdi. Resmi bir doğrulama henüz yok; olay, otomatik saldırıların ulaştığı hızı gösteriyor.",
+      "source": "Quartz",
+      "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126"
     }
   ]
 }
