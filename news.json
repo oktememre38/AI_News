@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T04:53:55Z",
+  "checked": "2026-12-14T06:46:32Z",
   "items": [
+    {
+      "id": "2026-12-14-south-korea-ai-for-all",
+      "date": "2026-12-14",
+      "added": "2026-12-14T06:46:32Z",
+      "cat": "model",
+      "title": "Güney Kore herkese ücretsiz yerli yapay zekâ hizmetini başlatıyor",
+      "summary": "Bilim bakanlığının duyurduğu “Herkes için Yapay Zekâ”, SK Telecom, KT ve Kakao’nun yerli modellerine dayanıyor ve 15 Aralık’ta deneme sürümüyle açılıyor. Uygulama, web, telefon ve mesajla erişilebilen hizmet, ChatGPT gibi yabancı ürünlere yerli seçenek olarak sunuluyor.",
+      "source": "The Daily Star",
+      "url": "https://thedailystar.net/business/news/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-4360526"
+    },
+    {
+      "id": "2026-12-14-un-panel-ai-risks-children",
+      "date": "2026-12-14",
+      "added": "2026-12-14T06:46:32Z",
+      "cat": "research",
+      "title": "BM’nin bilim paneli, yapay zekânın çocuklar için 10 risk alanını sıraladı",
+      "summary": "BM’nin görevlendirdiği panel; mahremiyet ihlali, cinsel istismar, takıntılı kullanım ve sohbet botlarına duygusal bağımlılık gibi riskler belirledi. Mevcut korumaların yapay zekâya uymadığını söyleyen rapor, üye ülkelere benimseyebilecekleri bir çerçeve öneriyor.",
+      "source": "Inside AI",
+      "url": "https://insideai.news/news/ai-policy-and-regulation/un-ai-child-safety-report/17063/"
+    },
+    {
+      "id": "2026-12-12-blackwell-gpus-china-forensics",
+      "date": "2026-12-12",
+      "added": "2026-12-14T06:46:32Z",
+      "cat": "research",
+      "title": "Araştırmacı: Yasaklı Nvidia Blackwell çiplerinin Çin’de kullanıldığına dair yeni izler var",
+      "summary": "Will DePue, açık model ağırlıkları ve herkese açık kayıtlardan yola çıkarak Alibaba’nınkiler dahil Çin’deki kümelerde ihracatı yasak Blackwell çiplerine dair izler bulduğunu açıkladı. Bulgular ihracat denetimlerinin etkisini sorgulatıyor; ancak henüz bağımsız olarak doğrulanmış değil.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/will-depue-nvidia-blackwell-gpus-china/"
+    },
     {
       "id": "2026-12-14-whatsapp-ai-agents-turkey-exempt",
       "date": "2026-12-14",
