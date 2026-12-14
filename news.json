@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T10:48:36Z",
+  "checked": "2026-12-14T12:48:44Z",
   "items": [
+    {
+      "id": "2026-12-14-deepseek-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "added": "2026-12-14T12:48:44Z",
+      "cat": "model",
+      "title": "DeepSeek, V4.1-Flash’i uzun soluklu ajan görevleri için güncelledi",
+      "summary": "Web, uygulama ve API artık V4.1-Flash-1214 sürümünü kullanıyor; model tek adımda birden çok aracı paralel çağırabiliyor ve bilgisayarı kendi başına kullanabiliyor. Şirketin kendi ölçümünde Terminal-Bench 4.1 skoru 39,2’den 61,1’e çıkarken API fiyatı değişmedi.",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/deepseek-s-flash-1214-slashes-agent-wait-times-with-parallel-tool-calls"
+    },
     {
       "id": "2026-12-14-albanese-g20-ai-ceos",
       "date": "2026-12-14",
