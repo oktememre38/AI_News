@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T12:48:44Z",
+  "checked": "2026-12-14T14:48:41Z",
   "items": [
     {
       "id": "2026-12-14-deepseek-v4-1-flash-1214",
@@ -1441,6 +1441,26 @@
       "summary": "Başbakan Burnham, Miami’deki G20 zirvesinde insan denetimi, geliştirici şeffaflığı ve bağımsız doğrulama ilkelerine uluslararası destek arayacak. Hedef, İngiltere’nin dönem başkanlığında Kasım 2027’de Manchester’da anlaşmak; taslak uygulamalar yasal yükümlülük getirmiyor.",
       "source": "IBTimes UK",
       "url": "https://www.ibtimes.co.uk/uk-g20-global-ai-safety-compact-1838414"
+    },
+    {
+      "id": "2026-12-14-mini-frontier-lab-agent-benchmark",
+      "date": "2026-12-14",
+      "added": "2026-12-14T14:48:41Z",
+      "cat": "research",
+      "title": "Meta araştırması: Ajanlar model geliştirme görevlerinde uzman düzeyine nadiren ulaşıyor",
+      "summary": "Mini-Frontier-Lab testi, ajanlardan sıfırdan dil modeli eğitmeyi de içeren 29 uzun soluklu araştırma görevini istiyor. En iyi ajan Claude Fable 5.2 bile denemelerin yalnızca %3,4’ünde uzman çıtasını aştı; bu, yapay zekânın kendi halefini geliştirmesine daha mesafe olduğunu gösteriyor.",
+      "source": "Dataconomy",
+      "url": "https://dataconomy.com/2026/12/14/meta-study-finds-ai-agents-reach-expert-results-in-just-34/"
+    },
+    {
+      "id": "2026-12-14-rand-biological-ai-risk-observatory",
+      "date": "2026-12-14",
+      "added": "2026-12-14T14:48:41Z",
+      "cat": "research",
+      "title": "RAND Europe, biyoloji alanındaki yapay zekâ araçları için risk gözlemevi açtı",
+      "summary": "Risk Index Observatory, biyolojik yapay zekâ araçlarının kötüye kullanıma açık yeteneklerini düzenli olarak izleyip erken uyarı vermeyi amaçlıyor. Özet bulgular herkese açık, ayrıntılı paneller ise güvenilen kamu kurumlarıyla sınırlı.",
+      "source": "RAND Europe",
+      "url": "https://www.rand.org/randeurope/research/projects/2026/risk-index-observatory-for-ai-biological-tools.html"
     }
   ]
 }
