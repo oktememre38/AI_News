@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T19:08:34Z",
+  "checked": "2026-12-14T20:48:32Z",
   "items": [
+    {
+      "id": "2026-12-14-claude-home-screen-widgets",
+      "date": "2026-12-14",
+      "added": "2026-12-14T20:48:32Z",
+      "cat": "model",
+      "title": "Claude ile telefonunuza kendi widget’ınızı yaptırabiliyorsunuz",
+      "summary": "Anthropic, anlatılan isteğe göre iOS ve Android ana ekranı için widget üreten özelliği beta olarak açtı. Widget’lar bağlanan uygulamalardan veri çekip güncel kalabiliyor; AlphaSignal’e göre ilk aşamada ücretli Pro, Max ve Ultra aboneleri yararlanıyor.",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/anthropic-s-claude-now-builds-custom-phone-widgets-without-any-coding"
+    },
+    {
+      "id": "2026-12-14-kling-4-5-preview",
+      "date": "2026-12-14",
+      "added": "2026-12-14T20:48:32Z",
+      "cat": "model",
+      "title": "Kling 4.5 Preview, tek seferde 45 saniyelik video üretiyor",
+      "summary": "Kling AI, sıradaki video modelinin ön sürümünü kullanıma açtı. Model tek üretimde 45 saniyeye çıkıyor, ucuz 480p taslak modu ve 18’den fazla dilde dudak senkronu sunuyor; web abonelerine ve API müşterilerine açık.",
+      "source": "Kling AI (basın bülteni)",
+      "url": "https://www.financialcontent.com/article/mediaoutreach-2026-12-14-kling-ai-launches-kling-45-preview-bringing-45-second-video-generation-and-cost-effective-draft-mode-to-creators"
+    },
     {
       "id": "2026-12-14-chatgpt-skydive-computer-use",
       "date": "2026-12-14",
