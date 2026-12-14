@@ -1,7 +1,67 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T16:53:36Z",
+  "checked": "2026-12-14T19:08:34Z",
   "items": [
+    {
+      "id": "2026-12-14-chatgpt-skydive-computer-use",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "model",
+      "title": "ChatGPT bilgisayarı artık sesli komutla anlık kullanıyor: Skydive",
+      "summary": "OpenAI, ekranı canlı akış olarak izleyen GPT-6.1 Terra tabanlı Skydive’ı macOS uygulamasında Pro kullanıcılarına açmaya başladı. Şirkete göre önceki bilgisayar kullanımı aracından yaklaşık 17 kat hızlı; kullanım ChatGPT ve Codex kotasından düşüyor, Windows desteği ise yakında.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+    },
+    {
+      "id": "2026-12-14-chatgpt-chat-work-unified",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "model",
+      "title": "ChatGPT’de Chat ve Work tek sohbette birleşti",
+      "summary": "Daha önce duyurulan birleşme hayata geçti: Kısa sorular, site kurma, sunum hazırlama ve web’de iş yaptırma artık aynı konuşmada yürüyor. OpenAI’a göre Instant modu, karmaşık işlerde daha yüksek akıl yürütme düzeyine kendiliğinden geçebiliyor.",
+      "source": "ChatGPT (X)",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269"
+    },
+    {
+      "id": "2026-12-14-gemini-personal-agent",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "model",
+      "title": "Gemini uygulamasına kişisel ajan geldi",
+      "summary": "Google, tek bir sürekli sohbet üzerinden çalışan, sabah özeti ve acil uyarı gönderen, web’de gezinen Gemini ajanını ücretsiz olarak sunmaya başladı. İlk aşamada ABD, Kanada, Avustralya ve Güney Kore’de açılıyor; diğer ülkelerin gelecek yılın başında ekleneceği belirtiliyor.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+    },
+    {
+      "id": "2026-12-14-gemini-live-agent",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "model",
+      "title": "Gemini Live, konuşurken iş yapan bir ajana dönüştü",
+      "summary": "Sesli asistan artık birden fazla isteği paralel yürütüyor, kamera veya ekranda gördüğü üzerinden harekete geçiyor ve görüşme kapandıktan sonra çalışmayı sürdürüyor. Güncelleme Android ve iOS’ta küresel olarak ücretsiz dağıtılıyor; e-posta göndermek gibi adımlarda önce onay istiyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent"
+    },
+    {
+      "id": "2026-12-14-apple-siri-ai-turkish-ios-27-3",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "turkey",
+      "title": "Siri AI artık Türkçe: Apple 27.3 güncellemelerini yayınladı",
+      "summary": "Apple’ın 27.3 sürümleriyle Siri AI ve Apple Intelligence Türkçe desteği kazandı; asistan uygulamalar arasında daha karmaşık işleri yapabiliyor. Siri AI hâlâ beta aşamasında, uyumlu cihaz gerektiriyor ve bazı sunucu tabanlı özelliklerde günlük kullanım sınırı var.",
+      "source": "Apple",
+      "url": "https://www.apple.com/uk/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+    },
+    {
+      "id": "2026-12-14-hbo-max-spongeworthy-ai-films",
+      "date": "2026-12-14",
+      "added": "2026-12-14T19:08:34Z",
+      "cat": "turkey",
+      "title": "HBO Max, İstanbullu yapay zekâ stüdyosunun üç filmini aldı",
+      "summary": "HBO Max Türkiye, İstanbul merkezli Spongeworthy’nin yapay zekâyla üretilen İngilizce üç yapımının Türkiye dağıtım haklarını satın aldı. İlk film platforma gelmeden önce 2027’de Türkiye’de sinemalarda gösterilecek.",
+      "source": "Diken",
+      "url": "https://www.diken.com.tr/hbo-max-turk-yapay-zeka-studyosunun-filmlerini-satin-aldi/"
+    },
     {
       "id": "2026-12-14-deepseek-v4-1-flash-1214",
       "date": "2026-12-14",
