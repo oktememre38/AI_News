@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-13T20:55:15Z",
+  "checked": "2026-12-14T04:53:55Z",
   "items": [
+    {
+      "id": "2026-12-14-whatsapp-ai-agents-turkey-exempt",
+      "date": "2026-12-14",
+      "added": "2026-12-14T04:53:55Z",
+      "cat": "turkey",
+      "title": "WhatsApp’ta rakip yapay zekâ asistanlarına kısıtlama: Türkiye kapsam dışında",
+      "summary": "Meta, 14 Aralık’tan itibaren genel amaçlı yapay zekâ asistanlarını çoğu ülkede WhatsApp Business API’den çıkarıyor. Instinct’in kurucusuna göre hizmetleri Türkiye, Avrupa ve Brezilya’da sürecek; Türkiye’deki istisna, Rekabet Kurulu’nun süren soruşturmada aldığı geçici tedbire dayanıyor.",
+      "source": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/whatsapp-yapay-zeka-asistan-yasagi-instinct-turkiye-haric"
+    },
     {
       "id": "2026-12-13-smartalpha-ultrasound-guidance-40-countries",
       "date": "2026-12-13",
