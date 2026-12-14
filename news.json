@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T08:49:26Z",
+  "checked": "2026-12-14T10:48:36Z",
   "items": [
     {
       "id": "2026-12-14-albanese-g20-ai-ceos",
@@ -1421,6 +1421,16 @@
       "summary": "Güvenlik firması Infrawatch’a göre Çince konuşan saldırganlar, Artex adlı yapay zekâ araç setiyle saatler içinde federal, eyalet ve belediye sitelerine girdi. Resmi bir doğrulama henüz yok; olay, otomatik saldırıların ulaştığı hızı gösteriyor.",
       "source": "Quartz",
       "url": "https://qz.com/chinese-speaking-hackers-ai-breach-80-us-government-websites-121126"
+    },
+    {
+      "id": "2026-12-13-uk-g20-ai-safety-compact",
+      "date": "2026-12-13",
+      "added": "2026-12-14T10:48:36Z",
+      "cat": "research",
+      "title": "İngiltere, G20’ye yapay zekâ güvenliği için “Manchester Mutabakatı” önerisi götürüyor",
+      "summary": "Başbakan Burnham, Miami’deki G20 zirvesinde insan denetimi, geliştirici şeffaflığı ve bağımsız doğrulama ilkelerine uluslararası destek arayacak. Hedef, İngiltere’nin dönem başkanlığında Kasım 2027’de Manchester’da anlaşmak; taslak uygulamalar yasal yükümlülük getirmiyor.",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/uk-g20-global-ai-safety-compact-1838414"
     }
   ]
 }
