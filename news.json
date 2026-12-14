@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T06:46:32Z",
+  "checked": "2026-12-14T08:49:26Z",
   "items": [
+    {
+      "id": "2026-12-14-albanese-g20-ai-ceos",
+      "date": "2026-12-14",
+      "added": "2026-12-14T08:49:26Z",
+      "cat": "research",
+      "title": "G20’de Altman, Amodei ve Pichai ile siber saldırı görüşmesi",
+      "summary": "Avustralya Başbakanı Albanese, G20 sırasında üç şirket yöneticisinden siber tehditlere karşı yardım ve öncü modellere erişim istedi, insan denetiminin korunması gerektiğini söyledi. Somut bir taahhüt açıklanmadı; OpenAI, son saldırılarla kendi modelleri arasında bağ bulmadığını belirtti.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+    },
+    {
+      "id": "2026-12-14-mia-crypto-sovereignty-report",
+      "date": "2026-12-14",
+      "added": "2026-12-14T08:49:26Z",
+      "cat": "turkey",
+      "title": "MİA’dan yapay zekâ çağında şifreleme için 2027-2035 yol haritası",
+      "summary": "Milli İstihbarat Akademisi, yapay zekâ destekli kriptanalizin ve kuantum bilgisayarların yaygın şifreleme yöntemlerini tehdit ettiği uyarısını yaptı. Analiz, kuantuma dayanıklı güvenliğe üç aşamalı geçiş ile yerli kriptoloji kapasitesinin güçlendirilmesini öneriyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisin-yapay-zeka-caginda-kriptografik-egemenlik-ve-turkiye-analizi-yayimlandi/4157934"
+    },
     {
       "id": "2026-12-14-south-korea-ai-for-all",
       "date": "2026-12-14",
