@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-14T20:48:32Z",
+  "checked": "2026-12-15T04:53:55Z",
   "items": [
+    {
+      "id": "2026-12-14-anthropic-41-proofs-verified",
+      "date": "2026-12-14",
+      "added": "2026-12-15T04:53:55Z",
+      "cat": "research",
+      "title": "MIT matematikçisi, Claude ile üretilen 41 ispatı doğruladığını açıkladı",
+      "summary": "Andrew Sutherland, Anthropic’ten Levent Alpöge’nin sayılar kuramındaki 41 sonuca ait Lean ispatlarının tümünü denetlediğini söyledi. Ayrıntısız duyurulduğu için tartışma yaratan iddialar böylece bağımsız bir kontrolden geçmiş oldu.",
+      "source": "Scientific American",
+      "url": "https://www.yahoo.com/news/science/articles/anthropic-game-changing-math-results-192000212.html"
+    },
+    {
+      "id": "2026-12-14-frontier-model-visibility-act",
+      "date": "2026-12-14",
+      "added": "2026-12-15T04:53:55Z",
+      "cat": "research",
+      "title": "ABD Senatosu’na öncü modelleri geçici olarak durdurma yetkisi öneren tasarı",
+      "summary": "Senatör Jim Banks ve Andy Kim’in iki partili tasarısı, büyük geliştiricilere güvenlik bildirimi yükümlülüğü getiriyor ve Ticaret Bakanlığı’na ciddi zarar riski taşıyan modellerin test veya dağıtımını geçici olarak durdurma yetkisi veriyor. Açık kaynak modeller kapsam dışında.",
+      "source": "The Hill",
+      "url": "https://www.yahoo.com/news/politics/articles/bipartisan-lawmakers-unveil-measure-strengthening-184553696.html"
+    },
+    {
+      "id": "2026-12-14-uk-cma-whatsapp-ai-order",
+      "date": "2026-12-14",
+      "added": "2026-12-15T04:53:55Z",
+      "cat": "model",
+      "title": "İngiltere’den Meta’ya: Rakip yapay zekâ ajanlarını WhatsApp’ta tutun",
+      "summary": "İngiltere rekabet kurumu CMA, soruşturma sürerken geçerli olacak ara kararla Meta’nın rakip yapay zekâ ajanlarına WhatsApp’ta eski koşullarla erişim tanımasını istedi. Kurum, Meta’nın kendi ajanı Muse’u öne çıkarırken rekabeti boğmasını önlemeyi amaçlıyor.",
+      "source": "Bloomberg",
+      "url": "https://uk.finance.yahoo.com/news/meta-ordered-allow-ai-rivals-192207385.html"
+    },
     {
       "id": "2026-12-14-claude-home-screen-widgets",
       "date": "2026-12-14",
