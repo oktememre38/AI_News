@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T06:52:23Z",
+  "checked": "2026-12-15T08:46:31Z",
   "items": [
     {
       "id": "2026-12-14-anthropic-41-proofs-verified",
@@ -1571,6 +1571,16 @@
       "summary": "Risk Index Observatory, biyolojik yapay zekâ araçlarının kötüye kullanıma açık yeteneklerini düzenli olarak izleyip erken uyarı vermeyi amaçlıyor. Özet bulgular herkese açık, ayrıntılı paneller ise güvenilen kamu kurumlarıyla sınırlı.",
       "source": "RAND Europe",
       "url": "https://www.rand.org/randeurope/research/projects/2026/risk-index-observatory-for-ai-biological-tools.html"
+    },
+    {
+      "id": "2026-12-15-apple-intelligence-china-qwen",
+      "date": "2026-12-15",
+      "added": "2026-12-15T08:46:31Z",
+      "cat": "model",
+      "title": "Apple Intelligence Çin’de başladı: Siri ve yazma araçlarında Alibaba’nın Qwen modeli",
+      "summary": "Apple, iOS 27.3 ile Apple Intelligence’ı anakara Çin’de 18 özellikle kullanıma açtı. Siri’nin genel bilgi soruları, Yazma Araçları’ndaki Compose ve Görsel Zekâ’nın bir kısmı Qwen ile çalışıyor; kullanım için Qwen hesabı veya Apple ile giriş gerekiyor. Siri AI ise Çin’de henüz yok.",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm"
     }
   ]
 }
