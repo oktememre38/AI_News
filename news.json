@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T10:50:00Z",
+  "checked": "2026-12-15T12:46:38Z",
   "items": [
     {
       "id": "2026-12-14-anthropic-41-proofs-verified",
@@ -1591,6 +1591,16 @@
       "summary": "MiniMax, M4 ile aynı zekâyı sunan ama 200’ün üzerinde token/sn hızıyla çalışan Highspeed sürümünü yayına aldı. API fiyatı milyon token başına 1,60 dolar girdi, 6,20 dolar çıktı olarak açıklandı.",
       "source": "MiniMax (X)",
       "url": "https://x.com/MiniMax_AI/status/2132492682094133596"
+    },
+    {
+      "id": "2026-12-15-alibaba-happyoyster-1-5",
+      "date": "2026-12-15",
+      "added": "2026-12-15T12:46:38Z",
+      "cat": "model",
+      "title": "Alibaba, gerçek zamanlı dünya modeli HappyOyster 1.5’i tanıttı",
+      "summary": "Alibaba, metin, görsel ve ses girdisiyle etkileşimli sanal ortamlar üreten HappyOyster 1.5’i duyurdu. Model yaklaşık bir saniyelik tepkiyle çalışıyor, 720p videoyu ses eşliğinde üç dakikadan uzun süre kesintisiz üretiyor ve çalışırken karakter ya da sahne değiştirmeye izin veriyor. Erişim ve fiyat bilgisi henüz paylaşılmadı.",
+      "source": "GuruFocus",
+      "url": "https://gurufocus.com/news/9256615/alibaba-baba-launches-happyoyster-15-world-model-with-realtime-video-generation"
     }
   ]
 }
