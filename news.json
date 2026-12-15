@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T18:48:16Z",
+  "checked": "2026-12-15T20:54:28Z",
   "items": [
     {
       "id": "2026-12-15-google-lyria-4",
@@ -1631,6 +1631,46 @@
       "summary": "İstanbul merkezli Next Big App, 13,9 milyon parametreli Nilly Mini’yi tanıttı. Model tek bir CPU çekirdeğinde internetsiz çalışıyor ve tutar, IBAN, takip numarası gibi kritik bilgileri doğru seslendirmeyi hedefliyor. Başarı oranları şirketin kendi testlerine dayanıyor.",
       "source": "Webrazzi",
       "url": "https://webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini"
+    },
+    {
+      "id": "2026-12-15-openai-federal-ai-agency-proposal",
+      "date": "2026-12-15",
+      "added": "2026-12-15T20:54:28Z",
+      "cat": "research",
+      "title": "OpenAI, ABD’de yapay zekâ kurumu ve uluslararası bir eş yapı öneriyor",
+      "summary": "Altman’ın G20’de gündeme getirdiği öneriye göre yeni federal kurum en güçlü sistemlere sınır koyacak, geliştirmeyi denetleyecek ve ölçütleri karşılamayan şirketlerden riskleri gidermeden ilerlememesini isteyecek. Kurum henüz bir öneri aşamasında.",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+      "id": "2026-12-15-anthropic-scaling-agents-report",
+      "date": "2026-12-15",
+      "added": "2026-12-15T20:54:28Z",
+      "cat": "research",
+      "title": "Anthropic: Şirket içinde aynı anda 43 bin yapay zekâ ajanı çalışıyor",
+      "summary": "Anthropic’in kendi verilerine göre ekimde en yaygın iç platformunda yaklaşık 5.300 çalışana karşılık 43 bin ajan eş zamanlı çalıştı. Rapor büyük ajan ekiplerinin işi hızlandırdığını, ancak izin döngüsü gibi yeni aksaklıklar da ürettiğini gösteriyor.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/anthropic-says-43000-claude-agents-now-run-at-once-versus-5300-staff/"
+    },
+    {
+      "id": "2026-12-15-ai-labs-russian-recruitment-network",
+      "date": "2026-12-15",
+      "added": "2026-12-15T20:54:28Z",
+      "cat": "research",
+      "title": "Anthropic, OpenAI ve Meta, Rus ordusuna adam toplayan yapay zekâ destekli ağı kapattı",
+      "summary": "Şirketler, yabancıları aldatıcı yöntemlerle Rus ordusuna çekmek için Claude ve Codex gibi araçları kullanan ağın hesaplarını engelledi. OpenAI’a göre operasyonun arkasında SKALA Technologies var; olay, yapay zekânın kötüye kullanımına karşı ortak takibin somut bir örneği.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/"
+    },
+    {
+      "id": "2026-12-15-meb-ai-inspection-assistant",
+      "date": "2026-12-15",
+      "added": "2026-12-15T20:54:28Z",
+      "cat": "turkey",
+      "title": "MEB, yapay zekâ destekli teftiş mevzuat asistanını tanıttı",
+      "summary": "Asistan ilgili kanun, yönetmelik ve genelgeleri tarayıp her yanıtın dayandığı maddeyi gösteriyor. Müfettişler, ilçe millî eğitim müdürleri, okul müdürleri ve diğer yöneticilerin mevzuatı ortak bir zeminde yorumlaması hedefleniyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-destekli-teftis-mevzuat-asistaninin-tanitim-programi-duzenlendi/4160356"
     }
   ]
 }
