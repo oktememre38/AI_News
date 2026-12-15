@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T08:46:31Z",
+  "checked": "2026-12-15T10:50:00Z",
   "items": [
     {
       "id": "2026-12-14-anthropic-41-proofs-verified",
@@ -1581,6 +1581,16 @@
       "summary": "Apple, iOS 27.3 ile Apple Intelligence’ı anakara Çin’de 18 özellikle kullanıma açtı. Siri’nin genel bilgi soruları, Yazma Araçları’ndaki Compose ve Görsel Zekâ’nın bir kısmı Qwen ile çalışıyor; kullanım için Qwen hesabı veya Apple ile giriş gerekiyor. Siri AI ise Çin’de henüz yok.",
       "source": "Tech Times",
       "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm"
+    },
+    {
+      "id": "2026-12-14-minimax-m4-highspeed",
+      "date": "2026-12-14",
+      "added": "2026-12-15T10:50:00Z",
+      "cat": "model",
+      "title": "MiniMax, M4’ün 2-3 kat hızlı Highspeed sürümünü API’ye açtı",
+      "summary": "MiniMax, M4 ile aynı zekâyı sunan ama 200’ün üzerinde token/sn hızıyla çalışan Highspeed sürümünü yayına aldı. API fiyatı milyon token başına 1,60 dolar girdi, 6,20 dolar çıktı olarak açıklandı.",
+      "source": "MiniMax (X)",
+      "url": "https://x.com/MiniMax_AI/status/2132492682094133596"
     }
   ]
 }
