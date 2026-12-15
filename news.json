@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T12:46:38Z",
+  "checked": "2026-12-15T14:48:09Z",
   "items": [
     {
       "id": "2026-12-14-anthropic-41-proofs-verified",
@@ -1601,6 +1601,16 @@
       "summary": "Alibaba, metin, görsel ve ses girdisiyle etkileşimli sanal ortamlar üreten HappyOyster 1.5’i duyurdu. Model yaklaşık bir saniyelik tepkiyle çalışıyor, 720p videoyu ses eşliğinde üç dakikadan uzun süre kesintisiz üretiyor ve çalışırken karakter ya da sahne değiştirmeye izin veriyor. Erişim ve fiyat bilgisi henüz paylaşılmadı.",
       "source": "GuruFocus",
       "url": "https://gurufocus.com/news/9256615/alibaba-baba-launches-happyoyster-15-world-model-with-realtime-video-generation"
+    },
+    {
+      "id": "2026-12-15-nilly-mini-turkish-tts",
+      "date": "2026-12-15",
+      "added": "2026-12-15T14:48:09Z",
+      "cat": "turkey",
+      "title": "Next Big App’ten çağrı merkezleri için Türkçe ses modeli Nilly Mini",
+      "summary": "İstanbul merkezli Next Big App, 13,9 milyon parametreli Nilly Mini’yi tanıttı. Model tek bir CPU çekirdeğinde internetsiz çalışıyor ve tutar, IBAN, takip numarası gibi kritik bilgileri doğru seslendirmeyi hedefliyor. Başarı oranları şirketin kendi testlerine dayanıyor.",
+      "source": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/15/next-big-appin-cagri-merkezlerine-ozel-gelistirdigi-turkce-ses-modeli-nilly-mini"
     }
   ]
 }
