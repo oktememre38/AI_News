@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T16:48:21Z",
+  "checked": "2026-12-15T18:48:16Z",
   "items": [
+    {
+      "id": "2026-12-15-google-lyria-4",
+      "date": "2026-12-15",
+      "added": "2026-12-15T18:48:16Z",
+      "cat": "model",
+      "title": "Google, düzenlenebilir müzik modeli Lyria 4’ü yayınladı",
+      "summary": "Google’ın yeni müzik modeli, ses referanslarıyla çalışabiliyor, enstrüman kanallarını üretip değiştirebiliyor, seçilen bölümleri ve sözleri yeniden yazabiliyor. Böylece şarkının tamamını baştan üretmeden parça parça düzenleme yapılabiliyor; model Google Flow Music’te kullanıma açıldı.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+      "id": "2026-12-15-nvidia-nemotron-35-decision",
+      "date": "2026-12-15",
+      "added": "2026-12-15T18:48:16Z",
+      "cat": "model",
+      "title": "NVIDIA’dan ajan kararları için açık model: Nemotron 3.5 Decision",
+      "summary": "8 milyar parametreli model metin üretmek yerine verilen seçeneklere olasılık atıyor; istek yönlendirme, eylem denetimi ve önceliklendirme gibi ajan adımları için tasarlandı. NVIDIA karar başına ortanca süreyi yaklaşık 18 milisaniye olarak bildiriyor; model Hugging Face’te ticari kullanıma açık.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/nvidias-open-nemotron-35-decision-model-picks-answers-in-about-18-ms/"
+    },
     {
       "id": "2026-12-14-anthropic-41-proofs-verified",
       "date": "2026-12-14",
