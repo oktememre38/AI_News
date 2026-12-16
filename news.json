@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T18:58:57Z",
+  "checked": "2026-12-16T20:49:05Z",
   "items": [
+    {
+      "id": "2026-12-16-google-ftc-coppa-gemini-settlement",
+      "date": "2026-12-16",
+      "added": "2026-12-16T20:49:05Z",
+      "cat": "research",
+      "title": "Google, Gemini ve çocuk gizliliği davasında 1 milyar dolar ödeyecek",
+      "summary": "FTC, Google’ı Gemini’yi 13 yaş altına ebeveyn izni olmadan açmakla suçluyordu. Uzlaşma kapsamında okullar Arama’nın yapay zekâsız sürümünü seçebilecek, ebeveynlere de benzer denetim sunulacak. Bu, bugüne kadarki en büyük COPPA cezası.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
     {
       "id": "2026-12-16-china-readout-trump-chip-exports",
       "date": "2026-12-16",
