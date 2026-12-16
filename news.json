@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T10:58:55Z",
+  "checked": "2026-12-16T12:54:17Z",
   "items": [
     {
       "id": "2026-12-15-trump-g20-ai-regulation-china-talks",
@@ -1861,6 +1861,66 @@
       "summary": "Anthropic, yapay zekâ geliştirme hızına dair METR raporunun karartılmamış halini gizli inceleme için bile paylaşmayı ikinci kez reddetti. Şirket, gizlenen bilgilerin rakipleri hızlandırabileceğini savunuyor; olay, öncü laboratuvarların dış denetime ne kadar açık olacağı tartışmasını büyütüyor.",
       "source": "The Decoder",
       "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
+    },
+    {
+      "id": "2026-12-16-four-states-sue-ai-labs",
+      "date": "2026-12-16",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "research",
+      "title": "Dört ABD eyaletinden yapay zekâ şirketlerine dava: Yeni model geliştirmeyi durdurun",
+      "summary": "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Alibaba, Moonshot ve Z.ai’a dava açtı. ABD’li şirketlerin güvenlik standardı sağlanana dek en ileri modelleri geliştirip yayınlamasının engellenmesini ve bağımsız denetçiler atanmasını istiyorlar.",
+      "source": "Quartz",
+      "url": "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+    },
+    {
+      "id": "2026-12-16-seedance-2-6",
+      "date": "2026-12-16",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "model",
+      "title": "ByteDance, video modeli Seedance 2.6’yı tanıttı",
+      "summary": "ByteDance, Şanghay’daki Volcano Engine konferansında amiral gemisi ve Flash sürümleriyle Seedance 2.6’yı duyurdu. Model hareket tutarlılığı, komuta uyum, video düzenleme ve klip uzatmada iyileşme getiriyor; API erişimi sonradan açılacak.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/"
+    },
+    {
+      "id": "2026-12-16-copilot-mistral-large-4-grok",
+      "date": "2026-12-16",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "model",
+      "title": "Microsoft Copilot’a Mistral Large 4 geliyor, Grok genel kullanıma açıldı",
+      "summary": "Microsoft, Fransız Mistral’in Large 4 modelini erken erişim programındaki müşteriler için Copilot Cowork’e eklemeye başladı. xAI’nin Grok modeli de Copilot’ta genel kullanıma sunuldu; böylece Copilot’taki model seçenekleri genişliyor.",
+      "source": "The Independent AI",
+      "url": "https://theindependentai.com/news/2026-12-16/microsoft-copilot-adds-mistral-large-4"
+    },
+    {
+      "id": "2026-12-15-nvidia-halts-china-shipments",
+      "date": "2026-12-15",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "research",
+      "title": "Nvidia’nın Çin’e izinli yapay zekâ çiplerinin sevkiyatını da durdurduğu bildirildi",
+      "summary": "Reuters’ın iki kaynağa dayanan haberine göre Nvidia, ABD ihracat kurallarına uygun L20 ve RTX Pro serisi çiplerin Çin’e sevkiyatını durdurdu. Şirket yorum talebine hemen yanıt vermedi; karar Çinli teknoloji devlerinin bekleyen büyük siparişlerini etkileyebilir.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-china-shipments-185149730.html"
+    },
+    {
+      "id": "2026-12-15-gemini-4-science-pilot",
+      "date": "2026-12-15",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "research",
+      "title": "Google, Gemini’nin bilimde elde ettiği sonuçları paylaştı ve ücretsiz programı genişletiyor",
+      "summary": "Google; kuantum belleğe dair Lean ile doğrulanmış bir ispat, 800’den fazla enzimin tasarımı ve yaygın simülasyon yazılımlarının hızlandırılması gibi örnekler yayımladı. 10 binden fazla araştırmacının katıldığı ücretsiz pilot programa bekleme listesiyle yeni başvuru alınıyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "2026-12-15-florida-subpoenas-meta-muse",
+      "date": "2026-12-15",
+      "added": "2026-12-16T12:54:17Z",
+      "cat": "research",
+      "title": "Florida, veri erişimi kaygısıyla Meta’nın Muse ajanı için mahkeme celbi gönderdi",
+      "summary": "Florida Başsavcılığı, Muse’un kullanıcıların mesajlarını açık izin olmadan okuduğu iddiaları üzerine Meta’ya celp gönderdi. Montana’nın öncülüğündeki çok eyaletli soruşturma, rehber verilerinin toplanmasını ve çocukların kullanımını da inceliyor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena"
     }
   ]
 }
