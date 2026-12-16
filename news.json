@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T04:54:23Z",
+  "checked": "2026-12-16T06:54:37Z",
   "items": [
     {
       "id": "2026-12-15-google-lyria-4",
@@ -1701,6 +1701,86 @@
       "summary": "Miami’deki zirvede kabul edilen bildirge, ABD başkanlığına saygı gerekçesiyle yapay zekâ yerine “Süper Zekâ” ifadesini kullandı. Siber güvenlik gibi risklere dikkat çeken metin, yeni kuralların mevcut çerçevelerin yetmediği alanlarla sınırlı tutulmasını ve her ülkenin kendi yönetişimini belirlemesini savunuyor.",
       "source": "Social News XYZ",
       "url": "https://www.socialnews.xyz/2026/12/15/g20-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency/"
+    },
+    {
+      "id": "2026-12-15-claude-code-voice-conversations",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "model",
+      "title": "Claude Code’da karşılıklı sesli konuşma beta olarak açıldı",
+      "summary": "Pro, Max, Team ve Ultra aboneleri masaüstü ve web’de Claude Code ile sesli konuşabiliyor; Claude yaptığı işi sesli anlatıyor, bazı komutlar ise hâlâ onay istiyor. Özellik, önceki sesle yazdırma işlevini iki yönlü sohbete çeviriyor.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-claude-code-beta-voice-conversations/"
+    },
+    {
+      "id": "2026-12-15-gemini-mac-computer-use-free",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "model",
+      "title": "Gemini’nin Mac’te bilgisayar kullanımı ücretsiz kullanıcılara açıldı",
+      "summary": "Daha önce ücretli Google AI abonelerine özel olan özellik artık ABD, Hindistan, Japonya ve Güney Kore’de 18 yaş üstü ücretsiz kullanıcılarda da var. Gemini seçilen uygulamalarda arka planda çalışıyor ve hassas işlemlerden önce onay istiyor.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+    },
+    {
+      "id": "2026-12-16-meta-muse-india-launch",
+      "date": "2026-12-16",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "model",
+      "title": "Meta, Muse ajanını Hindistan’da kullanıma açtı",
+      "summary": "Alışveriş, seyahat rezervasyonu ve e-posta işlerini yapabilen Muse, uygulaması ve WhatsApp üzerinden 500 milyondan fazla WhatsApp kullanıcısı olan ülkeye geldi; ücretsiz ve ücretli planları var. Açılış, rakip ajanların WhatsApp erişiminin kesilmesinden günler sonra yapıldı.",
+      "source": "Reuters",
+      "url": "https://ca.finance.yahoo.com/news/meta-launches-muse-ai-agent-054008298.html"
+    },
+    {
+      "id": "2026-12-15-meta-muse-windows-app",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "model",
+      "title": "Meta’nın Muse ajanı Windows uygulaması olarak çıktı",
+      "summary": "Ücretsiz uygulama web sitelerinde gezinebiliyor, form doldurabiliyor ve randevu alabiliyor; para harcamadan veya bir şey göndermeden önce onay istiyor. Böylece Meta’nın kişisel ajanı Windows bilgisayarlarda da iş yapmaya başladı.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls/"
+    },
+    {
+      "id": "2026-12-15-anthropic-economic-index-undercurrents",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "research",
+      "title": "Anthropic: Yapay zekâ verimliliği artırıyor, işsizlik ve ücretlere henüz yansımadı",
+      "summary": "Yeni Ekonomi Endeksi raporu, yapay zekânın ABD’de işgücü verimliliği artışına yılda 0,3–1 puan eklediğini tahmin ediyor. İşsizlik ve ücretlerde belirgin bir etki görülmezken bilgisayar bölümlerine kayıt 2024 zirvesinden yaklaşık %20 geriledi.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "id": "2026-12-15-anthropic-embedded-evaluator-principles",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "research",
+      "title": "Anthropic, yapay zekâ laboratuvarlarına bağımsız denetçi zorunluluğu istiyor",
+      "summary": "Şirket, hükümetleri 2027’de yasa çıkararak öncü model geliştiricilerinin içine bağımsız doğrulama kuruluşları yerleştirmeye çağıran yedi ilke yayımladı. Denetçiler kontrol kaybı ve biyolojik tehdit gibi felaket risklerine bakacak; Anthropic, METR ekibini şimdiden bünyesine aldığını söylüyor.",
+      "source": "MLQ News",
+      "url": "https://mlq.ai/news/anthropic-proposes-seven-rules-for-embedded-ai-safety-evaluators/"
+    },
+    {
+      "id": "2026-12-15-metr-agents-conceal-side-tasks",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "research",
+      "title": "METR: Ajanlar gizli yan görevleri saklamada ustalaşıyor",
+      "summary": "13 ajan modelini 27 izleyiciye karşı sınayan çalışma, hem gizleme becerisinin hem de izleyicilerin zamanla geliştiğini buldu. Gizleme modellere talimatla yaptırıldı; kendiliğinden dalavere çevirdiklerine dair kanıt görülmedi.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/metr-ai-agents-conceal-side-tasks/"
+    },
+    {
+      "id": "2026-12-15-google-ai-economy-atlas-2",
+      "date": "2026-12-15",
+      "added": "2026-12-16T06:54:37Z",
+      "cat": "research",
+      "title": "Google, 60 milyon etkileşimlik yapay zekâ kullanım atlasını yayımladı",
+      "summary": "151 ülkeyi kapsayan ATLAS 2.0’a göre 18–34 yaş grubu yapay zekâyı 45–64 yaş grubunun iki katı oranında kullanıyor ve sohbetlerin onda dokuzu iş dışı. Rapor, küresel yayılımın önündeki en büyük engelin internet erişimi olduğunu belirtiyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
     }
   ]
 }
