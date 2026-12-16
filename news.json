@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T12:54:17Z",
+  "checked": "2026-12-16T14:48:36Z",
   "items": [
+    {
+      "id": "2026-12-15-claude-science-in-claude",
+      "date": "2026-12-15",
+      "added": "2026-12-16T14:48:36Z",
+      "cat": "model",
+      "title": "Claude Science ayrı uygulamadan Claude’un içine taşındı",
+      "summary": "Anthropic, beta aşamasındaki bilim çalışma ortamı Claude Science’ı web ve masaüstündeki Claude’a ekledi; ücretli planlarda ek ücret yok. Team ve Enterprise kullanıcıları çalışmalarını ekip içinde paylaşabiliyor. Bağımsız uygulama Enterprise dışındaki planlarda 16 Aralık’ta, Enterprise’da 8 Ocak 2027’de kapanıyor.",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
+    },
     {
       "id": "2026-12-15-trump-g20-ai-regulation-china-talks",
       "date": "2026-12-15",
