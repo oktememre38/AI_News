@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T14:48:36Z",
+  "checked": "2026-12-16T16:58:55Z",
   "items": [
     {
       "id": "2026-12-15-claude-science-in-claude",
@@ -1931,6 +1931,36 @@
       "summary": "Florida Başsavcılığı, Muse’un kullanıcıların mesajlarını açık izin olmadan okuduğu iddiaları üzerine Meta’ya celp gönderdi. Montana’nın öncülüğündeki çok eyaletli soruşturma, rehber verilerinin toplanmasını ve çocukların kullanımını da inceliyor.",
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena"
+    },
+    {
+      "id": "2026-12-16-google-gemini-titanium",
+      "date": "2026-12-16",
+      "added": "2026-12-16T16:58:55Z",
+      "cat": "model",
+      "title": "Google, siber savunma modeli Gemini Titanium’u onaylı ortaklara açtı",
+      "summary": "Açık bulma, yama ve tersine mühendislik için geliştirilen model genel kullanıma sunulmuyor; yalnızca sıkı denetimden geçen ortaklar Fairwind Beacon programıyla erişebiliyor. Google, testlerde Chromium’da daha önce bilinmeyen 140 güvenlik açığı bulunduğunu bildirdi.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "2026-12-16-sign-in-with-claude",
+      "date": "2026-12-16",
+      "added": "2026-12-16T16:58:55Z",
+      "cat": "model",
+      "title": "“Claude ile giriş yap” beta olarak açıldı",
+      "summary": "Geliştiriciler artık kullanıcılarına Claude hesabıyla kayıt ve oturum açma seçeneği sunabiliyor. Uygulama yalnızca onaylanan ad ve e-posta gibi bilgileri alıyor; kullanıcı adına Claude’u kullanamıyor veya ücret yansıtamıyor.",
+      "source": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
+    },
+    {
+      "id": "2026-12-15-us-house-safe-trace-ai-bills",
+      "date": "2026-12-15",
+      "added": "2026-12-16T16:58:55Z",
+      "cat": "research",
+      "title": "ABD Temsilciler Meclisi’nde açık model indirmelerine kimlik kaydı öneren tasarı gündemde",
+      "summary": "9 Aralık’ta sunulan TRACE tasarısı, yabancı rakip ülkelerle bağlantılı güçlü modelleri indiren ve yükleyenlerin platformlarca kaydedilmesini istiyor. Ayrıca yayımlanan SAFE AI taslağı ise öncü model geliştiricilerine bağımsız değerlendirme zorunluluğu ve zararlardan sorumluluk getiriyor.",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/two-ai-bills-could-let-191138414.html"
     }
   ]
 }
