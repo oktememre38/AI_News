@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T08:55:02Z",
+  "checked": "2026-12-16T10:58:55Z",
   "items": [
     {
       "id": "2026-12-15-trump-g20-ai-regulation-china-talks",
@@ -1831,6 +1831,36 @@
       "summary": "151 ülkeyi kapsayan ATLAS 2.0’a göre 18–34 yaş grubu yapay zekâyı 45–64 yaş grubunun iki katı oranında kullanıyor ve sohbetlerin onda dokuzu iş dışı. Rapor, küresel yayılımın önündeki en büyük engelin internet erişimi olduğunu belirtiyor.",
       "source": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "id": "2026-12-15-sakana-code-fugu-max-v2",
+      "date": "2026-12-15",
+      "added": "2026-12-16T10:58:55Z",
+      "cat": "model",
+      "title": "Sakana AI, açık kaynak kodlama ajanı Sakana Code’u çıkardı",
+      "summary": "Japon Sakana AI, macOS ve Linux için Sakana Code adlı kodlama ajanını erken erişime açtı; çekirdek kodu Apache 2.0 lisanslı. Ajanın varsayılan yönlendirme modeli Fugu Max v2 de önceki sürümden daha düşük token fiyatlarıyla geliyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/"
+    },
+    {
+      "id": "2026-12-14-apple-delays-live-rewind-siri-recap",
+      "date": "2026-12-14",
+      "added": "2026-12-16T10:58:55Z",
+      "cat": "model",
+      "title": "Apple, sürekli dinleyen Apple Watch özelliklerini erteledi",
+      "summary": "Apple, konuşmaları dinleyip yazıya döken ve özetleyen Live Rewind ile Siri Recap özelliklerinin genel kullanıma sunulmasını tarih vermeden erteledi. Gizlilik tepkilerinin ardından gelen kararla iki özellik şimdilik yalnızca beta sürümlerinde kalıyor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai"
+    },
+    {
+      "id": "2026-12-15-anthropic-rejects-uk-metr-request",
+      "date": "2026-12-15",
+      "added": "2026-12-16T10:58:55Z",
+      "cat": "research",
+      "title": "Anthropic, İngiliz milletvekillerine sansürsüz METR raporunu vermedi",
+      "summary": "Anthropic, yapay zekâ geliştirme hızına dair METR raporunun karartılmamış halini gizli inceleme için bile paylaşmayı ikinci kez reddetti. Şirket, gizlenen bilgilerin rakipleri hızlandırabileceğini savunuyor; olay, öncü laboratuvarların dış denetime ne kadar açık olacağı tartışmasını büyütüyor.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
     }
   ]
 }
