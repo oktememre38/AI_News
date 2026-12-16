@@ -1,7 +1,47 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T16:58:55Z",
+  "checked": "2026-12-16T18:58:57Z",
   "items": [
+    {
+      "id": "2026-12-16-china-readout-trump-chip-exports",
+      "date": "2026-12-16",
+      "added": "2026-12-16T18:58:57Z",
+      "cat": "research",
+      "title": "Pekin: Trump, Xi’ye Çin’e daha fazla çip ihraç etmeye hazır olduklarını söyledi",
+      "summary": "Çin Dışişleri Bakanlığı’na göre Miami’deki görüşmede iki taraf çip alanında iş birliğinde anlaştı; hangi çiplerin kastedildiği belirtilmedi. Çin’in açıklamasında, Trump’ın en önemli gündem olacağını söylediği yapay zekâ güvenlik sınırlarından söz edilmedi.",
+      "source": "CNN",
+      "url": "https://www.wxow.com/news/international/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-s-foreign/article_750ea6f5-3abb-5c86-9f55-86a95de8b7dc.html"
+    },
+    {
+      "id": "2026-12-16-blacklight-rng-data-papers",
+      "date": "2026-12-16",
+      "added": "2026-12-16T18:58:57Z",
+      "cat": "research",
+      "title": "Yapay zekâ taraması 500’den fazla makalede rastgele üretilmiş veri izi buldu",
+      "summary": "Blacklight Science, bir milyonu aşkın çalışmayı tarayıp rastgele sayı üreteci çıktısının ölçüm gibi sunulduğundan şüphelenilen 500’den fazla makale işaretledi. Kasıt mı hata mı olduğu belli değil; eleştirmenler yöntemin yeterince açıklanmadığını söylüyor.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/"
+    },
+    {
+      "id": "2026-12-16-anthropic-arm-model-hardware-standard",
+      "date": "2026-12-16",
+      "added": "2026-12-16T18:58:57Z",
+      "cat": "model",
+      "title": "Anthropic ve Arm, yapay zekâ ajanlarının cihaz kullanma standardını genişletiyor",
+      "summary": "Arm, ajanların fiziksel cihazları güvenlik sınırları içinde çalıştırmasını sağlayan Model Hardware Standard’ın ortak geliştiricisi oldu. Standarda cihaz filolarını ağ üzerinden yönetme ve düşük güçlü çip desteği eklendi; açık kaynak yapılması planlanıyor.",
+      "source": "R&D World",
+      "url": "https://www.rdworldonline.com/anthropic-arm-model-hardware-standard-ai-agents/"
+    },
+    {
+      "id": "2026-12-16-meta-muse-smart-glasses",
+      "date": "2026-12-16",
+      "added": "2026-12-16T18:58:57Z",
+      "cat": "model",
+      "title": "Meta’nın Muse ajanı akıllı gözlüklere geldi",
+      "summary": "ABD’deki kullanıcılar Muse ile artık Ray-Ban, Oakley ve Meta gözlükleri üzerinden konuşabiliyor; özellik deneme aşamasında. Ajan el ilanındaki bir etkinliği takvime ekleyebiliyor, ancak navigasyon ve bazı müzik uygulamaları henüz desteklenmiyor.",
+      "source": "Daily AI Brief",
+      "url": "https://dailyaibrief.com/news/meta-muse-ai-agent-smart-glasses-beta-vIKk8CCv"
+    },
     {
       "id": "2026-12-15-claude-science-in-claude",
       "date": "2026-12-15",
