@@ -1,7 +1,57 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T06:54:37Z",
+  "checked": "2026-12-16T08:55:02Z",
   "items": [
+    {
+      "id": "2026-12-15-trump-g20-ai-regulation-china-talks",
+      "date": "2026-12-15",
+      "added": "2026-12-16T08:55:02Z",
+      "cat": "research",
+      "title": "Trump, G20’de küresel yapay zekâ düzenlemesine karşı çıktı, Çin ile görüşmeye kapı araladı",
+      "summary": "ABD Başkanı, yapay zekâ görüşmelerine ABD ile Çin’in öncülük edeceğini ve iki ülkenin güvenlik sınırları koyup koymamayı konuşacağını söyledi. Bu tutum, küresel bir düzenlemenin yakın vadede zor olduğunu gösteriyor.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/americas/g20-summit-trump-rejects-global-ai-safeguards-as-world-leaders-raise-concerns-1.500785241"
+    },
+    {
+      "id": "2026-12-15-gpt-6-cyber-nginx-runtime-exploit",
+      "date": "2026-12-15",
+      "added": "2026-12-16T08:55:02Z",
+      "cat": "research",
+      "title": "OpenAI: GPT-6 Cyber, istismar kodunu çalışan sunucuya göre anında uyarlayabiliyor",
+      "summary": "Kontrollü testte model, yoğun yük altındaki bir NGINX sunucusunda sabit kodlu istismarın başaramadığı kod çalıştırmayı saldırıyı anlık ayarlayarak başardı. Sonuç tek bir açıkla sınırlı, ancak savunmacılar için yamaların önemini artırıyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"
+    },
+    {
+      "id": "2026-12-15-ai-hulud-coding-agent-worm",
+      "date": "2026-12-15",
+      "added": "2026-12-16T08:55:02Z",
+      "cat": "research",
+      "title": "Kodlama ajanlarını hedef alan kendini çoğaltan solucan: AI-Hulud",
+      "summary": "Air Security’nin raporladığı zararlı yazılım, ajanların her oturumda okuduğu AGENTS.md ve CLAUDE.md gibi dosyalara komut yerleştirip kimlik bilgilerini çalıyor ve depolar üzerinden yayılıyor. Şimdiye kadar 50 hesapta 385 depoya ulaştığı bildiriliyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "id": "2026-12-15-allstate-ai-driven-cyberattacks",
+      "date": "2026-12-15",
+      "added": "2026-12-16T08:55:02Z",
+      "cat": "research",
+      "title": "Sigorta devi Allstate: Büyük sistem kesintisinin arkasında yapay zekâ destekli saldırılar var",
+      "summary": "ABD’li şirket, SEC’e yaptığı bildirimde 18 Kasım’da başlayan ve uygulamalarını kapatmasına yol açan saldırıların yapay zekâ destekli olduğunu düşündüğünü açıkladı. Soruşturma sürüyor; teknik ayrıntı veya saldırgan bilgisi paylaşılmadı.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "id": "2026-12-15-openai-beal-conjecture-proof",
+      "date": "2026-12-15",
+      "added": "2026-12-16T08:55:02Z",
+      "cat": "research",
+      "title": "OpenAI, Beal sanısını yapay zekâ modeliyle ispatladığını öne sürdü",
+      "summary": "Şirket, adı açıklanmayan dahili bir modelin ürettiği ispat metnini ve ana teoremi makineyle denetleyen Lean kodunu yayımladı. Ödüllü sayılar kuramı problemi için sunulan çalışma henüz hakem değerlendirmesinden geçmedi.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+    },
     {
       "id": "2026-12-15-google-lyria-4",
       "date": "2026-12-15",
