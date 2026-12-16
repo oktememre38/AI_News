@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-15T20:54:28Z",
+  "checked": "2026-12-16T04:54:23Z",
   "items": [
     {
       "id": "2026-12-15-google-lyria-4",
@@ -1671,6 +1671,36 @@
       "summary": "Asistan ilgili kanun, yönetmelik ve genelgeleri tarayıp her yanıtın dayandığı maddeyi gösteriyor. Müfettişler, ilçe millî eğitim müdürleri, okul müdürleri ve diğer yöneticilerin mevzuatı ortak bir zeminde yorumlaması hedefleniyor.",
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-destekli-teftis-mevzuat-asistaninin-tanitim-programi-duzenlendi/4160356"
+    },
+    {
+      "id": "2026-12-15-gemini-decision-2",
+      "date": "2026-12-15",
+      "added": "2026-12-16T04:54:23Z",
+      "cat": "model",
+      "title": "Google, hızlı karar modeli Gemini Decision 2’yi yayınladı",
+      "summary": "Google DeepMind, metin üretmek yerine önceden tanımlı seçeneklere olasılık puanı veren modelinin yeni sürümünü çıkardı. Metin, görsel, ses, video ve PDF alan model 120-170 ms’de yanıt veriyor; fiyat milyon girdi tokeni başına 0,10 dolarda kaldı, çıktı ücretsiz.",
+      "source": "StreetInsider",
+      "url": "https://www.streetinsider.com/Corporate+News/Google+releases+Gemini+Decision+2+model+at+same+$0.10+per+1M+token+price/27479845.html"
+    },
+    {
+      "id": "2026-12-14-openai-no-full-rsi",
+      "date": "2026-12-14",
+      "added": "2026-12-16T04:54:23Z",
+      "cat": "research",
+      "title": "OpenAI: Tam özyinelemeli kendini geliştirmenin peşinde değiliz",
+      "summary": "OpenAI, yapay zekânın insan denetimi olmadan kendi ardıllarını geliştirmesini hedeflemediğini açıkladı; insanların sistemleri anlayabilmesi uğruna daha yavaş ilerlemeyi kabul edeceğini söyledi. Yeni sistemlerin eğitimi ve kullanımı, insanlarca incelenen güvenlik gerekçelerine bağlanacak.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding/"
+    },
+    {
+      "id": "2026-12-15-g20-doral-declaration-ai",
+      "date": "2026-12-15",
+      "added": "2026-12-16T04:54:23Z",
+      "cat": "research",
+      "title": "G20 bildirgesi yapay zekâyı “Süper Zekâ” adıyla andı",
+      "summary": "Miami’deki zirvede kabul edilen bildirge, ABD başkanlığına saygı gerekçesiyle yapay zekâ yerine “Süper Zekâ” ifadesini kullandı. Siber güvenlik gibi risklere dikkat çeken metin, yeni kuralların mevcut çerçevelerin yetmediği alanlarla sınırlı tutulmasını ve her ülkenin kendi yönetişimini belirlemesini savunuyor.",
+      "source": "Social News XYZ",
+      "url": "https://www.socialnews.xyz/2026/12/15/g20-declaration-calls-ai-super-intelligence-out-of-respect-for-us-presidency/"
     }
   ]
 }
