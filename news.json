@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T10:55:07Z",
+  "checked": "2026-12-17T12:49:55Z",
   "items": [
     {
       "id": "2026-12-16-cormind-sstek-investment",
@@ -2131,6 +2131,26 @@
       "summary": "Anthropic’in Outlook eklentisi gelen kutusunu düzenliyor, yanıt taslağı ve takvim kaydı hazırlıyor. Pro, Max, Team ve Enterprise kullanıcılarına açık olan eklenti e-postayı kendisi göndermiyor; taslaklar kullanıcının onayını bekliyor.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/anthropic-launches-claude-for-outlook-across-all-paid-plans/"
+    },
+    {
+      "id": "2026-12-17-tsinghua-gpt63-elliptic-curve",
+      "date": "2026-12-17",
+      "added": "2026-12-17T12:49:55Z",
+      "cat": "research",
+      "title": "Araştırmacı, GPT-6.3 Astra ile eliptik eğri şifrelemesine yeni bir kuramsal saldırı geliştirdi",
+      "summary": "Tsinghua’dan Kaiyi Zhang, eliptik eğri ayrık logaritma problemi için alt üstel sürede çalışan bir algoritma öne sürdü ve Lean kanıtlarını yayımladı. Yöntem bugünkü anahtar boyutlarında pratik değil, yani Bitcoin kırılmış değil; iddia henüz geniş çapta doğrulanmadı.",
+      "source": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/gpt-6-3-attack-bitcoin-elliptic-curves/"
+    },
+    {
+      "id": "2026-12-17-ergene-riverguard-ai",
+      "date": "2026-12-17",
+      "added": "2026-12-17T12:49:55Z",
+      "cat": "turkey",
+      "title": "Ergene Nehri’ndeki kirlilik yapay zekâ destekli kameralarla izleniyor",
+      "summary": "Tekirdağ Namık Kemal Üniversitesi ile Ergene Belediyesi’nin AB destekli RiverGuard-AI projesinde nehir beş noktadan kameralarla 24 saat takip ediliyor. Amaç, plastik ve mikro kirleticileri izlemek ve kaçak deşarjları tespit etmek.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/ergene-nehrindeki-kirlilik-yapay-zeka-destekli-kameralarla-izleniyor/4162453"
     }
   ]
 }
