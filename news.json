@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T14:53:29Z",
+  "checked": "2026-12-17T16:48:23Z",
   "items": [
+    {
+      "id": "2026-12-17-tencent-hy-image-3-5",
+      "date": "2026-12-17",
+      "added": "2026-12-17T16:48:23Z",
+      "cat": "model",
+      "title": "Tencent, görsel modeli Hy Image 3.5’in tam sürümünü yayınladı",
+      "summary": "Tencent’in iç testlerine göre yeni sürüm, art arda düzenlemelerde tutarlılığı eylül ayındaki ön sürüme kıyasla yaklaşık yarı yarıya artırıyor. Model Yuanbao gibi Tencent uygulamalarına eklendi ve geliştiricilere Tencent Cloud üzerinden sunuluyor.",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/309022405"
+    },
     {
       "id": "2026-12-17-microsoft-amazon-join-ai-accord",
       "date": "2026-12-17",
