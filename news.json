@@ -1,7 +1,47 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T06:58:35Z",
+  "checked": "2026-12-17T08:59:43Z",
   "items": [
+    {
+      "id": "2026-12-16-cormind-sstek-investment",
+      "date": "2026-12-16",
+      "added": "2026-12-17T08:59:43Z",
+      "cat": "turkey",
+      "title": "Savunma Sanayi Teknoloji Fonu’ndan sanayi yapay zekâsı girişimi Cormind’e yatırım",
+      "summary": "Kocaeli merkezli Cormind, fabrikalarda üretim planlama, kalite ve bakım süreçlerini yapay zekâyla yöneten yazılımlar geliştiriyor. Tutarı açıklanmayan yatırım teknoloji altyapısı ve yurt dışı büyümesi için kullanılacak.",
+      "source": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/16/cormind-savunma-sanayi-teknoloji-fonu-ndan-yatirim-aldi"
+    },
+    {
+      "id": "2026-12-16-argela-pasban",
+      "date": "2026-12-16",
+      "added": "2026-12-17T08:59:43Z",
+      "cat": "turkey",
+      "title": "Argela’dan kurumlar için yapay zekâ güvenlik platformu: PASBAN",
+      "summary": "Türk Telekom grup şirketi Argela’nın platformu, hassas verileri yapay zekâ modeline gitmeden maskeliyor ve komut enjeksiyonu saldırılarına karşı koruma sağlıyor. Türkçe için eğitilmiş bir model kullanan sistem kurumun kendi veri merkezinde de çalışabiliyor.",
+      "source": "Hibya Haber Ajansı",
+      "url": "https://hibya.com/turk-telekom-yerli-cozumuyle-kurumlarin-yapay-zeka-kullaniminda-yeni-bir-donem-baslatiyor-1127256"
+    },
+    {
+      "id": "2026-12-16-house-democrats-ai-bill-of-rights",
+      "date": "2026-12-16",
+      "added": "2026-12-17T08:59:43Z",
+      "cat": "research",
+      "title": "ABD’li Demokratlar “Yapay Zekâ Haklar Bildirgesi” çerçevesini açıkladı",
+      "summary": "Temsilciler Meclisi Demokratlarının planı, öncü modellerin yayımdan önce kamu incelemesinden geçmesini, gerektiğinde kapatılabilmesini ve önemli kararlarda insan değerlendirmesi istenebilmesini öngörüyor. Metin henüz bir yasa teklifi değil.",
+      "source": "Roll Call",
+      "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+    },
+    {
+      "id": "2026-12-16-bytedance-seed-world",
+      "date": "2026-12-16",
+      "added": "2026-12-17T08:59:43Z",
+      "cat": "model",
+      "title": "ByteDance, etkileşimli dünya modeli Seed-World 1.0’ı tanıttı",
+      "summary": "Metinden veya tek görselden, gezilip değiştirilebilen sesli ve görüntülü ortamlar üreten model, kullanıcı girdisine göre her kareyi anlık oluşturuyor. Şirketin Doubao markalı ilk dünya modeli şimdilik yalnızca davetle deneniyor.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/"
+    },
     {
       "id": "2026-12-16-trump-amazon-microsoft-ai-accord",
       "date": "2026-12-16",
