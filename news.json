@@ -1,7 +1,17 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T12:49:55Z",
+  "checked": "2026-12-17T14:53:29Z",
   "items": [
+    {
+      "id": "2026-12-17-microsoft-amazon-join-ai-accord",
+      "date": "2026-12-17",
+      "added": "2026-12-17T14:53:29Z",
+      "cat": "research",
+      "title": "Microsoft ve Amazon, Beyaz Saray’ın yapay zekâ güvenlik mutabakatına katıldı",
+      "summary": "Trump’ın onayının ardından Microsoft, imzacılar arasına eklendiğini açıkladı; Amazon da mutabakatı desteklediğini duyurdu. İç denetimler, bağımsız değerlendirme ve gözetim öngören gönüllü düzenleme böylece iki büyük bulut sağlayıcısını da kapsıyor.",
+      "source": "CASRAI",
+      "url": "https://casrai.org/news/amazon-microsoft-white-house-ai-safety-accord-2026"
+    },
     {
       "id": "2026-12-16-cormind-sstek-investment",
       "date": "2026-12-16",
