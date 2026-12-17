@@ -1,7 +1,27 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T18:48:12Z",
+  "checked": "2026-12-17T21:03:32Z",
   "items": [
+    {
+      "id": "2026-12-17-meta-muse-realtime-voice-api",
+      "date": "2026-12-17",
+      "added": "2026-12-17T21:03:32Z",
+      "cat": "model",
+      "title": "Meta, sesli ajanlar için Muse Realtime Voice modelini API’ye açtı",
+      "summary": "Meta, Muse asistanının sesli konuşmalarını yürüten konuşmadan konuşmaya modeli geliştiricilere sundu. 200’den fazla hazır ses içeren model, düşük maliyet vurgusuyla OpenAI ve Google’ın gerçek zamanlı ses modelleriyle rekabet edecek.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "id": "2026-12-17-embeddinggemma-biomedicine",
+      "date": "2026-12-17",
+      "added": "2026-12-17T21:03:32Z",
+      "cat": "model",
+      "title": "Google DeepMind, açık biyomedikal arama modeli EmbeddingGemma for Biomedicine’i yayınladı",
+      "summary": "Model; tıbbi görüntüleri, klinik notları ve tek hücre verilerini ortak bir arama uzayında eşliyor. Hastane ağı içinde veya telefonda çevrimdışı çalışabilecek kadar küçük olması, hassas verilerin dışarı çıkmadan kullanılmasını sağlıyor.",
+      "source": "R&D World",
+      "url": "https://www.rdworldonline.com/google-embeddinggemma-biomedicine-medgemma-2-retrieval/"
+    },
     {
       "id": "2026-12-17-mistral-5-nano-flash-preview",
       "date": "2026-12-17",
