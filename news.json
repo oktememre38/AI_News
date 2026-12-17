@@ -1,7 +1,47 @@
 {
   "schema": 1,
-  "checked": "2026-12-16T20:49:05Z",
+  "checked": "2026-12-17T04:53:26Z",
   "items": [
+    {
+      "id": "2026-12-16-doj-breach-ai-hacking-wave",
+      "date": "2026-12-16",
+      "added": "2026-12-17T04:53:26Z",
+      "cat": "research",
+      "title": "ABD Adalet Bakanlığı, yapay zekâ destekli saldırı dalgasında ihlali inceliyor",
+      "summary": "Saldırganlar, Microsoft IIS’teki kritik bir açığı kullanarak bakanlığın kapatılmakta olan eski bir acil iletişim sistemine girdi. Araştırmacılar, saldırganların açığa çıkan kayıtlarından yapay zekâ destekli bir sızma testi aracı kullandıklarını tespit etti; veri çalındığı iddiası doğrulanmadı.",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      "id": "2026-12-16-physical-intelligence-pi1",
+      "date": "2026-12-16",
+      "added": "2026-12-17T04:53:26Z",
+      "cat": "research",
+      "title": "Physical Intelligence, robotlar için π1 modelini tanıttı",
+      "summary": "Şirket, düz İngilizce talimatları adımlara dökebilen 8 milyar parametreli robot modeli π1’i duyurdu. Modelin yaklaşık 7 dakikaya varan fiziksel görevleri sürdürebildiği belirtiliyor; önceki sürüm π0.7 için bu süre 39 saniyeydi.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/physical-intelligence-unveils-pi1-robot-model/"
+    },
+    {
+      "id": "2026-12-16-meta-muse-image-2-video-2",
+      "date": "2026-12-16",
+      "added": "2026-12-17T04:53:26Z",
+      "cat": "model",
+      "title": "Meta’nın Muse ajanı artık görsel ve video üretiyor",
+      "summary": "Meta, Muse Image 2 ve Muse Video 2 modelleriyle Muse uygulamasına görsel ve video üretimi ile düzenleme ekledi. Video modeli 30 saniyeye kadar klip oluşturuyor; şirket özelliği küçük işletmelere ve içerik üreticilerine yönelik sunuyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "id": "2026-12-16-gemini-live-1-duplex-1",
+      "date": "2026-12-16",
+      "added": "2026-12-17T04:53:26Z",
+      "cat": "model",
+      "title": "Google’dan aynı anda görüp dinleyip konuşan model: Gemini Live Duplex 1",
+      "summary": "Google, ses ajanları için Gemini Live 1’i ve ilk tam çift yönlü modeli Live Duplex 1’i yayınladı. İkisi de AI Studio ve API’de denenebiliyor; Live 1 ayrıca Gemini mobil uygulamasına geliyor. Google, Duplex 1’in Artificial Analysis konuşma endeksinde ilk sırada olduğunu söylüyor.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
     {
       "id": "2026-12-16-google-ftc-coppa-gemini-settlement",
       "date": "2026-12-16",
@@ -631,26 +671,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-16-qwen4-max",
-      "date": "2026-11-16",
-      "added": "2026-11-16T16:46:46Z",
-      "cat": "model",
-      "title": "Alibaba, yeni mimarili ve görsel destekli Qwen4-Max modelini yayınladı",
-      "summary": "Qwen4-Max yeni bir MoE mimarisine, yerleşik görsel anlamaya ve 1 milyon token bağlam penceresine sahip. Alibaba, modelin Qwen3.8-Max'e göre yaklaşık yüzde 50 daha az token harcadığını ve görev başına maliyeti yüzde 60'tan fazla düşürdüğünü söylüyor; model OpenRouter'da da kullanıma açıldı.",
-      "source": "Qwen (X)",
-      "url": "https://x.com/Alibaba_Qwen/status/2122148127520289151"
-    },
-    {
-      "id": "2026-11-16-openai-scientists-free-access",
-      "date": "2026-11-16",
-      "added": "2026-11-17T06:47:53Z",
-      "cat": "model",
-      "title": "OpenAI, 200 bin bilim insanına öncü modellerine ücretsiz erişim sunacak",
-      "summary": "OpenAI, dünya genelinde 200 bine kadar bilim insanına eğitim ve destekle birlikte öncü modellerine ücretsiz erişim programı açtı. Başvurular 23 Kasım’da başlıyor; programda paylaşılan veriler varsayılan olarak model eğitiminde kullanılmayacak.",
-      "source": "OpenAI (X)",
-      "url": "https://x.com/OpenAI/status/2122377585523126615"
     },
     {
       "id": "2026-11-17-openai-gpt-6-2-astra-sol",
