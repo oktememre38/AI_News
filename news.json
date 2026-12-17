@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T16:48:23Z",
+  "checked": "2026-12-17T18:48:12Z",
   "items": [
+    {
+      "id": "2026-12-17-mistral-5-nano-flash-preview",
+      "date": "2026-12-17",
+      "added": "2026-12-17T18:48:12Z",
+      "cat": "model",
+      "title": "Mistral, açık ağırlıklı Mistral 5 Nano ve Flash modellerini tanıttı",
+      "summary": "Nvidia ile sıfırdan ön eğitilen iki model uzun ajan görevlerine odaklanıyor; 422 milyar parametreli Flash’te 24 milyarı aktif ve bağlam penceresi 1 milyon token. Mistral, küçük Nano’nun tek bir H100’de çalışabildiğini söylüyor; hamle, Çinli açık modellerin üstünlüğüne yanıt niteliğinde.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "id": "2026-12-17-claude-voice-tasks-quick-write",
+      "date": "2026-12-17",
+      "added": "2026-12-17T18:48:12Z",
+      "cat": "model",
+      "title": "Claude’a sesle görev verme, mesaj yazdırma ve canlı çeviri geldi",
+      "summary": "Kullanıcılar artık konuşarak Claude’a sunum, belge veya tablo işleri verebiliyor; Quick Write sesli tarifle mesaj taslağı hazırlıyor, dikte 60 dili destekliyor. Android ve iOS’ta beta sunulan canlı çeviri Pro, Max ve Ultra abonelerine açık.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "id": "2026-12-17-anthropic-claude-conjectures",
+      "date": "2026-12-17",
+      "added": "2026-12-17T18:48:12Z",
+      "cat": "research",
+      "title": "Anthropic, Claude’un ürettiği yüzlerce biyoloji hipotezini açtı",
+      "summary": "Claude Conjectures kataloğu, Claude ajanlarının genom verilerinden çıkardığı aday keşifleri araştırmacıların incelemesine sunuyor; çoğu henüz deneyle doğrulanmadı. Anthropic bunları laboratuvarda sınamak isteyenler için 100 milyon dolara kadar hibe ayırdı.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+    },
     {
       "id": "2026-12-17-tencent-hy-image-3-5",
       "date": "2026-12-17",
