@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-17T08:59:43Z",
+  "checked": "2026-12-17T10:55:07Z",
   "items": [
     {
       "id": "2026-12-16-cormind-sstek-investment",
@@ -2121,6 +2121,16 @@
       "summary": "9 Aralık’ta sunulan TRACE tasarısı, yabancı rakip ülkelerle bağlantılı güçlü modelleri indiren ve yükleyenlerin platformlarca kaydedilmesini istiyor. Ayrıca yayımlanan SAFE AI taslağı ise öncü model geliştiricilerine bağımsız değerlendirme zorunluluğu ve zararlardan sorumluluk getiriyor.",
       "source": "Yahoo News",
       "url": "https://www.yahoo.com/news/politics/articles/two-ai-bills-could-let-191138414.html"
+    },
+    {
+      "id": "2026-12-16-claude-for-outlook-ga",
+      "date": "2026-12-16",
+      "added": "2026-12-17T10:55:07Z",
+      "cat": "model",
+      "title": "Claude for Outlook tüm ücretli planlarda genel kullanıma açıldı",
+      "summary": "Anthropic’in Outlook eklentisi gelen kutusunu düzenliyor, yanıt taslağı ve takvim kaydı hazırlıyor. Pro, Max, Team ve Enterprise kullanıcılarına açık olan eklenti e-postayı kendisi göndermiyor; taslaklar kullanıcının onayını bekliyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-launches-claude-for-outlook-across-all-paid-plans/"
     }
   ]
 }
