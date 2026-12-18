@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-18T14:47:57Z",
+  "checked": "2026-12-18T16:47:52Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2221,6 +2221,16 @@
       "summary": "Mira Murati’nin şirketi, aynı anda dinleyip konuşabilen, görüntü ve ekran paylaşımını işleyen yaklaşık 410 milyar parametreli modelini ABD’de ücretsiz web demosuyla denemeye açtı. Şirketin kendi ölçümünde konuşmadan konuşmaya endeksinde Gemini 4 Live’ı dar farkla geçiyor, ancak yanıta başlaması biraz daha yavaş. Geliştiriciler bekleme listesine alınıyor.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "id": "2026-12-18-gemini-helium",
+      "date": "2026-12-18",
+      "added": "2026-12-18T16:47:52Z",
+      "cat": "model",
+      "title": "Google, Gemini 4 Hydrogen’in yerini alan Gemini Helium modelini yayınladı",
+      "summary": "Google, kodlama işlerinde yaklaşık iki kat hızlı ve tahmini maliyeti %20-30 düşük olduğunu söylediği Gemini Helium’u kullanıma açtı. Model Gemini uygulaması, Arama’daki AI Modu, Workspace ve Gemini API üzerinden kademeli olarak sunuluyor; fiyat Hydrogen ile aynı.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
     }
   ]
 }
