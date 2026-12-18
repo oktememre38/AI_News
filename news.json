@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-18T06:52:47Z",
+  "checked": "2026-12-18T08:52:33Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2211,6 +2211,16 @@
       "summary": "OpenAI, kendi araştırmalarındaki otonom yapay zekâ çalışmasının son yedi ayda iki katına çıktığını söylüyor. Şirket tam özyinelemeli kendini geliştirme peşinde olmadığını belirtiyor ve laboratuvarların bu göstergeleri izleyip kamuoyuyla paylaşmasının zorunlu olması gerektiğini savunuyor.",
       "source": "Tilt",
       "url": "https://tilt.now/news/story/2026-12-17-openai-urges-mandatory-reporting-of-ai-self-improvement-6wgz14w7zdfld9hc9kutq7cyc"
+    },
+    {
+      "id": "2026-12-17-thinking-machines-inkling-interaction",
+      "date": "2026-12-17",
+      "added": "2026-12-18T08:52:33Z",
+      "cat": "model",
+      "title": "Thinking Machines, gerçek zamanlı modeli Inkling Interaction’ı sınırlı önizlemeye açtı",
+      "summary": "Mira Murati’nin şirketi, aynı anda dinleyip konuşabilen, görüntü ve ekran paylaşımını işleyen yaklaşık 410 milyar parametreli modelini ABD’de ücretsiz web demosuyla denemeye açtı. Şirketin kendi ölçümünde konuşmadan konuşmaya endeksinde Gemini 4 Live’ı dar farkla geçiyor, ancak yanıta başlaması biraz daha yavaş. Geliştiriciler bekleme listesine alınıyor.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     }
   ]
 }
