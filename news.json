@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-18T16:47:52Z",
+  "checked": "2026-12-18T18:47:45Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2231,6 +2231,16 @@
       "summary": "Google, kodlama işlerinde yaklaşık iki kat hızlı ve tahmini maliyeti %20-30 düşük olduğunu söylediği Gemini Helium’u kullanıma açtı. Model Gemini uygulaması, Arama’daki AI Modu, Workspace ve Gemini API üzerinden kademeli olarak sunuluyor; fiyat Hydrogen ile aynı.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
+    },
+    {
+      "id": "2026-12-18-openai-gpt-live-1-2",
+      "date": "2026-12-18",
+      "added": "2026-12-18T18:47:45Z",
+      "cat": "model",
+      "title": "OpenAI, ChatGPT sesli moduna canlı video ve ekran paylaşımı getiren GPT-Live-1.2’yi yayınladı",
+      "summary": "GPT-Live-1.2 konuşma sırasında kamerayı ve ekranı aynı anda izleyip yanıt verebiliyor; Plus, Pro, Business ve Enterprise’da varsayılan ses modeli oldu. Ücretsiz ve Go kullanıcıları yalnızca sesli GPT-Live-1.2-Quip’i alıyor, geliştiriciler için API de açıldı; yeni sesler arasında Türkçe de var.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     }
   ]
 }
