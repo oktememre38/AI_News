@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-11-18-genie-4-project-genie",
+    "date": "2026-11-18",
+    "added": "2026-11-20T12:47:21Z",
+    "cat": "model",
+    "title": "Google DeepMind, Genie 4 dünya modelini Project Genie’de kullanıma açtı",
+    "summary": "Ekim sonunda araştırma önizlemesi olarak duyurulan Genie 4 artık Project Genie içinde uygun Google AI Ultra aboneleri için erişilebilir. Model yerel ses, gerçek zamanlı sahne düzenleme ve etkileşimli dünyalar kurmaya yardım eden yeni bir ajan sunuyor.",
+    "source": "Google DeepMind (X)",
+    "url": "https://x.com/GoogleDeepMind/status/2123117733709586849"
+  },
+  {
+    "id": "2026-11-18-gemini-4-neon",
+    "date": "2026-11-18",
+    "added": "2026-11-19T04:46:53Z",
+    "cat": "model",
+    "title": "Google, Gemini 4 Neon modelini kullanıma sundu",
+    "summary": "Google DeepMind, Carbon ile Hydrogen arasında konumlanan Gemini 4 Neon'u yayına aldı. Model karmaşık yazılım geliştirme, bilgi işi ve bilim iş akışlarında hızlı ve uçtan uca görev tamamlamaya odaklanıyor; Google AI Studio ve API üzerinden erişilebiliyor.",
+    "source": "Google (X)",
+    "url": "https://x.com/GoogleDeepMind/status/2123167884411077030"
+  },
+  {
     "id": "2026-11-17-microsoft-mai-ignite-models",
     "date": "2026-11-17",
     "added": "2026-11-18T06:47:47Z",
