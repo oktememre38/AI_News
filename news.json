@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T18:52:32Z",
+  "checked": "2026-12-19T20:46:33Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2271,6 +2271,26 @@
       "summary": "Skydive, ChatGPT masaüstü uygulamasıyla Windows’ta da kullanılabilir oldu; Mac’te 14 Aralık’ta başlamıştı. Plus ve Business Standard aboneleri 2 Ocak 2027’ye kadar haftada bir saat ücretsiz kullanabiliyor; AEA, Birleşik Krallık ve İsviçre’deki Plus kullanıcıları kapsam dışı.",
       "source": "MLQ.ai",
       "url": "https://mlq.ai/news/openai-brings-skydive-to-windows-and-gives-plus-users-a-free-hour-a-week/"
+    },
+    {
+      "id": "2026-12-19-anthropic-rattle-verified-language",
+      "date": "2026-12-19",
+      "added": "2026-12-19T20:46:33Z",
+      "cat": "research",
+      "title": "Anthropic, yapay zekâ kodunu kanıtlayan Rust benzeri Rattle dilini yayınladı",
+      "summary": "Anthropic, fonksiyon sözleşmelerini derleme sırasında kanıt yükümlülüğüne çeviren Rattle dilini araştırma önizlemesi olarak açtı. İlk testlerde doğrulanmış zlib, libdeflate’ten yaklaşık 1,5 kat hızlı çıktı. Şirket, denetlenmemiş olduğu için üretimde kullanılmamasını söylüyor.",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+    },
+    {
+      "id": "2026-12-19-neel-nanda-resigns-deepmind",
+      "date": "2026-12-19",
+      "added": "2026-12-19T20:46:33Z",
+      "cat": "research",
+      "title": "DeepMind’ın yorumlanabilirlik lideri Neel Nanda, yapay zekâ çok hızlı ilerliyor diyerek istifa etti",
+      "summary": "Üç yıl boyunca Google DeepMind’ın yorumlanabilirlik ekibini yöneten Nanda, alanın güvenliği zamanında çözemeyeceğini savundu. Düşünce zinciri izlemenin güvenlik katkısının 3-12 ay daha sürebileceğini söyledi ve hükümetlere harekete geçme çağrısı yaptı.",
+      "source": "ETV Bharat",
+      "url": "https://www.etvbharat.com/en/technology/were-not-ready-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns-enn26121901624"
     }
   ]
 }
