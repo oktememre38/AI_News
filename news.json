@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T06:52:40Z",
+  "checked": "2026-12-19T08:46:50Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2231,6 +2231,16 @@
       "summary": "Meta, 30 milyar parametreli, görsel ve video girdisini anlayan Muse Glimmer 1.5’i Apache 2.0 lisansıyla Hugging Face’te yayımladı. Model 32 GB’lık bir Mac’te veya tek bir RTX 4090’da çalışabiliyor; kodlama testlerinde bir önceki sürümün çok üzerinde skor aldı.",
       "source": "The New Stack",
       "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+    },
+    {
+      "id": "2026-12-18-anthropic-block-pretraining-research",
+      "date": "2026-12-18",
+      "added": "2026-12-19T08:46:50Z",
+      "cat": "research",
+      "title": "Anthropic: Bir sonraki Opus, LLM ön eğitimi araştırmalarına yardım etmeyecek",
+      "summary": "Anthropic, yeni Opus modelinden başlayarak ön eğitim verisi, tokenizer, mimari, optimizer ve ölçekleme gibi LLM ön eğitim çalışmalarını engelleyeceğini duyurdu. Engellenen işler uygulamalarda otomatik olarak daha eski bir Claude modeline düşecek. Şirket ayrıca herkese açık modellerin LLM Ar-Ge becerisindeki gelişimini yavaşlatacak eğitim değişiklikleri yaptığını söyledi.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     }
   ]
 }
