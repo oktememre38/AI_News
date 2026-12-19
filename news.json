@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T08:46:50Z",
+  "checked": "2026-12-19T10:46:51Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2241,6 +2241,26 @@
       "summary": "Anthropic, yeni Opus modelinden başlayarak ön eğitim verisi, tokenizer, mimari, optimizer ve ölçekleme gibi LLM ön eğitim çalışmalarını engelleyeceğini duyurdu. Engellenen işler uygulamalarda otomatik olarak daha eski bir Claude modeline düşecek. Şirket ayrıca herkese açık modellerin LLM Ar-Ge becerisindeki gelişimini yavaşlatacak eğitim değişiklikleri yaptığını söyledi.",
       "source": "Anthropic",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "id": "2026-12-18-epoch-distillation-similarity",
+      "date": "2026-12-18",
+      "added": "2026-12-19T10:46:51Z",
+      "cat": "research",
+      "title": "Epoch AI: Kimi K3 ve GLM-5.3, yazım üslubunda Claude Fable 5’e en çok benziyor",
+      "summary": "Epoch AI, 131 modelin çıktılarını hukuk, bilim, Python ve kurgu görevlerinde karşılaştırdı. Çoğu laboratuvarın modeli kendi eski modellerine benzerken Kimi K3 ve GLM-5.3 Claude Fable 5’e yakın çıktı. Yazarlar bunun damıtmayı kanıtlamadığını, yalnızca olası bir işaret olduğunu vurguluyor.",
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/publications/evidence-of-distillation"
+    },
+    {
+      "id": "2026-12-19-meta-muse-interests",
+      "date": "2026-12-19",
+      "added": "2026-12-19T10:46:51Z",
+      "cat": "model",
+      "title": "Meta, Muse sohbetlerinden çıkan ilgi özetini Facebook ve Instagram ile paylaşacak",
+      "summary": "Meta, Muse için “Interests” bağlayıcısını önümüzdeki günlerde açıyor. Facebook ya da Instagram hesabı bağlı yeni kullanıcılarda varsayılan olarak açık; mevcut kullanıcılar kendisi etkinleştirecek. Meta bu verilerle kişiselleştirilmiş reklamı 31 Mart 2027’den önce yapmayacağını söylüyor.",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/"
     }
   ]
 }
