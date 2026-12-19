@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T10:46:51Z",
+  "checked": "2026-12-19T12:46:31Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2261,6 +2261,16 @@
       "summary": "Meta, Muse için “Interests” bağlayıcısını önümüzdeki günlerde açıyor. Facebook ya da Instagram hesabı bağlı yeni kullanıcılarda varsayılan olarak açık; mevcut kullanıcılar kendisi etkinleştirecek. Meta bu verilerle kişiselleştirilmiş reklamı 31 Mart 2027’den önce yapmayacağını söylüyor.",
       "source": "Digital Trends",
       "url": "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/"
+    },
+    {
+      "id": "2026-12-18-skydive-windows-free-hour",
+      "date": "2026-12-18",
+      "added": "2026-12-19T12:46:31Z",
+      "cat": "model",
+      "title": "OpenAI, ses kontrollü Skydive özelliğini Windows’a getirdi, Plus’a haftada bir saat ücretsiz verdi",
+      "summary": "Skydive, ChatGPT masaüstü uygulamasıyla Windows’ta da kullanılabilir oldu; Mac’te 14 Aralık’ta başlamıştı. Plus ve Business Standard aboneleri 2 Ocak 2027’ye kadar haftada bir saat ücretsiz kullanabiliyor; AEA, Birleşik Krallık ve İsviçre’deki Plus kullanıcıları kapsam dışı.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/openai-brings-skydive-to-windows-and-gives-plus-users-a-free-hour-a-week/"
     }
   ]
 }
