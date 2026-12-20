@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T14:46:26Z",
+  "checked": "2026-12-20T16:46:35Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2331,6 +2331,16 @@
       "summary": "Yandex Arama Uluslararası CEO’su, Yandex AI teknolojilerinin orta ve büyük ölçekli Türk şirketlerine kendi markaları altında sunulabileceğini söyledi. Telekom, finans ve müşteri hizmetleri için yapay zekâ ajanları öne çıkıyor.",
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-turkiyedeki-buyumesini-kurumsal-yapay-zeka-cozumleriyle-hizlandiracak/4164441"
+    },
+    {
+      "id": "2026-12-17-anthropic-flashprove-update",
+      "date": "2026-12-17",
+      "added": "2026-12-20T16:46:35Z",
+      "cat": "research",
+      "title": "Anthropic, model çıktısını kriptografik olarak kanıtlayan FlashProve’u 30 kat hızlandırdı",
+      "summary": "Anthropic’in açık kaynak prototipi FlashProve, bir sağlayıcının yanıtları açıkladığı modelle verdiğini ağırlıkları göstermeden kanıtlamasını sağlıyor. Yeni sürüm kanıt üretimini 30 kata kadar hızlandırıyor, model mimarisini gizli tutabiliyor ve güvenlik filtrelerinin çalıştığını da ispatlayabiliyor.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove"
     }
   ]
 }
