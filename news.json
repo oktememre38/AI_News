@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T04:47:13Z",
+  "checked": "2026-12-20T06:47:40Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2281,6 +2281,16 @@
       "summary": "Üç yıl boyunca Google DeepMind’ın yorumlanabilirlik ekibini yöneten Nanda, alanın güvenliği zamanında çözemeyeceğini savundu. Düşünce zinciri izlemenin güvenlik katkısının 3-12 ay daha sürebileceğini söyledi ve hükümetlere harekete geçme çağrısı yaptı.",
       "source": "ETV Bharat",
       "url": "https://www.etvbharat.com/en/technology/were-not-ready-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns-enn26121901624"
+    },
+    {
+      "id": "2026-12-19-nvidia-noca-open-computer-agent",
+      "date": "2026-12-19",
+      "added": "2026-12-20T06:47:40Z",
+      "cat": "research",
+      "title": "NVIDIA, bilgisayar kullanan yapay zekâ ajanını sınırlayan açık kaynak çerçeve NOCA’yı yayınladı",
+      "summary": "NVIDIA Research, masaüstü, tarayıcı ve terminali kullanan ajanın erişimini model dışındaki kodla denetleyen NOCA çerçevesini Apache 2.0 lisansıyla açtı. Beş kontrolle OSWorld 1.0’da %88,1, WebArena-Verified’da %76,4 sonuç bildiriliyor. Proje deneysel; saldırı altında sınırlama testleri sürüyor.",
+      "source": "The Circuitry",
+      "url": "https://thecircuitry.to/article/nvidia-releases-noca-an-open-computer-use-agent-with-five-security-controls"
     }
   ]
 }
