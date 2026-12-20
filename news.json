@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T10:46:35Z",
+  "checked": "2026-12-20T12:46:33Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2301,6 +2301,16 @@
       "summary": "OpenAI, model üretimi bir ön baskı ve Lean ile biçimselleştirilmiş kanıtlar paylaştı; Milenyum Ödülü problemlerinden birinin rank bölümünü çözdüğünü iddia ediyor. Sonuç tam sanıyı değil yalnızca rank eşitliğini kapsıyor ve henüz bağımsız hakem değerlendirmesinden geçmedi.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
+    },
+    {
+      "id": "2026-12-18-openai-codex-oversight-study",
+      "date": "2026-12-18",
+      "added": "2026-12-20T12:46:33Z",
+      "cat": "research",
+      "title": "OpenAI: Araştırmacılar Codex ajanlarının verdiği kararları yarı yarıya fark edebiliyor",
+      "summary": "OpenAI'nin iç çalışmasına göre araştırmacılar, en önemli saydıkları kararlarda Codex'in ne yaptığını soruların yüzde 51'inde doğru bildi; rastgele tahmin yüzde 33. Codex yöntemsel kararların yarısından azını raporunda belirtti. Çalışma, yapay zekâ destekli araştırmada insan gözetiminin zorluğunu gösteriyor.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
     }
   ]
 }
