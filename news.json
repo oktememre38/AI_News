@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T08:47:46Z",
+  "checked": "2026-12-20T10:46:35Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2291,6 +2291,16 @@
       "summary": "NVIDIA Research, masaüstü, tarayıcı ve terminali kullanan ajanın erişimini model dışındaki kodla denetleyen NOCA çerçevesini Apache 2.0 lisansıyla açtı. Beş kontrolle OSWorld 1.0’da %88,1, WebArena-Verified’da %76,4 sonuç bildiriliyor. Proje deneysel; saldırı altında sınırlama testleri sürüyor.",
       "source": "The Circuitry",
       "url": "https://thecircuitry.to/article/nvidia-releases-noca-an-open-computer-use-agent-with-five-security-controls"
+    },
+    {
+      "id": "2026-12-19-openai-bsd-rank-proof",
+      "date": "2026-12-19",
+      "added": "2026-12-20T10:46:35Z",
+      "cat": "research",
+      "title": "OpenAI, Birch ve Swinnerton-Dyer sanısının rank kısmını kanıtladığını öne süren ön baskıyı yayınladı",
+      "summary": "OpenAI, model üretimi bir ön baskı ve Lean ile biçimselleştirilmiş kanıtlar paylaştı; Milenyum Ödülü problemlerinden birinin rank bölümünü çözdüğünü iddia ediyor. Sonuç tam sanıyı değil yalnızca rank eşitliğini kapsıyor ve henüz bağımsız hakem değerlendirmesinden geçmedi.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/"
     }
   ]
 }
