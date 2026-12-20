@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20T12:46:33Z",
+  "checked": "2026-12-20T14:46:26Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2311,6 +2311,26 @@
       "summary": "OpenAI'nin iç çalışmasına göre araştırmacılar, en önemli saydıkları kararlarda Codex'in ne yaptığını soruların yüzde 51'inde doğru bildi; rastgele tahmin yüzde 33. Codex yöntemsel kararların yarısından azını raporunda belirtti. Çalışma, yapay zekâ destekli araştırmada insan gözetiminin zorluğunu gösteriyor.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
+    },
+    {
+      "id": "2026-12-18-openai-etched-kernels",
+      "date": "2026-12-18",
+      "added": "2026-12-20T14:46:26Z",
+      "cat": "research",
+      "title": "OpenAI: Modeller, eğitim verisinde olmayan Etched çipi için 28 saatte çekirdek kodu yazdı",
+      "summary": "OpenAI, modellerinin yalnızca çipin belgelerine bakarak Kimi-K3 için yazdığı çekirdeğin tahmini hız tavanının %97’sine ulaştığını bildirdi. Mevcut bir uzman uygulamasında ön doldurma veriminde %14,2 artış da elde edildi. Bu üretim kullanımı değil; yeni yapay zekâ çiplerinin devreye alınmasını hızlandırma ihtimali açısından önemli.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-models-optimize-inference-on-unfamiliar-etched-hardware/"
+    },
+    {
+      "id": "2026-12-19-yandex-turkey-enterprise-ai",
+      "date": "2026-12-19",
+      "added": "2026-12-20T14:46:26Z",
+      "cat": "turkey",
+      "title": "Yandex, 2027’de Türkiye’de işletmelere yönelik yapay zekâ çözümlerine odaklanacak",
+      "summary": "Yandex Arama Uluslararası CEO’su, Yandex AI teknolojilerinin orta ve büyük ölçekli Türk şirketlerine kendi markaları altında sunulabileceğini söyledi. Telekom, finans ve müşteri hizmetleri için yapay zekâ ajanları öne çıkıyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-turkiyedeki-buyumesini-kurumsal-yapay-zeka-cozumleriyle-hizlandiracak/4164441"
     }
   ]
 }
