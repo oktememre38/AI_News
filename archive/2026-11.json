@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-11-19-gemini-mac-computer-use",
+    "date": "2026-11-19",
+    "added": "2026-11-20T10:46:36Z",
+    "cat": "model",
+    "title": "Gemini'nin Mac uygulamasına bilgisayar kullanımı özelliği geldi",
+    "summary": "Google, Mac'teki Gemini uygulamasına klasörler, uygulamalar ve web üzerinde görev devretmeyi sağlayan bilgisayar kullanımı özelliğini getirdi. Gemini arka planda canlı bir pencerede tıklayıp yazarken ekran ve imleç kullanıcıda kalıyor. Örnek olarak bir çizimden Blender'da 3B model üretildi.",
+    "source": "Gemini (X)",
+    "url": "https://x.com/GeminiApp/status/2123513203745538423"
+  },
+  {
     "id": "2026-11-18-genie-4-project-genie",
     "date": "2026-11-18",
     "added": "2026-11-20T12:47:21Z",

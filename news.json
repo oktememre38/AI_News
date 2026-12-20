@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-19T20:46:33Z",
+  "checked": "2026-12-20T04:47:13Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -831,16 +831,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-19-gemini-mac-computer-use",
-      "date": "2026-11-19",
-      "added": "2026-11-20T10:46:36Z",
-      "cat": "model",
-      "title": "Gemini'nin Mac uygulamasına bilgisayar kullanımı özelliği geldi",
-      "summary": "Google, Mac'teki Gemini uygulamasına klasörler, uygulamalar ve web üzerinde görev devretmeyi sağlayan bilgisayar kullanımı özelliğini getirdi. Gemini arka planda canlı bir pencerede tıklayıp yazarken ekran ve imleç kullanıcıda kalıyor. Örnek olarak bir çizimden Blender'da 3B model üretildi.",
-      "source": "Gemini (X)",
-      "url": "https://x.com/GeminiApp/status/2123513203745538423"
     },
     {
       "id": "2026-11-23-glm-5-4-loop-transformer",
