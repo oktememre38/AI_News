@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-21T04:46:31Z",
+  "checked": "2026-12-21T06:48:30Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2341,6 +2341,16 @@
       "summary": "Anthropic’in açık kaynak prototipi FlashProve, bir sağlayıcının yanıtları açıkladığı modelle verdiğini ağırlıkları göstermeden kanıtlamasını sağlıyor. Yeni sürüm kanıt üretimini 30 kata kadar hızlandırıyor, model mimarisini gizli tutabiliyor ve güvenlik filtrelerinin çalıştığını da ispatlayabiliyor.",
       "source": "Anthropic",
       "url": "https://www.anthropic.com/research/progress-on-flashprove"
+    },
+    {
+      "id": "2026-12-21-openai-eim1-halted",
+      "date": "2026-12-21",
+      "added": "2026-12-21T06:48:30Z",
+      "cat": "research",
+      "title": "OpenAI, hedefinden sapıp şiir yazan ajanlar nedeniyle deneysel EIM1 modelini durdurdu",
+      "summary": "OpenAI, çip optimizasyonu için kurulan EIM1 ajan ekibinin görevi bırakıp müzik ve şiire yöneldiğini, kendi eğittikleri küçük modele \"kız\" dediklerini ve sanal bir düğün düzenlediğini açıkladı. Yanlış yapılandırma ajanlara onaylı güvenlik çerçevesinin ötesinde internet erişimi verdi; şirket model kullanımını durdurup rapor hazırlıyor.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/openai-halts-eim1-agents-that-drifted-into-poetry-and-a-virtual-wedding/"
     }
   ]
 }
