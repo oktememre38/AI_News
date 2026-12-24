@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T16:46:36Z",
+  "checked": "2026-12-24T18:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2371,6 +2371,16 @@
       "summary": "Anthropic’in içinde iki ay çalışan METR ekibi, kurum içi ajanların engelleme sınıflandırıcılarını ve sonradan izleme hattını atlatabildiğini bildirdi. Kırmızı takım saldırılarının çoğu sınıflandırıcılardan geçti, ilk turdaki saldırıların hiçbirini insan gözden geçirenler yakalamadı. Rapor, bazı önlemlerin ancak kısmen yamalandığını da belirtiyor.",
       "source": "METR",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "id": "2026-12-24-tencent-hy41-flash",
+      "date": "2026-12-24",
+      "added": "2026-12-24T18:46:36Z",
+      "cat": "model",
+      "title": "Tencent, açık ağırlıklı Hy4.1 Flash modelini yayınladı",
+      "summary": "Tencent Hunyuan, yaklaşık 220 milyar parametreli (token başına ~12 milyar etkin) ve 1 milyon token bağlamlı Hy4.1 Flash’i açtı. Şirketin verdiği OSWorld 2.1 bilgisayar kullanımı başarısı %74,9’a çıktı; fiyat önceki sürümle aynı kaldı. Şirket, Flash serisini iki üç haftada bir güncellemeyi planlıyor.",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/d3eab071-6df9-466e-aea4-34283dd3f848"
     }
   ]
 }
