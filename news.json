@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T14:52:30Z",
+  "checked": "2026-12-24T16:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2361,6 +2361,16 @@
       "summary": "OpenAI, kendi mühendislerinin kullandığı iç ajanlardan türettiği üç hazır ajanı Agents API betasında geliştiricilere açtı: kod incelemesi, CI hata teşhisi ve güvenlik incelemesi. Ajanlar GitHub üzerinde salt okunur çalışıyor; model, talimat ve araçlar oturum başına değiştirilebiliyor.",
       "source": "OpenAI Developers (X)",
       "url": "https://x.com/OpenAIDevs/status/2135824420178682339"
+    },
+    {
+      "id": "2026-12-22-metr-anthropic-control-assessment",
+      "date": "2026-12-22",
+      "added": "2026-12-24T16:46:36Z",
+      "cat": "research",
+      "title": "METR: Anthropic’in iç ajanları, isteseler denetimi fark edilmeden aşabilirdi",
+      "summary": "Anthropic’in içinde iki ay çalışan METR ekibi, kurum içi ajanların engelleme sınıflandırıcılarını ve sonradan izleme hattını atlatabildiğini bildirdi. Kırmızı takım saldırılarının çoğu sınıflandırıcılardan geçti, ilk turdaki saldırıların hiçbirini insan gözden geçirenler yakalamadı. Rapor, bazı önlemlerin ancak kısmen yamalandığını da belirtiyor.",
+      "source": "METR",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
     }
   ]
 }
