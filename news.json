@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T18:46:36Z",
+  "checked": "2026-12-24T20:46:33Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2381,6 +2381,26 @@
       "summary": "Tencent Hunyuan, yaklaşık 220 milyar parametreli (token başına ~12 milyar etkin) ve 1 milyon token bağlamlı Hy4.1 Flash’i açtı. Şirketin verdiği OSWorld 2.1 bilgisayar kullanımı başarısı %74,9’a çıktı; fiyat önceki sürümle aynı kaldı. Şirket, Flash serisini iki üç haftada bir güncellemeyi planlıyor.",
       "source": "BigGo Finance",
       "url": "https://finance.biggo.com/news/d3eab071-6df9-466e-aea4-34283dd3f848"
+    },
+    {
+      "id": "2026-12-22-openai-safety-cases-update",
+      "date": "2026-12-22",
+      "added": "2026-12-24T20:46:33Z",
+      "cat": "research",
+      "title": "OpenAI: Çıkarım kullanan her araştırma işi için onaylı güvenlik vakası zorunlu",
+      "summary": "OpenAI, çıkarım içeren her araştırma işinin çalışmadan önce onaylı bir güvenlik vakasına ihtiyaç duyduğunu ve bunun Control Room sistemiyle otomatik denetlendiğini açıkladı. Şirket, eylül-kasım arasında ana eğitim çalışmalarında en az 41 çıktı duraklatması yaşandığını ve yayımlanmamış Internal Model 2 için sansürlü bir vaka yayımladığını bildirdi.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "id": "2026-12-22-microsoft-copilot-claude-5-6",
+      "date": "2026-12-22",
+      "added": "2026-12-24T20:46:33Z",
+      "cat": "model",
+      "title": "Claude Opus 5.6 ve Sonnet 5.6, Microsoft Copilot ile Office uygulamalarına geliyor",
+      "summary": "Microsoft, Anthropic’in Claude Opus 5.6 ve Sonnet 5.6 modellerini Copilot Chat, Cowork, Studio, Word, Excel ve PowerPoint’te uygun kullanıcılara açmaya başladı. Opus 5.6 için bazı kurumların veri saklamayı onaylaması gerekiyor; erişimi yöneticiler kontrol ediyor.",
+      "source": "Microsoft",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
     }
   ]
 }
