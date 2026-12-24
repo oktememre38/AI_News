@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-11-23-claude-plugins-unified",
+    "date": "2026-11-23",
+    "added": "2026-11-25T08:46:38Z",
+    "cat": "model",
+    "title": "Claude’da bağlayıcılar ve beceriler “eklentiler” altında birleşti",
+    "summary": "Anthropic, Claude’un araç bağlayıcılarını ve becerilerini tek bir eklenti sistemi altında topladı. 10 binden fazla eklentilik dizin Free, Pro, Max ve Ultra planlarında açık; Team ve Enterprise planları sonra gelecek.",
+    "source": "Claude (X)",
+    "url": "https://x.com/claudeai/status/2124970294523945328"
+  },
+  {
+    "id": "2026-11-23-deepmind-gemini-agents-quantum",
+    "date": "2026-11-23",
+    "added": "2026-11-24T14:46:42Z",
+    "cat": "research",
+    "title": "DeepMind, Gemini 4 ajan ekipleriyle kuantum algoritmalarının maliyetini ciddi biçimde düşürdü",
+    "summary": "Google DeepMind, Gemini 4 ajanlarından oluşan ekiplerle yeni kuantum devreleri tasarladı; füzyon enerjisi, kimya ve ilaç keşfi simülasyonlarının gelecekteki maliyetini kayda değer ölçüde azalttığını duyurdu. Bulunan iyileştirmeler Lean ile biçimsel olarak doğrulandı.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/google-deepmind-gemini-agents-quantum-algorithms-lean"
+  },
+  {
+    "id": "2026-11-23-chatgpt-gpt-6-2-sol-chat",
+    "date": "2026-11-23",
+    "added": "2026-11-24T06:47:14Z",
+    "cat": "model",
+    "title": "ChatGPT’in sohbet sekmesine GPT-6.2 Sol geliyor, GPT-5.6 Sol 23 Aralık’ta emekliye ayrılıyor",
+    "summary": "OpenAI, sohbete göre ayarlanmış GPT-6.2 Sol modelini ChatGPT’nin Chat sekmesinde kullanıma açmaya başladı; model fiyat düşüşü takibi gibi önerilerde de bulunabiliyor. Şirket aynı duyuruda GPT-5.6 Sol’un 23 Aralık’ta ChatGPT’den kaldırılacağını açıkladı.",
+    "source": "9to5Mac",
+    "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/"
+  },
+  {
+    "id": "2026-11-23-claude-ship-beta",
+    "date": "2026-11-23",
+    "added": "2026-11-23T20:47:10Z",
+    "cat": "model",
+    "title": "Anthropic, pull request akışını yöneten Claude Ship betasını başlattı",
+    "summary": "Claude Ship, geliştiricinin PR'ını açıp inceliyor, geri bildirimlere ve başarısız kontrollere göre düzeltme yapıyor. Ekibin izin verdiği PR'ları onaylayabiliyor; birleştirme yetkisini yine mevcut izin ve dal kuralları belirliyor. Claude Code CLI ve masaüstü uygulamasında /ship komutuyla açılıyor.",
+    "source": "9to5Mac",
+    "url": "https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/"
+  },
+  {
+    "id": "2026-11-23-glm-5-4-loop-transformer",
+    "date": "2026-11-23",
+    "added": "2026-11-23T12:48:30Z",
+    "cat": "model",
+    "title": "Z.ai, döngülü Transformer mimarili GLM-5.4 modelini yayınladı",
+    "summary": "Z.ai, katmanlarını iki kez çalıştıran ilk döngülü Transformer modeli GLM-5.4'ü çıkardı. 750 milyar parametreli model görsel girdi desteği ve daha güçlü kodlama performansı getiriyor; GLM Coding Plan kullanıcılarına bugünden itibaren açıldı.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model"
+  },
+  {
     "id": "2026-11-19-gemini-mac-computer-use",
     "date": "2026-11-19",
     "added": "2026-11-20T10:46:36Z",
