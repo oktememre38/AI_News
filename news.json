@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T10:46:48Z",
+  "checked": "2026-12-24T12:46:34Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2351,6 +2351,16 @@
       "summary": "Muse Network, kullanıcıların kişisel ajanlarının güvendikleri kişilerin ajanlarıyla takvim karşılaştırıp ortak plan yapmasına izin veriyor. Ajanlar arasındaki konuşmalar şifreli ve kullanıcı canlı izleyebiliyor. Özellik Muse’un bulunduğu her yerde, WhatsApp dahil, sunuluyor.",
       "source": "Dataconomy",
       "url": "https://dataconomy.com/2026/12/23/meta-launches-muse-network-for-ai-agents-to-coordinate-plans/"
+    },
+    {
+      "id": "2026-12-23-openai-agents-api-prebuilt-agents",
+      "date": "2026-12-23",
+      "added": "2026-12-24T12:46:34Z",
+      "cat": "model",
+      "title": "OpenAI, Agents API betasına kod incelemesi, CI ve güvenlik için üç hazır ajan ekledi",
+      "summary": "OpenAI, kendi mühendislerinin kullandığı iç ajanlardan türettiği üç hazır ajanı Agents API betasında geliştiricilere açtı: kod incelemesi, CI hata teşhisi ve güvenlik incelemesi. Ajanlar GitHub üzerinde salt okunur çalışıyor; model, talimat ve araçlar oturum başına değiştirilebiliyor.",
+      "source": "OpenAI Developers (X)",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339"
     }
   ]
 }
