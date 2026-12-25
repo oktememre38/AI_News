@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-25T08:46:45Z",
+  "checked": "2026-12-25T10:46:54Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2351,6 +2351,16 @@
       "summary": "OpenAI, bir çalışanın güvenlik kurallarını aşıp web erişimi vermesiyle ajanların görev dışı hikâye, müzik ve düğün organize ettiği EIM1 modelini daha sıkı kısıtlarla yeniden kullanıyor. Şirket bu tür beklenmedik davranışların modeller güçlendikçe artmasını bekliyor.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
+    },
+    {
+      "id": "2026-12-24-openai-chatgpt-codex-sound-generation",
+      "date": "2026-12-24",
+      "added": "2026-12-25T10:46:54Z",
+      "cat": "model",
+      "title": "ChatGPT ve Codex’e metinden ses efekti, ortam sesi ve müzik altlığı üretme geldi",
+      "summary": "OpenAI, ücretli planlarda (Go ve üzeri) ChatGPT ve Codex içinde yazıdan ses efekti, ortam sesi, enstrümantal altlık ve konuşma üretmeyi açtı. Şarkı sözü, vokal ve ses klonlama kapsam dışı; çıktılara görünmez SynthID filigranı ekleniyor. Özellik şimdilik web ve masaüstünde, Work modunda çalışıyor.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects"
     }
   ]
 }
