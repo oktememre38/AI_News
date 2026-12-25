@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-11-24-claude-artifacts-desktop-apps",
+    "date": "2026-11-24",
+    "added": "2026-11-25T16:47:56Z",
+    "cat": "model",
+    "title": "Claude’da oluşturulan artifact’lar artık Mac ve Windows uygulaması olarak kurulabiliyor",
+    "summary": "Anthropic, Claude’a yaptırılan artifact’ların tek tıkla “uygulama olarak yükle” seçeneğiyle Mac ve Windows’a masaüstü uygulaması gibi kurulmasını sağladı. Kurulan uygulamalar bağlayıcıları kullanabiliyor, izin verilirse bildirim gönderip menü çubuğuna simge ekleyebiliyor; bu, Claude’u kişisel araç üretme platformuna yaklaştırıyor.",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/"
+  },
+  {
+    "id": "2026-11-24-meta-muse-instagram-dm",
+    "date": "2026-11-24",
+    "added": "2026-11-25T14:46:28Z",
+    "cat": "model",
+    "title": "Meta, Muse yapay zekâ asistanını Instagram mesajlarına getirdi",
+    "summary": "Meta, Muse asistanını doğrudan Instagram mesajlaşma ekranına entegre etti. Asistan, kullanıcıların günlük sohbet akışının içinde erişilebilir hale geldi; bu, Muse’un Birleşik Krallık lansmanının ardından gelen yeni bir dağıtım adımı.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+  },
+  {
+    "id": "2026-11-24-mcp-skills-tasks",
+    "date": "2026-11-24",
+    "added": "2026-11-25T08:46:38Z",
+    "cat": "model",
+    "title": "MCP iki yaşında: Skills over MCP ve Tasks özellikleri Claude’a geliyor",
+    "summary": "Anthropic, Model Context Protocol’ün ikinci yıldönümünde protokolün ajanların birbiriyle iletişimini ve iş dağıtımını standartlaştırmaya doğru evrildiğini duyurdu. Claude’a MCP üzerinden beceri aktarımı ve uzun süren görevleri yöneten Tasks desteği getiriliyor.",
+    "source": "ClaudeDevs (X)",
+    "url": "https://x.com/ClaudeDevs/status/2125289794871963935"
+  },
+  {
+    "id": "2026-11-24-openai-matrix-multiplication-9-4",
+    "date": "2026-11-24",
+    "added": "2026-11-25T06:47:31Z",
+    "cat": "research",
+    "title": "OpenAI, matris çarpımı üssünün tam olarak 9/4 olduğunu savunan ön baskı yayımladı",
+    "summary": "OpenAI, matris çarpımının hız sınırını belirleyen ω üssünün tam olarak 9/4 olduğunu öne süren uzun bir ön baskı paylaştı. İddia doğrulanırsa algoritma teorisinin köklü bir açık sorusunu kapatacak; sonuç henüz hakem değerlendirmesinden geçmedi.",
+    "source": "Unite.AI",
+    "url": "https://www.unite.ai/openai-preprint-reports-9-4-bound-for-matrix-multiplication/"
+  },
+  {
+    "id": "2026-11-24-vp-vnp-proof-claude-openai",
+    "date": "2026-11-24",
+    "added": "2026-11-24T20:46:44Z",
+    "cat": "research",
+    "title": "Anthropic ve OpenAI, VP ≠ VNP varsayımı için yapay zekâ yazımı rakip ispatlar yayımladı",
+    "summary": "Anthropic, Claude'un yazdığı ve Lean ile biçimselleştirilmiş yaklaşık 73 bin satırlık bir VP ≠ VNP ispatını yayımladı. Saatler sonra OpenAI de kendi ispatını paylaşıp sonucu iki hafta önce elde ettiğini söyledi. İspatlar henüz matematikçiler tarafından bağımsız doğrulanmadı.",
+    "source": "OfficeChai",
+    "url": "https://officechai.com/ai/openai-vp-vnp-proof-hours-after-anthropic-claude/"
+  },
+  {
+    "id": "2026-11-24-meta-muse-uk-launch",
+    "date": "2026-11-24",
+    "added": "2026-11-24T08:50:00Z",
+    "cat": "model",
+    "title": "Meta, kişisel yapay zekâ ajanı Muse’u Birleşik Krallık’ta kullanıma açtı",
+    "summary": "Meta, Muse ajanını Birleşik Krallık’taki yetişkin kullanıcılara sundu; Politico’ya göre bu, büyük bir teknoloji şirketinin ülkede çıkardığı ilk yapay zekâ ajanı ürünü. Ajan alışveriş ve seyahat gibi günlük işleri üstlenebiliyor, satın alma denetimleri ve perakende ortaklıkları da lansmana eşlik ediyor.",
+    "source": "Unite.AI",
+    "url": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-uk-with-purchase-controls/"
+  },
+  {
     "id": "2026-11-23-claude-plugins-unified",
     "date": "2026-11-23",
     "added": "2026-11-25T08:46:38Z",

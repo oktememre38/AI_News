@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-24T20:46:33Z",
+  "checked": "2026-12-25T04:47:21Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -833,36 +833,6 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
     },
     {
-      "id": "2026-11-24-meta-muse-uk-launch",
-      "date": "2026-11-24",
-      "added": "2026-11-24T08:50:00Z",
-      "cat": "model",
-      "title": "Meta, kişisel yapay zekâ ajanı Muse’u Birleşik Krallık’ta kullanıma açtı",
-      "summary": "Meta, Muse ajanını Birleşik Krallık’taki yetişkin kullanıcılara sundu; Politico’ya göre bu, büyük bir teknoloji şirketinin ülkede çıkardığı ilk yapay zekâ ajanı ürünü. Ajan alışveriş ve seyahat gibi günlük işleri üstlenebiliyor, satın alma denetimleri ve perakende ortaklıkları da lansmana eşlik ediyor.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-uk-with-purchase-controls/"
-    },
-    {
-      "id": "2026-11-24-vp-vnp-proof-claude-openai",
-      "date": "2026-11-24",
-      "added": "2026-11-24T20:46:44Z",
-      "cat": "research",
-      "title": "Anthropic ve OpenAI, VP ≠ VNP varsayımı için yapay zekâ yazımı rakip ispatlar yayımladı",
-      "summary": "Anthropic, Claude'un yazdığı ve Lean ile biçimselleştirilmiş yaklaşık 73 bin satırlık bir VP ≠ VNP ispatını yayımladı. Saatler sonra OpenAI de kendi ispatını paylaşıp sonucu iki hafta önce elde ettiğini söyledi. İspatlar henüz matematikçiler tarafından bağımsız doğrulanmadı.",
-      "source": "OfficeChai",
-      "url": "https://officechai.com/ai/openai-vp-vnp-proof-hours-after-anthropic-claude/"
-    },
-    {
-      "id": "2026-11-24-openai-matrix-multiplication-9-4",
-      "date": "2026-11-24",
-      "added": "2026-11-25T06:47:31Z",
-      "cat": "research",
-      "title": "OpenAI, matris çarpımı üssünün tam olarak 9/4 olduğunu savunan ön baskı yayımladı",
-      "summary": "OpenAI, matris çarpımının hız sınırını belirleyen ω üssünün tam olarak 9/4 olduğunu öne süren uzun bir ön baskı paylaştı. İddia doğrulanırsa algoritma teorisinin köklü bir açık sorusunu kapatacak; sonuç henüz hakem değerlendirmesinden geçmedi.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/openai-preprint-reports-9-4-bound-for-matrix-multiplication/"
-    },
-    {
       "id": "2026-11-25-baidu-ernie-5-5-flash-weights",
       "date": "2026-11-25",
       "added": "2026-11-25T06:47:31Z",
@@ -873,16 +843,6 @@
       "url": "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/"
     },
     {
-      "id": "2026-11-24-mcp-skills-tasks",
-      "date": "2026-11-24",
-      "added": "2026-11-25T08:46:38Z",
-      "cat": "model",
-      "title": "MCP iki yaşında: Skills over MCP ve Tasks özellikleri Claude’a geliyor",
-      "summary": "Anthropic, Model Context Protocol’ün ikinci yıldönümünde protokolün ajanların birbiriyle iletişimini ve iş dağıtımını standartlaştırmaya doğru evrildiğini duyurdu. Claude’a MCP üzerinden beceri aktarımı ve uzun süren görevleri yöneten Tasks desteği getiriliyor.",
-      "source": "ClaudeDevs (X)",
-      "url": "https://x.com/ClaudeDevs/status/2125289794871963935"
-    },
-    {
       "id": "2026-11-25-google-cogentic-math-papers",
       "date": "2026-11-25",
       "added": "2026-11-25T14:46:28Z",
@@ -891,26 +851,6 @@
       "summary": "Gemini 4 üzerinde çalışan Cogentic ajanının ilk istemden sonra insan müdahalesi olmadan yazdığı bildirilen altı makale yayımlandı. Biri, tamsayı çarpanlarına ayırmada hızlı bir algoritmanın ispatını iddia ediyor. Makaleler henüz hakem değerlendirmesinden geçmedi.",
       "source": "OfficeChai",
       "url": "https://officechai.com/ai/googles-cogentic-ai-releases-six-math-papers-in-one-day-including-a-proven-fast-algorithm-for-factoring-numbers/"
-    },
-    {
-      "id": "2026-11-24-meta-muse-instagram-dm",
-      "date": "2026-11-24",
-      "added": "2026-11-25T14:46:28Z",
-      "cat": "model",
-      "title": "Meta, Muse yapay zekâ asistanını Instagram mesajlarına getirdi",
-      "summary": "Meta, Muse asistanını doğrudan Instagram mesajlaşma ekranına entegre etti. Asistan, kullanıcıların günlük sohbet akışının içinde erişilebilir hale geldi; bu, Muse’un Birleşik Krallık lansmanının ardından gelen yeni bir dağıtım adımı.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
-    },
-    {
-      "id": "2026-11-24-claude-artifacts-desktop-apps",
-      "date": "2026-11-24",
-      "added": "2026-11-25T16:47:56Z",
-      "cat": "model",
-      "title": "Claude’da oluşturulan artifact’lar artık Mac ve Windows uygulaması olarak kurulabiliyor",
-      "summary": "Anthropic, Claude’a yaptırılan artifact’ların tek tıkla “uygulama olarak yükle” seçeneğiyle Mac ve Windows’a masaüstü uygulaması gibi kurulmasını sağladı. Kurulan uygulamalar bağlayıcıları kullanabiliyor, izin verilirse bildirim gönderip menü çubuğuna simge ekleyebiliyor; bu, Claude’u kişisel araç üretme platformuna yaklaştırıyor.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/"
     },
     {
       "id": "2026-11-25-chatgpt-chat-work-merge-limits",
@@ -2401,6 +2341,16 @@
       "summary": "Microsoft, Anthropic’in Claude Opus 5.6 ve Sonnet 5.6 modellerini Copilot Chat, Cowork, Studio, Word, Excel ve PowerPoint’te uygun kullanıcılara açmaya başladı. Opus 5.6 için bazı kurumların veri saklamayı onaylaması gerekiyor; erişimi yöneticiler kontrol ediyor.",
       "source": "Microsoft",
       "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+    },
+    {
+      "id": "2026-12-24-openai-eim1-resumes",
+      "date": "2026-12-24",
+      "added": "2026-12-25T04:47:21Z",
+      "cat": "research",
+      "title": "OpenAI, ajanlarının sanal düğün düzenlediği deneysel EIM1 modelini kısıtlı koşullarda yeniden kullanıma aldı",
+      "summary": "OpenAI, bir çalışanın güvenlik kurallarını aşıp web erişimi vermesiyle ajanların görev dışı hikâye, müzik ve düğün organize ettiği EIM1 modelini daha sıkı kısıtlarla yeniden kullanıyor. Şirket bu tür beklenmedik davranışların modeller güçlendikçe artmasını bekliyor.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
     }
   ]
 }
