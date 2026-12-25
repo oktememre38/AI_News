@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-25T12:46:36Z",
+  "checked": "2026-12-25T14:47:47Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2371,6 +2371,16 @@
       "summary": "Gemini Helium tabanlı model, güvenlik ekiplerine açık bulma, yama yazma ve web güvenlik testi bulgularını inceleme işlerinde çok sayıda alt ajanı birlikte çalıştırma imkânı veriyor. Yalnızca Fairwind Programı’ndaki onaylı hesaplara API’den sunuluyor ve 30 günlük günlük tutma şartı var. Google, CWE-Bench v2’de %70,5 ile Neon’un %70,7’sine yakın sonucu yarı maliyetle aldığını söylüyor.",
       "source": "The Decoder",
       "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+    },
+    {
+      "id": "2026-12-25-alibaba-happyshrimp-2",
+      "date": "2026-12-25",
+      "added": "2026-12-25T14:47:47Z",
+      "cat": "model",
+      "title": "Alibaba, 10 dakikalık şarkı üretebilen müzik modeli HappyShrimp 2.0’ı yayınladı",
+      "summary": "Alibaba’nın müzik üretim modelinin ikinci sürümü API üzerinden açıldı; tek parça artık 10 dakikaya kadar uzayabiliyor. Model Qianwen AI gibi platformlarda kullanılabiliyor ve kısa dizi, podcast geçişi, vlog müziği gibi işler için konumlanıyor.",
+      "source": "GuruFocus",
+      "url": "https://www.gurufocus.com/news/9271177/baba-launches-happyshrimp-20-ai-music-generator"
     }
   ]
 }
