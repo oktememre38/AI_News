@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-25T10:46:54Z",
+  "checked": "2026-12-25T12:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2361,6 +2361,16 @@
       "summary": "OpenAI, ücretli planlarda (Go ve üzeri) ChatGPT ve Codex içinde yazıdan ses efekti, ortam sesi, enstrümantal altlık ve konuşma üretmeyi açtı. Şarkı sözü, vokal ve ses klonlama kapsam dışı; çıktılara görünmez SynthID filigranı ekleniyor. Özellik şimdilik web ve masaüstünde, Work modunda çalışıyor.",
       "source": "The Next Web",
       "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects"
+    },
+    {
+      "id": "2026-12-24-gemini-helium-for-cyber",
+      "date": "2026-12-24",
+      "added": "2026-12-25T12:46:36Z",
+      "cat": "model",
+      "title": "Google, siber savunma için Gemini Helium for cyber modelini onaylı hesaplara açtı",
+      "summary": "Gemini Helium tabanlı model, güvenlik ekiplerine açık bulma, yama yazma ve web güvenlik testi bulgularını inceleme işlerinde çok sayıda alt ajanı birlikte çalıştırma imkânı veriyor. Yalnızca Fairwind Programı’ndaki onaylı hesaplara API’den sunuluyor ve 30 günlük günlük tutma şartı var. Google, CWE-Bench v2’de %70,5 ile Neon’un %70,7’sine yakın sonucu yarı maliyetle aldığını söylüyor.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
     }
   ]
 }
