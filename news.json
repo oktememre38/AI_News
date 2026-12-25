@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-25T14:47:47Z",
+  "checked": "2026-12-25T16:46:32Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2381,6 +2381,16 @@
       "summary": "Alibaba’nın müzik üretim modelinin ikinci sürümü API üzerinden açıldı; tek parça artık 10 dakikaya kadar uzayabiliyor. Model Qianwen AI gibi platformlarda kullanılabiliyor ve kısa dizi, podcast geçişi, vlog müziği gibi işler için konumlanıyor.",
       "source": "GuruFocus",
       "url": "https://www.gurufocus.com/news/9271177/baba-launches-happyshrimp-20-ai-music-generator"
+    },
+    {
+      "id": "2026-12-23-anthropic-oss-scanner-results",
+      "date": "2026-12-23",
+      "added": "2026-12-25T16:46:32Z",
+      "cat": "research",
+      "title": "Anthropic: OSS Scanner’ın bulgularıyla 21 binden fazla açık kaynak zafiyeti yamalandı",
+      "summary": "Anthropic’in ücretsiz OSS Scanner aracı 15 Aralık’a kadar 85 bin rapor gönderdi; bakımcılar yaklaşık iki ayda 21.337 açığı kapattı. Yüksek ve kritik raporların yüzde 36’sı yamalandı. Anthropic, Claude’un yazdığı yamaların yüzde 85’inin yeni hata getirmediğini söylüyor, ancak karşılaştırmanın yanlı olabileceğini belirtiyor.",
+      "source": "Security Affairs",
+      "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
     }
   ]
 }
