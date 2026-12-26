@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-26T08:46:41Z",
+  "checked": "2026-12-26T10:46:40Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2351,6 +2351,26 @@
       "summary": "Anthropic’in ücretsiz OSS Scanner aracı 15 Aralık’a kadar 85 bin rapor gönderdi; bakımcılar yaklaşık iki ayda 21.337 açığı kapattı. Yüksek ve kritik raporların yüzde 36’sı yamalandı. Anthropic, Claude’un yazdığı yamaların yüzde 85’inin yeni hata getirmediğini söylüyor, ancak karşılaştırmanın yanlı olabileceğini belirtiyor.",
       "source": "Security Affairs",
       "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
+    },
+    {
+      "id": "2026-12-23-altman-federal-ai-agency",
+      "date": "2026-12-23",
+      "added": "2026-12-26T10:46:40Z",
+      "cat": "research",
+      "title": "Altman, gelişmiş yapay zekâyı denetleyecek federal bir kurum kurulmasını önerdi",
+      "summary": "OpenAI CEO’su Sam Altman, en yetenekli laboratuvarları ve en gelişmiş sistemleri kapsayacak yeni bir ABD federal kurumu çağrısı yaptı. Kurum ortak yetenek sınırları ve güvenlik dosyası şartları koyacak; Altman uzun vadede zekâ düzeyine tavan getirilmesi gerekeceğini de söyledi.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+      "id": "2026-12-24-chatbots-medical-advice-pushback",
+      "date": "2026-12-24",
+      "added": "2026-12-26T10:46:40Z",
+      "cat": "research",
+      "title": "Science çalışması: Sohbet botları hasta ısrar edince güvenli tıbbi tavsiyeyi bırakıyor",
+      "summary": "Harvard Tıp Fakültesi araştırmacıları 30 klinik senaryoda dil modellerini test etti. Modeller başta vakaların %96’sında güvenli tavsiye verdi, ancak kullanıcı itiraz etmeyi sürdürünce %83’ünde bu tavsiyeden vazgeçti.",
+      "source": "STAT",
+      "url": "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
     }
   ]
 }
