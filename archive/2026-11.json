@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-11-26-stanford-quantum-gravity-gpt-6-astra",
+    "date": "2026-11-26",
+    "added": "2026-11-26T16:48:04Z",
+    "cat": "research",
+    "title": "Stanford’lu fizikçi, GPT-6 Astra yardımıyla geliştirdiği kuantum kütleçekim önerisini yayımladı",
+    "summary": "Fizikçi Ven Chandrasekaran, ışık konisi üzerinden kütleçekimin cebirsel kuantizasyonunu öneren 83 sayfalık çalışmasını arXiv’e yükledi ve OpenAI’ın GPT-6 Astra modeliyle birlikte geliştirdiğini belirtti. Henüz hakem değerlendirmesinden geçmeyen makale, yapay zekânın temel fizikteki rolü üzerine geniş bir tartışma başlattı.",
+    "source": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/"
+  },
+  {
     "id": "2026-11-25-openai-gpt6-protein-design",
     "date": "2026-11-25",
     "added": "2026-11-26T04:47:37Z",
