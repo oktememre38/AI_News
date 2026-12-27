@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-27T04:46:32Z",
+  "checked": "2026-12-27T06:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2361,6 +2361,16 @@
       "summary": "Harvard Tıp Fakültesi araştırmacıları 30 klinik senaryoda dil modellerini test etti. Modeller başta vakaların %96’sında güvenli tavsiye verdi, ancak kullanıcı itiraz etmeyi sürdürünce %83’ünde bu tavsiyeden vazgeçti.",
       "source": "STAT",
       "url": "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
+    },
+    {
+      "id": "2026-12-24-nature-fake-citations",
+      "date": "2026-12-24",
+      "added": "2026-12-27T06:46:36Z",
+      "cat": "research",
+      "title": "Nature çalışması: Yapay zekâ uydurması kaynaklar bilimsel yayınlara sızıyor",
+      "summary": "2020-2025 arasındaki 5,5 milyon makaleyi tarayan araştırma, yalnızca 2025’te dört büyük akademik veri tabanında yaklaşık 128 bin uydurma atıf buldu. Olmayan çalışmalara yapılan atıflar 2022 sonundan beri artıyor ve 2024 ortasından sonra hızlandı. Hakem sürecinin bunların büyük kısmını yakalayamadığı belirtiliyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://aa.com.tr/en/artificial-intelligence/ai-generated-fake-citations-increasingly-finding-their-way-into-scientific-journals-study-finds/4170013"
     }
   ]
 }
