@@ -71,6 +71,16 @@ If a core search turns up a story from a group that isn't scheduled this run (e.
 
 Lab sites (openai.com in particular) often refuse fetches. When the primary source can't be read, use a reliable outlet that reports it on the record (e.g. The Verge, TechCrunch, Reuters, SiliconANGLE, VentureBeat, CyberScoop, Ars Technica) and use that outlet's URL. Never drop a major story only because the lab's own page wouldn't load.
 
+### Preferred sources
+
+Widely accepted outlets. When several readable pages report the same story, link the primary source first, then one of these. Put their names in search queries to confirm stories and to cover gaps.
+
+- **AI and tech news:** Reuters, Bloomberg, The Verge, TechCrunch, Ars Technica, VentureBeat, Wired, CNBC, The Information.
+- **Research:** arXiv, Hugging Face Papers, Nature, Science, MIT Technology Review, lab research blogs.
+- **Turkey:** Anadolu Ajansı, Webrazzi, DonanımHaber, ShiftDelete, TÜBİTAK, Cumhurbaşkanlığı Dijital Dönüşüm Ofisi, Bloomberg HT, Hürriyet and Sabah technology pages.
+
+The list is a preference, not a closed list. Official lab, company, university and government pages always count as sources. Another outlet may be used when it is clearly reliable and no preferred or primary source can be read; never use small blogs or aggregators as the source.
+
 The sites below are where to look (as names to put in search queries), not URLs to open:
 
 - **model:** anthropic.com/news, openai.com/news, blog.google/technology/ai and deepmind.google/discover/blog, ai.meta.com/blog, mistral.ai/news, x.ai/news, api-docs.deepseek.com/news, qwenlm.github.io/blog, kimi.ai/blog and moonshot.ai, z.ai/blog, minimax.io/news, yiyan.baidu.com and ernie.baidu.com, huggingface.co (new open-weight model pages); outlets: The Verge (AI), TechCrunch (AI), Ars Technica, VentureBeat (AI), Reuters (technology).
