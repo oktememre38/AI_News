@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-28T10:46:45Z",
+  "checked": "2026-12-28T12:22:48Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2381,6 +2381,36 @@
       "summary": "Ling-3.3-flash, 25 milyar etkin parametreli, metin, görüntü ve video anlayan bir uzman karışımı modeli; 1 milyon token bağlam sunuyor. Ağırlıklar Hugging Face ve ModelScope’ta MIT lisansıyla yayımlandı. Şirket, bir önceki sürüme göre Artificial Analysis endeksinde 30’dan 41’e çıkış bildiriyor; sonuçlar büyük oranda şirketin kendi ölçümleri.",
       "source": "Tech360",
       "url": "https://tech360.tv/ant-s-inclusionai-opens-ling-3-3-flash-a-560b-moe-with-a-million-token-context"
+    },
+    {
+      "id": "2026-12-27-claude-desktop-device-check",
+      "date": "2026-12-27",
+      "added": "2026-12-28T12:22:48Z",
+      "cat": "model",
+      "title": "Anthropic, Claude Desktop’taki gizli cihaz taramasını tepkiler üzerine kapattı",
+      "summary": "Masaüstü uygulamasında bazı hesapların cihaz bilgilerini toplayan şifreli bir modül bulundu. Bir Anthropic mühendisi bunun hesap çiftliklerini ve izinsiz satıcıları yakalamaya dönük bir test olduğunu, sohbetlerin okunmadığını ve testin kapatıldığını söyledi.",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/"
+    },
+    {
+      "id": "2026-12-28-tcmb-ai-export-analysis",
+      "date": "2026-12-28",
+      "added": "2026-12-28T12:22:48Z",
+      "cat": "turkey",
+      "title": "Merkez Bankası analizi: Yapay zekâ ürünleri ticareti Türkiye’nin ihracat payını aşağı çekiyor",
+      "summary": "TCMB uzmanlarının yazısına göre yapay zekâyla ilgili ürünlerin küresel ihracatı hızla büyürken Türkiye’nin bu alandaki payı yaklaşık yüzde 0,03. Yazarlar, pazar payını korumak için yüksek teknolojili üretime yönelmeyi öneriyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955"
+    },
+    {
+      "id": "2026-12-28-meb-oecd-ai-projects",
+      "date": "2026-12-28",
+      "added": "2026-12-28T12:22:48Z",
+      "cat": "turkey",
+      "title": "MEB’in beş yapay zekâ çalışması OECD platformunda iyi örnek olarak yer aldı",
+      "summary": "Eylem planı, DİLİM dil öğrenme platformu, mevzuat asistanı, etik ilkeler ve etik beyan sistemi YAZEK, OECD’nin Yapay Zekâ Politika Gözlemevi’nde öne çıkarıldı. Bakanlık bunu kamuda yapay zekâ yönetimine katkı olarak değerlendiriyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-calismalari-oecdde-ornek-gosterildi/4173075"
     }
   ]
 }
