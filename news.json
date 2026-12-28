@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-27T20:53:23Z",
+  "checked": "2026-12-28T04:46:46Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -831,16 +831,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-27-gpt-6-2-billing-fix-limits",
-      "date": "2026-11-27",
-      "added": "2026-11-27T12:46:52Z",
-      "cat": "model",
-      "title": "OpenAI faturalama hatasını düzeltti: GPT-6.2 kullanım limitleri daha erken doluyor",
-      "summary": "OpenAI, GPT-6.2 kullanımının eksik hesaplanmasına yol açan bir faturalama hatasını giderdi. Düzeltmeyle ChatGPT kullanıcıları GPT-6.2 Astra’da limitlere yaklaşık yüzde 40, Sol’da yüzde 25 daha erken ulaşacak; şirket geçişte kullanım limitlerini sıfırladı.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
     },
     {
       "id": "2026-11-28-anthropic-denies-claude-sabotage",

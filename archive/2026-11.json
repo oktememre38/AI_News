@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-11-27-gpt-6-2-billing-fix-limits",
+    "date": "2026-11-27",
+    "added": "2026-11-27T12:46:52Z",
+    "cat": "model",
+    "title": "OpenAI faturalama hatasını düzeltti: GPT-6.2 kullanım limitleri daha erken doluyor",
+    "summary": "OpenAI, GPT-6.2 kullanımının eksik hesaplanmasına yol açan bir faturalama hatasını giderdi. Düzeltmeyle ChatGPT kullanıcıları GPT-6.2 Astra’da limitlere yaklaşık yüzde 40, Sol’da yüzde 25 daha erken ulaşacak; şirket geçişte kullanım limitlerini sıfırladı.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits"
+  },
+  {
     "id": "2026-11-26-stanford-quantum-gravity-gpt-6-astra",
     "date": "2026-11-26",
     "added": "2026-11-26T16:48:04Z",
