@@ -17,7 +17,7 @@ self.addEventListener("fetch", e => {
     const cache = await caches.open(CACHE);
     try {
       const res = await fetch(req);
-      if (res.ok) await cache.put(req, res.clone());
+      if (res.ok) cache.put(req, res.clone()).catch(() => {}); // a full cache must not block the news
       return res;
     } catch (err) {
       const hit = await cache.match(req, { ignoreSearch: true });
