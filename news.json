@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-28T04:46:46Z",
+  "checked": "2026-12-28T06:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2371,6 +2371,16 @@
       "summary": "Önlemler şimdilik Gemini’nin en yeni modellerini kapsıyor ve yaygın kriptografiyi zayıflatmaya yönelik kriptanaliz isteklerini hedefliyor. Kuantum sonrası şifrelemeye geçiş, güvenlik incelemesi ve eğitim amaçlı kullanımlar serbest kalıyor. Google, kullanım politikasını da buna göre güncellemeyi planlıyor.",
       "source": "Unite.AI",
       "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+    },
+    {
+      "id": "2026-12-27-ling-3-3-flash-open-weights",
+      "date": "2026-12-27",
+      "added": "2026-12-28T06:46:36Z",
+      "cat": "model",
+      "title": "Ant Group’ün inclusionAI ekibi 560 milyar parametreli Ling-3.3-flash’ı MIT lisansıyla açtı",
+      "summary": "Ling-3.3-flash, 25 milyar etkin parametreli, metin, görüntü ve video anlayan bir uzman karışımı modeli; 1 milyon token bağlam sunuyor. Ağırlıklar Hugging Face ve ModelScope’ta MIT lisansıyla yayımlandı. Şirket, bir önceki sürüme göre Artificial Analysis endeksinde 30’dan 41’e çıkış bildiriyor; sonuçlar büyük oranda şirketin kendi ölçümleri.",
+      "source": "Tech360",
+      "url": "https://tech360.tv/ant-s-inclusionai-opens-ling-3-3-flash-a-560b-moe-with-a-million-token-context"
     }
   ]
 }
