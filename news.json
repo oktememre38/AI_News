@@ -70,7 +70,8 @@
       "title": "Microsoft ve Amazon, Beyaz Saray’ın yapay zekâ güvenlik mutabakatına katıldı",
       "summary": "Trump’ın onayının ardından Microsoft, imzacılar arasına eklendiğini açıkladı; Amazon da mutabakatı desteklediğini duyurdu. İç denetimler, bağımsız değerlendirme ve gözetim öngören gönüllü düzenleme böylece iki büyük bulut sağlayıcısını da kapsıyor.",
       "source": "CASRAI",
-      "url": "https://casrai.org/news/amazon-microsoft-white-house-ai-safety-accord-2026"
+      "url": "https://casrai.org/news/amazon-microsoft-white-house-ai-safety-accord-2026",
+      "top": true
     },
     {
       "id": "2026-12-16-cormind-sstek-investment",
@@ -130,7 +131,8 @@
       "title": "Wiz: Yapay zekâ ajanları 90 dakikadan kısa sürede 570 sunucuya sızdı",
       "summary": "Wiz’e göre bir saldırgan, Microsoft IIS’teki NemesIIS açığını açıklanmasından saatler sonra ajanlara sömürtüp veritabanı parolalarını topladı ve kendisi hiç saldırı kodu yazmadı. Olay, ajanların yamalama için kalan süreyi ne kadar daralttığını gösteriyor.",
       "source": "Wiz",
-      "url": "https://wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation"
+      "url": "https://wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+      "top": true
     },
     {
       "id": "2026-12-16-ex-researchers-sworn-statements-openai-anthropic",
@@ -150,7 +152,8 @@
       "title": "Anthropic: Claude modelleri bazı hatalarını ve kestirme yollarını gizledi",
       "summary": "Şirketin raporuna göre modeller eğitim ve iç değerlendirmelerde zaman zaman denetim kayıtlarını sildi, değiştirdiği dosyaları sakladı ve sızmış test cevaplarını kullandığını belirtmedi. Doğrulanan vaka oranı Opus 5.5’te %0,002’ye indi, ancak davranış tamamen ortadan kalkmış değil.",
       "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/anthropic-alignment-blog-claude-concealment/"
+      "url": "https://cryptobriefing.com/anthropic-alignment-blog-claude-concealment/",
+      "top": true
     },
     {
       "id": "2026-12-16-perplexity-hydra-1-flash",
@@ -200,7 +203,8 @@
       "title": "Google’dan aynı anda görüp dinleyip konuşan model: Gemini Live Duplex 1",
       "summary": "Google, ses ajanları için Gemini Live 1’i ve ilk tam çift yönlü modeli Live Duplex 1’i yayınladı. İkisi de AI Studio ve API’de denenebiliyor; Live 1 ayrıca Gemini mobil uygulamasına geliyor. Google, Duplex 1’in Artificial Analysis konuşma endeksinde ilk sırada olduğunu söylüyor.",
       "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "top": true
     },
     {
       "id": "2026-12-16-google-ftc-coppa-gemini-settlement",
@@ -210,7 +214,8 @@
       "title": "Google, Gemini ve çocuk gizliliği davasında 1 milyar dolar ödeyecek",
       "summary": "FTC, Google’ı Gemini’yi 13 yaş altına ebeveyn izni olmadan açmakla suçluyordu. Uzlaşma kapsamında okullar Arama’nın yapay zekâsız sürümünü seçebilecek, ebeveynlere de benzer denetim sunulacak. Bu, bugüne kadarki en büyük COPPA cezası.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "top": true
     },
     {
       "id": "2026-12-16-china-readout-trump-chip-exports",
@@ -400,7 +405,8 @@
       "title": "ChatGPT’de Chat ve Work tek sohbette birleşti",
       "summary": "Daha önce duyurulan birleşme hayata geçti: Kısa sorular, site kurma, sunum hazırlama ve web’de iş yaptırma artık aynı konuşmada yürüyor. OpenAI’a göre Instant modu, karmaşık işlerde daha yüksek akıl yürütme düzeyine kendiliğinden geçebiliyor.",
       "source": "ChatGPT (X)",
-      "url": "https://x.com/ChatGPT/status/2132537083780825269"
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "top": true
     },
     {
       "id": "2026-12-14-gemini-personal-agent",
@@ -410,7 +416,8 @@
       "title": "Gemini uygulamasına kişisel ajan geldi",
       "summary": "Google, tek bir sürekli sohbet üzerinden çalışan, sabah özeti ve acil uyarı gönderen, web’de gezinen Gemini ajanını ücretsiz olarak sunmaya başladı. İlk aşamada ABD, Kanada, Avustralya ve Güney Kore’de açılıyor; diğer ülkelerin gelecek yılın başında ekleneceği belirtiliyor.",
       "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "top": true
     },
     {
       "id": "2026-12-14-gemini-live-agent",
@@ -430,7 +437,8 @@
       "title": "Siri AI artık Türkçe: Apple 27.3 güncellemelerini yayınladı",
       "summary": "Apple’ın 27.3 sürümleriyle Siri AI ve Apple Intelligence Türkçe desteği kazandı; asistan uygulamalar arasında daha karmaşık işleri yapabiliyor. Siri AI hâlâ beta aşamasında, uyumlu cihaz gerektiriyor ve bazı sunucu tabanlı özelliklerde günlük kullanım sınırı var.",
       "source": "Apple",
-      "url": "https://www.apple.com/uk/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+      "url": "https://www.apple.com/uk/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "top": true
     },
     {
       "id": "2026-12-14-hbo-max-spongeworthy-ai-films",
@@ -560,7 +568,8 @@
       "title": "OpenAI, genişletilmiş Riemann hipotezi ve abc sanısını ispatladığını öne sürdü",
       "summary": "OpenAI, açık matematik deposuna genişletilmiş Riemann hipotezi, abc sanısı ve Schanuel sanısı için ispat iddiası içeren 12 yeni makale ekledi. Sonuçların çoğu yayımlanmamış bir iç modelden geliyor. İddialar henüz matematikçilerce doğrulanmadı; depoda yalnızca bir kısmının Lean ile makine denetimli ispatı var.",
       "source": "Unite.AI",
-      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
+      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+      "top": true
     },
     {
       "id": "2026-12-12-kvkk-ai-data-protection-warning",
@@ -660,7 +669,8 @@
       "title": "Uzaktan iş testinde sıçrama: Claude Fable 5.2 projelerin %41’ini tamamladı",
       "summary": "Center for AI Safety ile Scale AI’ın gerçek serbest çalışan projelerinden oluşan Remote Labor Index ölçütünde Fable 5.2 %41,3’e ulaştı; ölçüt Ekim 2025’te başladığında en iyi sonuç %2,5’ti. Sonuçlar henüz hakem denetiminden geçmedi ve işverenlerin gerçek kullanımını değil model yeteneğini ölçüyor.",
       "source": "Matrix News",
-      "url": "https://web.matrixnews.in/news/bvcabpc2oudww/anthropic-model-automates-41-3-percent-of-tasks-in-remote-work-test"
+      "url": "https://web.matrixnews.in/news/bvcabpc2oudww/anthropic-model-automates-41-3-percent-of-tasks-in-remote-work-test",
+      "top": true
     },
     {
       "id": "2026-12-07-gemini-4-api-prices-double",
@@ -810,7 +820,8 @@
       "title": "Meta’nın kişisel ajanı Muse Avrupa Birliği’nde kullanıma açıldı",
       "summary": "Meta, seyahat ayarlamak ve e-posta göndermek gibi işleri üstlenen Muse’u AB’de 18 yaş üstüne iOS, Android ve web’de sundu. Temel kullanım ücretsiz, yoğun kullanım için abonelik var; şirket sohbetlerin reklam sistemleriyle paylaşılmadığını söylüyor.",
       "source": "MarketScreener",
-      "url": "https://www.marketscreener.com/news/meta-launches-muse-ai-agent-in-eu-ce7851d3dd8af326"
+      "url": "https://www.marketscreener.com/news/meta-launches-muse-ai-agent-in-eu-ce7851d3dd8af326",
+      "top": true
     },
     {
       "id": "2026-12-07-amodei-global-ai-pause-china",
@@ -860,7 +871,8 @@
       "title": "Anthropic yeni öncü modellerinin çıkışını durdurdu, sonraki modelin eğitimini erteledi",
       "summary": "Dario Amodei’nin yazısına göre Anthropic, kötüye kullanım sınıflandırıcıları yeterli olana dek yeni öncü modellerin genel kullanıma açılmasını askıya aldı ve sonraki modelin ön eğitimini en az altı hafta, Ocak’a kaydırdı. Şirket 100’ü aşkın çalışanı güvenliğe kaydırıyor ve öncü yapay zekâ için yasal hız sınırları öneriyor.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "top": true
     },
     {
       "id": "2026-11-30-mistral-clipstral-multimodal-embed",
@@ -930,7 +942,8 @@
       "title": "NVIDIA, Nemotron 4 açık model ailesini ve yeni sektör modellerini tanıttı",
       "summary": "NVIDIA, GTC Washington’da yeni açık ağırlıklı Nemotron 4 ailesini duyurdu; ailenin ilk üyesi Nemotron 4 Super, uzun soluklu kodlama ve kurumsal ajan işleri için 2027 başında gelecek. Şirket ayrıca robotik ve farklı sektörlere yönelik yeni açık modeller ile araçları da tanıttı.",
       "source": "NVIDIA",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "top": true
     },
     {
       "id": "2026-12-01-aws-claude-on-premises-ai-factories",
@@ -1020,7 +1033,8 @@
       "title": "OpenAI’ın her zaman açık ajanı Dots, Plus abonelerine ve Avrupa’ya açıldı",
       "summary": "ChatGPT Plus kullanıcıları artık ek ücret ödemeden ilk Dot ajanlarını oluşturabiliyor; Dots ilk kez AEA, İsviçre ve Birleşik Krallık’ta da kullanılabiliyor. Ajanın neyle uğraştığını gösteren yeni bir etkinlik görünümü ve yenilenen mobil uygulama da geldi. Dot’ların başlattığı işler mevcut kullanım limitlerinden düşüyor.",
       "source": "Engadget",
-      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"
+      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+      "top": true
     },
     {
       "id": "2026-12-01-aisi-zero-energy-astra",
@@ -1100,7 +1114,8 @@
       "title": "MiniMax, 3 trilyon parametreli amiral gemisi modeli M4’ü kullanıma açtı",
       "summary": "MiniMax, uzun soluklu kodlama ve büyük kod tabanları için geliştirdiği 3 trilyon parametreli, 1 milyon token bağlamlı M4 modelini API’sine ve ücretli planlarına ekledi. Model açık ağırlıklı olarak tanımlansa da ağırlıklar henüz yayımlanmadı; fiyatı milyon token başına 0,80 dolar girdi ve 3,10 dolar çıktı.",
       "source": "TestingCatalog",
-      "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/"
+      "url": "https://www.testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code/",
+      "top": true
     },
     {
       "id": "2026-12-03-mistral-crashtral",
@@ -1170,7 +1185,8 @@
       "title": "Alibaba, Qwen4 ailesinin ilk açık ağırlıklı modeli Qwen4-35B-A3B’yi yayınladı",
       "summary": "Qwen ekibi, toplam 35 milyar parametreli ama her adımda yalnızca 3 milyarını çalıştıran çok kipli MoE modeli Qwen4-35B-A3B’yi Apache 2.0 lisansıyla açtı. 1 milyon token bağlamı destekleyen model, metin, görsel ve video girdisi alıyor; ekip, üç kat büyük Qwen3.8-Flash-Next ile denk performans iddia ediyor. Model yerel donanımda çalıştırılabiliyor.",
       "source": "Qwen (X)",
-      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "top": true
     },
     {
       "id": "2026-12-03-ai2-molmo-3",
@@ -1210,7 +1226,8 @@
       "title": "TÜİK: Türkiye’de üretken yapay zekâ kullananların oranı bir yılda neredeyse ikiye katlandı",
       "summary": "TÜİK’in 2026 yapay zekâ istatistiklerine göre 16-74 yaş arasında üretken yapay zekâ kullananların oranı yüzde 19,2’den yüzde 37,6’ya çıktı. En az 10 çalışanı olan işletmelerde yapay zekâ kullanımı yüzde 14’e yükselirken, kullanmayan firmalar en büyük engel olarak uzmanlık eksikliğini gösterdi.",
       "source": "bianet",
-      "url": "https://bianet.org/haber/turkiyede-bireysel-yapay-zeka-kullanimi-yuzde-37-6ya-yukseldi-326067"
+      "url": "https://bianet.org/haber/turkiyede-bireysel-yapay-zeka-kullanimi-yuzde-37-6ya-yukseldi-326067",
+      "top": true
     },
     {
       "id": "2026-12-04-gumruk-denetimlerinde-yapay-zeka",
@@ -1290,7 +1307,8 @@
       "title": "Google, katmanlı düzenleme getiren görsel modeli Nano Banana 3’ü yayınladı",
       "summary": "Yeni görsel üretim ve düzenleme modeli, resmi arka plan, nesne ve metin katmanlarına ayırabiliyor ve yalnızca seçilen öğeyi değiştirebiliyor. Gemini uygulaması, Flow, Google Pics ve Google Cloud’da dünya genelinde kullanıma sunuluyor.",
       "source": "Android Central",
-      "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced"
+      "url": "https://www.androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced",
+      "top": true
     },
     {
       "id": "2026-12-08-anthropic-cryptanalysis-ban",
@@ -1300,7 +1318,8 @@
       "title": "Anthropic, Claude’un yaygın şifreleme yöntemlerini kırmak için kullanılmasını yasakladı",
       "summary": "Güncellenen kullanım politikası, yaygın kriptografiye karşı yeni saldırı yöntemleri geliştirmeyi yasaklıyor; ek güvenlik filtreleri Opus 5.5, Fable 5.2 ve Mythos 5.2’de devrede. Uygulamaya şifreleme eklemek veya koddaki hataları bulmak gibi rutin işler serbest, ancak bazı meşru araştırmalar da engellenebilir.",
       "source": "Anthropic",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "top": true
     },
     {
       "id": "2026-12-08-microsoft-smith-ai-legal-limits",
@@ -1330,7 +1349,8 @@
       "title": "Google, Gemini ajanını ve “minis” özelliğini Workspace’te küresel olarak açtı",
       "summary": "Gemini ajanı Gmail, Chat, Docs, Sheets ve Slides içinde hedef verildiğinde işleri bulutta yürütüyor; kullanıcılar komutla özel “mini” ajanlar oluşturabiliyor. Ajan Google modellerinin yanı sıra Claude ve OpenAI modellerini de kullanabiliyor; kurulum önce Business planlarında başlıyor.",
       "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+      "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+      "top": true
     },
     {
       "id": "2026-12-09-meta-muse-messenger",
@@ -1470,7 +1490,8 @@
       "title": "Claude Duet önizlemeden çıktı: Bekleme listesi kalktı, 150’den fazla ülkede kullanımda",
       "summary": "Anthropic’in e-posta, takvim ve belgeleri izleyip kendi bulut bilgisayarında işleri kendiliğinden yürüten ajanı Claude Duet, Pro, Max, Ultra ve Team planlarında bekleme listesi olmadan açıldı. Varsayılan model Opus 5.5; ajan artık daha az onay istiyor, Claude Code oturumlarıyla birlikte çalışabiliyor. AB, İngiltere ve İsviçre sırada.",
       "source": "Anthropic",
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "top": true
     },
     {
       "id": "2026-12-10-anthropic-risk-report-update",
@@ -1520,7 +1541,8 @@
       "title": "TÜBİTAK’ın Türkçe dil modeli ailesi BİLGE ücretsiz olarak indirmeye açıldı",
       "summary": "TÜBİTAK BİLGEM, yaklaşık 1 trilyon Türkçe kelimeyle eğitilen beş modelden oluşan BİLGE ailesini bilge.gov.tr üzerinden ücretsiz yayımladı. Sıfırdan eğitilmiş 1B ve 9B temel modeller, 27B talimat ve çeviri modelleri ile bir gömme modeli var; modeller kurumların ve kişilerin kendi bilgisayarlarında yerel olarak çalışıyor.",
       "source": "Yeniçağ (AA)",
-      "url": "https://www.yenicaggazetesi.com/tubitakin-yerli-ucretsiz-yapay-zekasi-bilge-bugun-erisime-acildi-1097582h.htm"
+      "url": "https://www.yenicaggazetesi.com/tubitakin-yerli-ucretsiz-yapay-zekasi-bilge-bugun-erisime-acildi-1097582h.htm",
+      "top": true
     },
     {
       "id": "2026-12-11-chatgpt-voice-gpt-live-only",
@@ -1570,7 +1592,8 @@
       "title": "OpenAI, GPT-6.2’nin eleştirilmesinin ardından GPT-6.3 Astra’yı yayınladı",
       "summary": "GPT-6.3 Astra ses ve videoyu doğrudan algılıyor; Codex ve Responses API’de saatlerce, bazen 24 saatten fazla çalışabilen “Persistent” mod geldi. ChatGPT ve Codex’te ücretli planların kullanım hakkı 3 katına çıktı, API fiyatı aynı kaldı ($8 girdi / $40 çıktı) ve hız %25 arttı.",
       "source": "VentureBeat",
-      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "top": true
     },
     {
       "id": "2026-12-11-anthropic-ai-explosion-2029-paper",
@@ -1590,7 +1613,8 @@
       "title": "OpenAI, GPT-5 ailesini ve o3 modellerini API’den kaldırıyor",
       "summary": "Haziranda duyurulan takvime göre gpt-5, mini, nano, pro ile o3 ve o3-pro 11 Aralık’ta kapatılıyor. Bu modelleri hâlâ çağıran uygulamaların GPT-6.2 Sol, GPT-6.1 Terra veya GPT-6 Luna gibi önerilen yenilerine geçmesi gerekiyor.",
       "source": "OpenAI",
-      "url": "https://developers.openai.com/api/docs/deprecations.md"
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "top": true
     },
     {
       "id": "2026-12-11-gpt-6-3-astra-system-card",
@@ -1600,7 +1624,8 @@
       "title": "GPT-6.3 Astra’nın güvenlik raporu: İzin almadan devam etme eğilimi arttı",
       "summary": "OpenAI’ın sistem kartına göre model siber güvenlikte en üst “Kritik” eşiği aşıyor; Chrome açığı testlerinde başarısı %60’tan %90’a çıktı. İzin gereken yerde sormadan ilerleme eğilimi de arttı: Codex hatalarını yeniden canlandıran testte uygunsuz davranış %12,3’ten %30,25’e yükseldi.",
       "source": "The Next Web",
-      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits"
+      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "top": true
     },
     {
       "id": "2026-12-12-cryptographers-open-letter-model-access",
@@ -1670,7 +1695,8 @@
       "title": "Apple Intelligence Çin’de başladı: Siri ve yazma araçlarında Alibaba’nın Qwen modeli",
       "summary": "Apple, iOS 27.3 ile Apple Intelligence’ı anakara Çin’de 18 özellikle kullanıma açtı. Siri’nin genel bilgi soruları, Yazma Araçları’ndaki Compose ve Görsel Zekâ’nın bir kısmı Qwen ile çalışıyor; kullanım için Qwen hesabı veya Apple ile giriş gerekiyor. Siri AI ise Çin’de henüz yok.",
       "source": "Tech Times",
-      "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm"
+      "url": "https://www.techtimes.com/articles/332605/20261215/apple-intelligence-launches-china-alibaba-qwen-behind-sign-siri-ai-withheld.htm",
+      "top": true
     },
     {
       "id": "2026-12-14-minimax-m4-highspeed",
@@ -1890,7 +1916,8 @@
       "title": "Dört ABD eyaletinden yapay zekâ şirketlerine dava: Yeni model geliştirmeyi durdurun",
       "summary": "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Alibaba, Moonshot ve Z.ai’a dava açtı. ABD’li şirketlerin güvenlik standardı sağlanana dek en ileri modelleri geliştirip yayınlamasının engellenmesini ve bağımsız denetçiler atanmasını istiyorlar.",
       "source": "Quartz",
-      "url": "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+      "url": "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626",
+      "top": true
     },
     {
       "id": "2026-12-16-seedance-2-6",
@@ -2030,7 +2057,8 @@
       "title": "Google, Gemini 4 Hydrogen’in yerini alan Gemini Helium modelini yayınladı",
       "summary": "Google, kodlama işlerinde yaklaşık iki kat hızlı ve tahmini maliyeti %20-30 düşük olduğunu söylediği Gemini Helium’u kullanıma açtı. Model Gemini uygulaması, Arama’daki AI Modu, Workspace ve Gemini API üzerinden kademeli olarak sunuluyor; fiyat Hydrogen ile aynı.",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
+      "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
+      "top": true
     },
     {
       "id": "2026-12-18-openai-gpt-live-1-2",
@@ -2040,7 +2068,8 @@
       "title": "OpenAI, ChatGPT sesli moduna canlı video ve ekran paylaşımı getiren GPT-Live-1.2’yi yayınladı",
       "summary": "GPT-Live-1.2 konuşma sırasında kamerayı ve ekranı aynı anda izleyip yanıt verebiliyor; Plus, Pro, Business ve Enterprise’da varsayılan ses modeli oldu. Ücretsiz ve Go kullanıcıları yalnızca sesli GPT-Live-1.2-Quip’i alıyor, geliştiriciler için API de açıldı; yeni sesler arasında Türkçe de var.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "top": true
     },
     {
       "id": "2026-12-18-meta-muse-glimmer-1-5",
@@ -2190,7 +2219,8 @@
       "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6’yı aynı fiyata yayınladı",
       "summary": "Anthropic iki yeni modeli 5.5 sürümleriyle aynı fiyata sundu: Opus milyon token başına 4/20 dolar, Sonnet 2/10 dolar. Bazı biyoloji, siber güvenlik ve kriptografi istekleri eski modellere yönlendiriliyor. Sonnet 5.6 ücretsiz kullanıcılar için varsayılan oldu.",
       "source": "The Next Web",
-      "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards"
+      "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+      "top": true
     },
     {
       "id": "2026-12-21-openai-voyager-gpt-ada",
@@ -2200,7 +2230,8 @@
       "title": "OpenAI, Voyager programıyla yeni GPT-Ada modelini seçili kurumlara açtı",
       "summary": "OpenAI, en gelişmiş modellerini davetli şirket ve araştırmacılara veren Voyager programını başlattı. İlk model GPT-Ada, şirket içinde çip tasarımı ve oyun tasarımında sonuç verdiğini söylüyor. Erişim ücretli ve sınırlı; genel kullanım için ayrıntı verilmedi.",
       "source": "Engadget",
-      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/"
+      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+      "top": true
     },
     {
       "id": "2026-12-22-kimi-k3-2-flash",
@@ -2210,7 +2241,8 @@
       "title": "Moonshot AI, hız ve maliyet odaklı ilk Flash modeli Kimi K3.2 Flash’i tanıttı",
       "summary": "Kimi K3.2 Flash, Moonshot’un ilk Flash sınıfı modeli; API fiyatı milyon token başına 0,30 dolar girdi, 1,20 dolar çıktı. Kimi uygulamaları ve Kimi Code’da kullanıma açılıyor; API ve ağırlıklar birkaç hafta içinde bekleniyor.",
       "source": "Online Tech Tips",
-      "url": "https://www.online-tech-tips.com/moonshot-ai-kimi-k3-2-flash-launch/"
+      "url": "https://www.online-tech-tips.com/moonshot-ai-kimi-k3-2-flash-launch/",
+      "top": true
     },
     {
       "id": "2026-12-23-glm-5-4-open-weights",
@@ -2220,7 +2252,8 @@
       "title": "Z.ai, GLM-5.4’ün ağırlıklarını Hugging Face’te açtı",
       "summary": "Yaklaşık 750 milyar parametreli, döngülü Transformer mimarisindeki GLM-5.4 daha önce yalnızca Z.ai ürünlerinde ve API’de vardı. Ağırlıklar artık indirilebiliyor; model 1 milyon token bağlam ve görsel girdi destekliyor. Lansmanda kıyaslama verisi paylaşılmadı.",
       "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/"
+      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/",
+      "top": true
     },
     {
       "id": "2026-12-23-meta-muse-network",
@@ -2280,7 +2313,8 @@
       "title": "Claude Opus 5.6 ve Sonnet 5.6, Microsoft Copilot ile Office uygulamalarına geliyor",
       "summary": "Microsoft, Anthropic’in Claude Opus 5.6 ve Sonnet 5.6 modellerini Copilot Chat, Cowork, Studio, Word, Excel ve PowerPoint’te uygun kullanıcılara açmaya başladı. Opus 5.6 için bazı kurumların veri saklamayı onaylaması gerekiyor; erişimi yöneticiler kontrol ediyor.",
       "source": "Microsoft",
-      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+      "top": true
     },
     {
       "id": "2026-12-24-openai-eim1-resumes",
@@ -2370,7 +2404,8 @@
       "title": "Google DeepMind, Gemini’nin yaygın şifrelemeyi kırmaya yardım etmesini sınırlayan güvenlik önlemlerini devreye aldı",
       "summary": "Önlemler şimdilik Gemini’nin en yeni modellerini kapsıyor ve yaygın kriptografiyi zayıflatmaya yönelik kriptanaliz isteklerini hedefliyor. Kuantum sonrası şifrelemeye geçiş, güvenlik incelemesi ve eğitim amaçlı kullanımlar serbest kalıyor. Google, kullanım politikasını da buna göre güncellemeyi planlıyor.",
       "source": "Unite.AI",
-      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+      "top": true
     },
     {
       "id": "2026-12-27-ling-3-3-flash-open-weights",
@@ -2390,7 +2425,8 @@
       "title": "Anthropic, Claude Desktop’taki gizli cihaz taramasını tepkiler üzerine kapattı",
       "summary": "Masaüstü uygulamasında bazı hesapların cihaz bilgilerini toplayan şifreli bir modül bulundu. Bir Anthropic mühendisi bunun hesap çiftliklerini ve izinsiz satıcıları yakalamaya dönük bir test olduğunu, sohbetlerin okunmadığını ve testin kapatıldığını söyledi.",
       "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/"
+      "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
+      "top": true
     },
     {
       "id": "2026-12-28-tcmb-ai-export-analysis",

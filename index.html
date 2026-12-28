@@ -18,14 +18,14 @@
 <style>
 :root {
   --paper: #141a17; --sheet: #1b2320; --ink: #e9efe9; --ink-2: #b3bfb8; --ink-3: #75837b; --rule: #2b3631;
-  --spine: #8b85ff; --c-model: #9c97ff; --c-research: #4cc3d9; --c-turkey: #ff6b7f;
+  --spine: #8b85ff; --c-model: #9c97ff; --c-research: #4cc3d9; --c-turkey: #ff6b7f; --c-top: #f2b84b;
   --f-head: "Familjen Grotesk", "Segoe UI", system-ui, sans-serif;
   --f-read: "Literata", Georgia, serif;
   color-scheme: dark;
 }
 :root[data-theme="light"] {
   --paper: #f3f5f1; --sheet: #ffffff; --ink: #1d2a24; --ink-2: #4d5b54; --ink-3: #87938c; --rule: #d9dfd8;
-  --spine: #4338ca; --c-model: #4338ca; --c-research: #0e7490; --c-turkey: #c8102e;
+  --spine: #4338ca; --c-model: #4338ca; --c-research: #0e7490; --c-turkey: #c8102e; --c-top: #a36200;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -49,7 +49,7 @@ a { color: inherit; }
 .cats button[aria-pressed="true"] { background: var(--sheet); color: var(--ink); box-shadow: inset 3px 0 0 var(--c, var(--ink)); }
 .cats i { width: 10px; height: 10px; border-radius: 3px; background: var(--c, var(--ink)); flex: none; }
 .cats em { margin-left: auto; font-style: normal; font-size: 14px; color: var(--ink-3); }
-.cats .model { --c: var(--c-model); } .cats .research { --c: var(--c-research); } .cats .turkey { --c: var(--c-turkey); }
+.cats .top { --c: var(--c-top); } .cats .model { --c: var(--c-model); } .cats .research { --c: var(--c-research); } .cats .turkey { --c: var(--c-turkey); }
 .theme { margin-top: 28px; border: 1px solid var(--rule); background: none; color: var(--ink-2); font: 500 13px var(--f-head);
   padding: 7px 12px; border-radius: 999px; cursor: pointer; }
 
@@ -126,6 +126,7 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
     <button class="get-app" id="getApp" hidden>Uygulamayı yükle</button>
     <ul class="cats" role="list">
       <li><button data-cat="all" aria-pressed="true"><i></i>Tümü<em></em></button></li>
+      <li><button data-cat="top" class="top" aria-pressed="false"><i></i>Öne çıkanlar<em></em></button></li>
       <li><button data-cat="model" class="model" aria-pressed="false"><i></i>Model ve ürün<em></em></button></li>
       <li><button data-cat="research" class="research" aria-pressed="false"><i></i>Araştırma<em></em></button></li>
       <li><button data-cat="turkey" class="turkey" aria-pressed="false"><i></i>Türkiye<em></em></button></li>
@@ -146,6 +147,7 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
 <script>
 const CAT = { model: "Model ve ürün", research: "Araştırma", turkey: "Türkiye" };
 const TZ = "Europe/Istanbul";
+const inCat = (i, c) => c === "all" || (c === "top" ? i.top === true : i.cat === c);
 const state = { items: [], cat: "all", checked: null, archived: false };
 const $ = s => document.querySelector(s);
 function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } }
@@ -203,9 +205,9 @@ function render() {
   for (const b of document.querySelectorAll(".cats button")) {
     const c = b.dataset.cat;
     b.setAttribute("aria-pressed", String(c === state.cat));
-    b.querySelector("em").textContent = c === "all" ? state.items.length : state.items.filter(i => i.cat === c).length;
+    b.querySelector("em").textContent = state.items.filter(i => inCat(i, c)).length;
   }
-  const items = state.items.filter(i => state.cat === "all" || i.cat === state.cat)
+  const items = state.items.filter(i => inCat(i, state.cat))
     .sort((a, b) => (b.added + b.date).localeCompare(a.added + a.date));
   if (!items.length) {
     $("#list").innerHTML = state.items.length

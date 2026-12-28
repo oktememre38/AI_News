@@ -26,6 +26,10 @@ Three categories, in this order of priority:
 
 Not included: funding rounds, stock moves, opinion pieces, generic "AI will change X" articles, product rumours, minor app updates, sponsored content.
 
+## Highlights (`top`)
+
+The page has an "Öne çıkanlar" tab that shows only items with `"top": true`. Set it on the few stories a reader must not miss: a flagship model or major product launch, a change that affects many users (price, access, retirement, a serious privacy or security problem), a research result the whole field is discussing, or a major decision or product in Turkey. Usually 0–3 a day; leave the field out of every other item. All other stories are still added as before.
+
 ## Sources
 
 This job runs unattended, so nothing may wait for an approval:
@@ -115,7 +119,8 @@ Labs often announce on X first. X pages can't be fetched (`robots_disallowed`): 
       "title": "Türkçe başlık",
       "summary": "Türkçe 2–3 cümlelik özet.",
       "source": "Anthropic",
-      "url": "https://..."
+      "url": "https://...",
+      "top": true
     }
   ]
 }
@@ -124,6 +129,7 @@ Labs often announce on X first. X pages can't be fetched (`robots_disallowed`): 
 - `id`: publication date + a short lowercase ASCII slug, unique across `news.json` and `archive/`.
 - `date`: the date the source published it (YYYY-MM-DD). `added`: this run's time (same value as `checked`).
 - `source`: the outlet or organisation name as people know it (e.g. `"OpenAI"`, `"Reuters"`, `"Webrazzi"`).
+- `top`: optional, only `true` (see Highlights).
 - `items` order doesn't matter; the page sorts them.
 
 ## Before you commit

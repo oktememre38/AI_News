@@ -47,6 +47,7 @@ for (const it of news.items || []) {
     if (it.date < cutoff) warn(`${at}: older than 30 days, run scripts/archive.mjs`);
     if (it.id && !it.id.startsWith(it.date)) warn(`${at}: id doesn't start with its date`);
   }
+  if ("top" in it && it.top !== true) err(`${at}: top must be true or left out`);
   if (!isTime(it.added)) err(`${at}: added must be a UTC time`);
   if (!CATS.includes(it.cat)) err(`${at}: cat must be one of ${CATS.join(", ")}`);
   if (typeof it.title !== "string" || it.title.length < 10 || it.title.length > 140) err(`${at}: title must be 10–140 characters`);

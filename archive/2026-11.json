@@ -117,7 +117,8 @@
     "title": "Meta, kişisel yapay zekâ ajanı Muse’u Birleşik Krallık’ta kullanıma açtı",
     "summary": "Meta, Muse ajanını Birleşik Krallık’taki yetişkin kullanıcılara sundu; Politico’ya göre bu, büyük bir teknoloji şirketinin ülkede çıkardığı ilk yapay zekâ ajanı ürünü. Ajan alışveriş ve seyahat gibi günlük işleri üstlenebiliyor, satın alma denetimleri ve perakende ortaklıkları da lansmana eşlik ediyor.",
     "source": "Unite.AI",
-    "url": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-uk-with-purchase-controls/"
+    "url": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-uk-with-purchase-controls/",
+    "top": true
   },
   {
     "id": "2026-11-23-claude-plugins-unified",
@@ -167,7 +168,8 @@
     "title": "Z.ai, döngülü Transformer mimarili GLM-5.4 modelini yayınladı",
     "summary": "Z.ai, katmanlarını iki kez çalıştıran ilk döngülü Transformer modeli GLM-5.4'ü çıkardı. 750 milyar parametreli model görsel girdi desteği ve daha güçlü kodlama performansı getiriyor; GLM Coding Plan kullanıcılarına bugünden itibaren açıldı.",
     "source": "The Next Web",
-    "url": "https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model"
+    "url": "https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model",
+    "top": true
   },
   {
     "id": "2026-11-19-gemini-mac-computer-use",
@@ -187,7 +189,8 @@
     "title": "Google DeepMind, Genie 4 dünya modelini Project Genie’de kullanıma açtı",
     "summary": "Ekim sonunda araştırma önizlemesi olarak duyurulan Genie 4 artık Project Genie içinde uygun Google AI Ultra aboneleri için erişilebilir. Model yerel ses, gerçek zamanlı sahne düzenleme ve etkileşimli dünyalar kurmaya yardım eden yeni bir ajan sunuyor.",
     "source": "Google DeepMind (X)",
-    "url": "https://x.com/GoogleDeepMind/status/2123117733709586849"
+    "url": "https://x.com/GoogleDeepMind/status/2123117733709586849",
+    "top": true
   },
   {
     "id": "2026-11-18-gemini-4-neon",
@@ -197,7 +200,8 @@
     "title": "Google, Gemini 4 Neon modelini kullanıma sundu",
     "summary": "Google DeepMind, Carbon ile Hydrogen arasında konumlanan Gemini 4 Neon'u yayına aldı. Model karmaşık yazılım geliştirme, bilgi işi ve bilim iş akışlarında hızlı ve uçtan uca görev tamamlamaya odaklanıyor; Google AI Studio ve API üzerinden erişilebiliyor.",
     "source": "Google (X)",
-    "url": "https://x.com/GoogleDeepMind/status/2123167884411077030"
+    "url": "https://x.com/GoogleDeepMind/status/2123167884411077030",
+    "top": true
   },
   {
     "id": "2026-11-17-microsoft-mai-ignite-models",
@@ -217,7 +221,8 @@
     "title": "OpenAI, GPT-6.2 Astra ve GPT-6.2 Sol modellerini Codex ve API’ye açtı",
     "summary": "OpenAI, karmaşık profesyonel işler için Astra’nın ve gündelik işler için Sol’un 6.2 sürümlerini Codex ile API’de kullanıma sundu. Şirkete göre Astra, bilimsel terminal görevlerinde GPT-6 Astra’dan 9 puan yüksek sonuç alıyor ve maliyeti üçte birinden az.",
     "source": "OpenAI Developers (X)",
-    "url": "https://x.com/OpenAIDevs/status/2122752488558522852"
+    "url": "https://x.com/OpenAIDevs/status/2122752488558522852",
+    "top": true
   },
   {
     "id": "2026-11-16-openai-scientists-free-access",
@@ -237,7 +242,8 @@
     "title": "Alibaba, yeni mimarili ve görsel destekli Qwen4-Max modelini yayınladı",
     "summary": "Qwen4-Max yeni bir MoE mimarisine, yerleşik görsel anlamaya ve 1 milyon token bağlam penceresine sahip. Alibaba, modelin Qwen3.8-Max'e göre yaklaşık yüzde 50 daha az token harcadığını ve görev başına maliyeti yüzde 60'tan fazla düşürdüğünü söylüyor; model OpenRouter'da da kullanıma açıldı.",
     "source": "Qwen (X)",
-    "url": "https://x.com/Alibaba_Qwen/status/2122148127520289151"
+    "url": "https://x.com/Alibaba_Qwen/status/2122148127520289151",
+    "top": true
   },
   {
     "id": "2026-11-12-claude-managed-agents-self-hosted",
@@ -267,7 +273,8 @@
     "title": "Google, hızlı ve ekonomik Gemini 4 Hydrogen modelini yayınladı",
     "summary": "Google DeepMind, günlük kodlama ve ajan iş akışları için tasarlanan Gemini 4 Hydrogen’i duyurdu. Model, 3.8 Flash’a göre görevleri yaklaşık 2,5 kat hızlı bitiriyor, dört düşünme seviyesi sunuyor ve Carbon ile Argon’un yanında ya da tek başına kullanılabiliyor.",
     "source": "Google DeepMind (X)",
-    "url": "https://x.com/GoogleDeepMind/status/2120940338869055788"
+    "url": "https://x.com/GoogleDeepMind/status/2120940338869055788",
+    "top": true
   },
   {
     "id": "2026-11-11-alphagenome-2",
@@ -337,7 +344,8 @@
     "title": "Google, en güçlü modeli Gemini 4 Carbon'u kullanıma açtı",
     "summary": "Google, Gemini 4 ailesinin en güçlü modeli olarak tanıttığı Carbon'un artık erişilebilir olduğunu duyurdu. Model uzun soluklu görevler ve çok adımlı akıl yürütme için tasarlandı; Argon'a göre en zor problemler için konumlanıyor.",
     "source": "Google (X)",
-    "url": "https://x.com/Google/status/2120186185423159331"
+    "url": "https://x.com/Google/status/2120186185423159331",
+    "top": true
   },
   {
     "id": "2026-11-09-claude-fable-mythos-5-2",
@@ -347,7 +355,8 @@
     "title": "Anthropic, Claude Fable 5.2 ve Mythos 5.2 modellerini yayınladı",
     "summary": "Anthropic, en zor teknik işler için tasarladığı Fable 5.2'yi tüm ücretli planlara açtı; fiyat milyon token başına 8 dolar girdi, 40 dolar çıktıya düştü ve hızlı mod da eklendi. Siber ve biyoloji alanında sınırsız yetenekli Mythos 5.2 ise yalnızca doğrulanmış kuruluşlara veriliyor.",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
+    "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
+    "top": true
   },
   {
     "id": "2026-11-09-meta-muse-ember",
@@ -387,7 +396,8 @@
     "title": "OpenAI siber güvenliğe özel GPT-6 Cyber modelini duyurdu",
     "summary": "OpenAI, güvenlik ekipleri için GPT-6 Cyber modelini ilk aşamada yalnızca onaylı Daybreak Red müşterilerine açtı. Şirket, modelin Firefox’ta 81 yeni açık bulduğunu ve kapsam dışı sistemlere dokunmamak için ek korumalar eklendiğini söylüyor. Saldırı yeteneği arttıkça erişimi sınırlayan bu yaklaşım, siber güvenlikte yapay zekânın çift yönlü riskini öne çıkarıyor.",
     "source": "CyberScoop",
-    "url": "https://cyberscoop.com/openai-gpt-6-cyber-security-model/"
+    "url": "https://cyberscoop.com/openai-gpt-6-cyber-security-model/",
+    "top": true
   },
   {
     "id": "2026-11-05-claude-personal-finance",
