@@ -110,6 +110,9 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
   /* the iOS status bar text is white, so keep a dark strip behind it in both themes */
   body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top); background: #141a17; z-index: 2; }
 }
+.get-app { display: block; width: 100%; margin-top: 18px; border: 0; border-radius: 10px; padding: 12px 16px; cursor: pointer;
+  background: var(--spine); color: var(--paper); font: 600 16px var(--f-head); }
+.get-app[hidden] { display: none; }
 .install { margin-top: 12px; }
 .install[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .item h3 a { transition: none; } }
@@ -120,6 +123,7 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
   <aside class="rail">
     <h1 class="mast">AI <span>Haberleri</span></h1>
     <div class="today"><b id="date">&nbsp;</b><p id="status">&nbsp;</p></div>
+    <button class="get-app" id="getApp" hidden>Uygulamayı yükle</button>
     <ul class="cats" role="list">
       <li><button data-cat="all" aria-pressed="true"><i></i>Tümü<em></em></button></li>
       <li><button data-cat="model" class="model" aria-pressed="false"><i></i>Model ve ürün<em></em></button></li>
@@ -164,6 +168,15 @@ $("#theme").onclick = () => {
 // installable app: offline copy, and fresh news when the app is brought back to the front
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("#install").hidden = true;
+// Android/desktop Chrome: offer installing from the page itself, no menu hunting
+let installPrompt = null;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; $("#getApp").hidden = false; });
+addEventListener("appinstalled", () => { $("#getApp").hidden = true; });
+$("#getApp").onclick = async () => {
+  if (!installPrompt) return;
+  const p = installPrompt; installPrompt = null; $("#getApp").hidden = true;
+  await p.prompt();
+};
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && !state.archived) loadLive().catch(() => {});
 });
