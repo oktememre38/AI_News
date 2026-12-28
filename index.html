@@ -5,6 +5,13 @@
 <meta name="description" content="Model çıkışları, araştırma ve Türkiye'den yapay zeka haberleri; 08:00–24:00 arası iki saatte bir güncellenir.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI Haberleri</title>
+<meta name="theme-color" content="#141a17">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AI Haber">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
@@ -97,6 +104,14 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
   .ed-h::before { left: -26px; }
   .ed::before { left: 6px; }
 }
+/* installed app: keep clear of the notch and the home bar */
+@media (display-mode: standalone) {
+  body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  /* the iOS status bar text is white, so keep a dark strip behind it in both themes */
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top); background: #141a17; z-index: 2; }
+}
+.install { margin-top: 12px; }
+.install[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .item h3 a { transition: none; } }
 </style>
 </head>
@@ -119,7 +134,9 @@ footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
       <label for="archive">Önceki aylar</label>
       <select id="archive"><option value="">Son 30 gün</option></select>
     </div>
-    <footer>08:00 ile 24:00 arasında iki saatte bir bir Claude görevi laboratuvarların sitelerini, haber kaynaklarını ve resmi X hesaplarını tarar, önemli olanları kısa Türkçe özetlerle ekler. Haberlerin içeriği kendi kaynaklarına aittir.</footer>
+    <footer>08:00 ile 24:00 arasında iki saatte bir bir Claude görevi laboratuvarların sitelerini, haber kaynaklarını ve resmi X hesaplarını tarar, önemli olanları kısa Türkçe özetlerle ekler. Haberlerin içeriği kendi kaynaklarına aittir.
+      <p class="install" id="install">Uygulama gibi kullanmak için: iPhone’da Safari’de Paylaş → “Ana Ekrana Ekle”; Android’de Chrome menüsü → “Ana ekrana ekle” ya da “Uygulamayı yükle”.</p>
+    </footer>
   </main>
 </div>
 <script>
@@ -134,12 +151,22 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 const ARROW = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 8.5l5-5M4.5 3.5h4v4"/></svg>';
 
 // dark by default; the button switches and remembers
+const themeColor = () => $('meta[name="theme-color"]').content = document.documentElement.dataset.theme === "light" ? "#f3f5f1" : "#141a17";
 if (store("theme") === "light") document.documentElement.dataset.theme = "light";
+themeColor();
 $("#theme").onclick = () => {
   const light = document.documentElement.dataset.theme === "light";
   if (light) delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = "light";
   store("theme", light ? "dark" : "light");
+  themeColor();
 };
+
+// installable app: offline copy, and fresh news when the app is brought back to the front
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("#install").hidden = true;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && !state.archived) loadLive().catch(() => {});
+});
 
 function header() {
   const now = new Date();
