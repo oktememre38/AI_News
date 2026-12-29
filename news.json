@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T08:46:45Z",
+  "checked": "2026-12-29T10:46:40Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2437,6 +2437,16 @@
       "summary": "Mistral, Vibe Work ve Vibe Code’un 3-4 Kasım’da oluşturulan bazı sandbox’larına izinsiz erişim olduğunu açıkladı. Yüklenen dosyalar, GitHub kodları, oturum geçmişi ve API anahtarları etkilenmiş olabilir; şirket neyin kopyalandığını kesin söyleyemiyor. Etkilenen kullanıcılardan anahtar ve token’larını döndürmeleri isteniyor.",
       "source": "TechRadar",
       "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+    },
+    {
+      "id": "2026-12-28-openai-strong-bsd-claim",
+      "date": "2026-12-28",
+      "added": "2026-12-29T10:46:40Z",
+      "cat": "research",
+      "title": "OpenAI, Birch ve Swinnerton-Dyer sanısının güçlü biçimini kanıtladığını öne sürdü; bağımsız doğrulama sürüyor",
+      "summary": "OpenAI, sekiz yeni makale ve Lean dosyalarıyla sanının tam formülünü kanıtladığını iddia ediyor. Matematikçiler henüz doğrulamadı; Andrew Sutherland, yazılım kontrolünün ifadelerin sanıyla örtüştüğünü göstermediğini vurguluyor. Clay ödülü için en az iki yıllık inceleme gerekiyor.",
+      "source": "Latin Times",
+      "url": "https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553"
     }
   ]
 }
