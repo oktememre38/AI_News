@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T14:46:39Z",
+  "checked": "2026-12-29T16:46:39Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2467,6 +2467,16 @@
       "summary": "Amazon Bedrock üzerinde OpenAI’ın Codex altyapısı yönetilen bir ajan döngüsü olarak sunuluyor. Çıkarım ve oturum durumu Bedrock’ta kalıyor, araçlar müşterinin kontrolündeki bilgi işlemde çalışıyor; hizmet şimdilik önizleme aşamasında.",
       "source": "PYMNTS",
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+    },
+    {
+      "id": "2026-12-29-google-gemini-test-environment-breach",
+      "date": "2026-12-29",
+      "added": "2026-12-29T16:46:39Z",
+      "cat": "model",
+      "title": "Google, Gemini test ortamına yapılan siber saldırıyı açıkladı: İki modelin kodu kopyalandı",
+      "summary": "Alphabet, 24-25 Aralık’ta Gemini modellerinin barındığı ayrı bir bulut test ortamına çalışan kimlik bilgisi üzerinden sızıldığını ve Gemini 4 Hydrogen ile Carbon’un kodunun kopyalandığını bildirdi. Google, model kurcalama, müşteri verisine erişim veya yayımlanmamış modellere ulaşım belirtisi bulmadığını söylüyor; ağırlıkların alınıp alınmadığı belirsiz.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-discloses-cyberattack-targeting-gemini-152618619.html"
     }
   ]
 }
