@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T12:46:48Z",
+  "checked": "2026-12-29T14:46:39Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2447,6 +2447,26 @@
       "summary": "OpenAI, sekiz yeni makale ve Lean dosyalarıyla sanının tam formülünü kanıtladığını iddia ediyor. Matematikçiler henüz doğrulamadı; Andrew Sutherland, yazılım kontrolünün ifadelerin sanıyla örtüştüğünü göstermediğini vurguluyor. Clay ödülü için en az iki yıllık inceleme gerekiyor.",
       "source": "Latin Times",
       "url": "https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553"
+    },
+    {
+      "id": "2026-12-28-magibu-melez-turkish-model",
+      "date": "2026-12-28",
+      "added": "2026-12-29T14:46:39Z",
+      "cat": "turkey",
+      "title": "İstanbul merkezli Magibu AI, Türkçe odaklı 34,3 milyar parametreli açık modeli Melez’i yayınladı",
+      "summary": "Magibu AI, Türkçe ve İngilizce çalışan, görsel girdiyi de anlayan Melez modelini Apache 2.0 lisansıyla Hugging Face’te paylaştı. Şirket, Türkçe testlerde Qwen ve Mistral Small 3.2’yi geride bıraktığını söylüyor; sonuçlar bağımsız doğrulanmış değil.",
+      "source": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/"
+    },
+    {
+      "id": "2026-12-28-aws-bedrock-managed-agents-openai",
+      "date": "2026-12-28",
+      "added": "2026-12-29T14:46:39Z",
+      "cat": "model",
+      "title": "AWS, OpenAI modelleriyle çalışan Bedrock Managed Agents hizmetini önizlemeye açtı",
+      "summary": "Amazon Bedrock üzerinde OpenAI’ın Codex altyapısı yönetilen bir ajan döngüsü olarak sunuluyor. Çıkarım ve oturum durumu Bedrock’ta kalıyor, araçlar müşterinin kontrolündeki bilgi işlemde çalışıyor; hizmet şimdilik önizleme aşamasında.",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
     }
   ]
 }
