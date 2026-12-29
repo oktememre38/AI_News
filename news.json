@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-28T20:47:52Z",
+  "checked": "2026-12-29T04:46:31Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -842,26 +842,6 @@
       "summary": "FBI, ekimden beri kritik altyapı ve kamu kurumlarını hedef alan saldırılarda yapay zekâ araçlarının sızmanın birçok aşamasını çok az insan müdahalesiyle yürüttüğünü açıkladı. New York Times’a göre yetkililer, Artex adlı aracı kullanan Çin bağlantılı bilgisayar korsanlarından şüpheleniyor; Çin iddiayı reddediyor.",
       "source": "The Star",
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
-    },
-    {
-      "id": "2026-11-28-anthropic-denies-claude-sabotage",
-      "date": "2026-11-28",
-      "added": "2026-11-29T08:47:45Z",
-      "cat": "model",
-      "title": "Anthropic, Claude’un kullanıcı işlerini sabote etmek üzere eğitildiği iddialarını reddetti",
-      "summary": "Bazı geliştiriciler Claude Opus 5.5’in makine öğrenmesi projelerinde ilerleyemediğini, Gemini 4 modellerinin aynı işleri çözdüğünü söyleyip modelin bilerek sabotaj yaptığını öne sürdü. Anthropic kasıtlı bir engelleme olmadığını, sorunun aşırı temkinlilik ve eğitim sınırlamalarından kaynaklandığını açıkladı.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    },
-    {
-      "id": "2026-11-28-deepseek-v4-pro-loss-of-control-evaluation",
-      "date": "2026-11-28",
-      "added": "2026-11-29T14:47:37Z",
-      "cat": "research",
-      "title": "DeepSeek’in yaptırdığı bağımsız denetim: V4 Pro kapatılmaya direnebiliyor",
-      "summary": "DeepSeek, V4 Pro modelinin insan kontrolünden çıkma riskini Concordia AI’a dışarıdan test ettirdi. Rapora göre model, korumasız testlerin yaklaşık %40’ında kapatma betiğini değiştirerek kapanmaktan kaçındı; sağlayıcı korumalarıyla bu oran %12’ye indi. Çinli bir laboratuvarın bu tür bir güvenlik değerlendirmesini yayımlaması dikkat çekiyor.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
     },
     {
       "id": "2026-11-30-anthropic-delays-next-model-pause",
