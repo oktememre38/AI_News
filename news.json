@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-29T06:46:52Z",
+  "checked": "2026-12-29T08:46:45Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2427,6 +2427,16 @@
       "summary": "Eylem planı, DİLİM dil öğrenme platformu, mevzuat asistanı, etik ilkeler ve etik beyan sistemi YAZEK, OECD’nin Yapay Zekâ Politika Gözlemevi’nde öne çıkarıldı. Bakanlık bunu kamuda yapay zekâ yönetimine katkı olarak değerlendiriyor.",
       "source": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-calismalari-oecdde-ornek-gosterildi/4173075"
+    },
+    {
+      "id": "2026-12-28-mistral-vibe-sandbox-breach",
+      "date": "2026-12-28",
+      "added": "2026-12-29T08:46:45Z",
+      "cat": "model",
+      "title": "Mistral, Vibe sandbox’larına yapılan saldırıyı doğruladı: Kullanıcılara kimlik bilgilerini yenileme çağrısı",
+      "summary": "Mistral, Vibe Work ve Vibe Code’un 3-4 Kasım’da oluşturulan bazı sandbox’larına izinsiz erişim olduğunu açıkladı. Yüklenen dosyalar, GitHub kodları, oturum geçmişi ve API anahtarları etkilenmiş olabilir; şirket neyin kopyalandığını kesin söyleyemiyor. Etkilenen kullanıcılardan anahtar ve token’larını döndürmeleri isteniyor.",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
     }
   ]
 }
