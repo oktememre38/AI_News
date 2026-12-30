@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-30T06:47:40Z",
+  "checked": "2026-12-30T08:46:34Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2477,6 +2477,16 @@
       "summary": "Alphabet, 24-25 Aralık’ta Gemini modellerinin barındığı ayrı bir bulut test ortamına çalışan kimlik bilgisi üzerinden sızıldığını ve Gemini 4 Hydrogen ile Carbon’un kodunun kopyalandığını bildirdi. Google, model kurcalama, müşteri verisine erişim veya yayımlanmamış modellere ulaşım belirtisi bulmadığını söylüyor; ağırlıkların alınıp alınmadığı belirsiz.",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/technology/ai/articles/google-discloses-cyberattack-targeting-gemini-152618619.html"
+    },
+    {
+      "id": "2026-12-30-qwen-audio-4",
+      "date": "2026-12-30",
+      "added": "2026-12-30T08:46:34Z",
+      "cat": "model",
+      "title": "Alibaba, Qwen-Audio-4 ses modeli ailesini yayınladı",
+      "summary": "Alibaba, gerçek zamanlı sesli etkileşim, konuşma sentezi ve konuşma tanıma modellerinden oluşan Qwen-Audio-4 ailesini Qwen API platformuna açtı. Metinden sese modeli 138 dil ve 24 lehçeyi destekliyor; eğitimin bir kısmı Alibaba’nın kendi Zhenwu çiplerinde yapıldı.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
     }
   ]
 }
