@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-30T10:46:40Z",
+  "checked": "2026-12-30T12:47:46Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2487,6 +2487,16 @@
       "summary": "Alibaba, gerçek zamanlı sesli etkileşim, konuşma sentezi ve konuşma tanıma modellerinden oluşan Qwen-Audio-4 ailesini Qwen API platformuna açtı. Metinden sese modeli 138 dil ve 24 lehçeyi destekliyor; eğitimin bir kısmı Alibaba’nın kendi Zhenwu çiplerinde yapıldı.",
       "source": "TechNode",
       "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+    },
+    {
+      "id": "2026-12-30-qwen-image-3-5",
+      "date": "2026-12-30",
+      "added": "2026-12-30T12:47:46Z",
+      "cat": "model",
+      "title": "Alibaba, 100’den fazla ardışık düzenlemeyi destekleyen Qwen-Image-3.5’i yayınladı",
+      "summary": "Qwen ekibi, metinden görsele ve çok turlu görsel düzenleme yapan Qwen-Image-3.5’i çıkardı. Model 10 referans görsele ve şeffaf (RGBA) çıktıya destek veriyor; yalnızca Alibaba Cloud üzerinden, ağırlıkları kapalı sunuluyor.",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
     }
   ]
 }
