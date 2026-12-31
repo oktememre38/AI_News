@@ -1,5 +1,76 @@
 [
   {
+    "id": "2026-11-30-iletisim-baskanligi-yapay-zeka-forumu",
+    "date": "2026-11-30",
+    "added": "2026-12-01T08:47:00Z",
+    "cat": "turkey",
+    "title": "İletişim Başkanlığı, Ankara’da Yapay Zekâ ve İletişim Forumu’nu topluyor",
+    "summary": "İletişim Başkanlığı, yapay zekânın iletişim ve medya alanına etkilerini ele alan Yapay Zekâ ve İletişim Forumu’nu 1 Aralık’ta Ankara’da düzenliyor. Forum, kamunun yapay zekâ gündeminde iletişim boyutunun öne çıktığını gösteriyor.",
+    "source": "Sabah",
+    "url": "https://www.sabah.com.tr/gundem/2026/11/30/iletisim-baskanligindan-yapay-zeka-forumu"
+  },
+  {
+    "id": "2026-11-30-claude-projects-beta-team-enterprise",
+    "date": "2026-11-30",
+    "cat": "model",
+    "title": "Claude Projects, işleri paralel iş parçacıklarına bölen yeni haliyle Team ve Enterprise’da",
+    "summary": "Anthropic, yeniden tasarlanan Claude Projects özelliğini Team ve Enterprise planlarında beta olarak açtı. Bir teklif dosyası yanıtlamak ya da kod taşımak gibi büyük bir iş verildiğinde Claude görevi parçalara ayırıp bunları aynı anda yürütüyor; bu da uzun kurumsal işlerin tek sohbette yönetilmesini kolaylaştırıyor.",
+    "source": "Claude",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "added": "2026-12-01T06:47:00Z"
+  },
+  {
+    "id": "2026-11-30-cursor-is-now-grok-build",
+    "date": "2026-11-30",
+    "cat": "model",
+    "title": "SpaceX, satın aldığı Cursor’ı Grok Build adıyla yeniden markaladı",
+    "summary": "SpaceX’in yapay zekâ birimi, yaklaşık 60 milyar dolara satın aldığı kod editörü Cursor’ın artık Grok Build adını taşıyacağını duyurdu. Yeniden yazılan ajan penceresiyle gelen değişiklik, şirketin kodlama araçlarını Grok markası altında topluyor; geliştiricilerin bazı ayarları 7 Aralık’tan önce güncellemesi gerekiyor.",
+    "source": "Grok",
+    "url": "https://grok.com/news/cursor-is-now-grok-build",
+    "added": "2026-12-01T06:47:00Z"
+  },
+  {
+    "id": "2026-11-30-openai-superintelligence-limits",
+    "date": "2026-11-30",
+    "cat": "research",
+    "title": "OpenAI, süper zekânın ne kadar ileri gidebileceğine sınır konmasını önerdi",
+    "summary": "Sam Altman ve Greg Brockman, Anthropic’in yapay zekâ gelişimini yavaşlatma çağrısından saatler sonra, laboratuvarların süper zekâya üst sınır koyması gerektiğini savunan bir yazı yayımladı. Ancak öneride sınırın nerede olacağı, devletin rolü ya da nasıl denetleneceği belirtilmedi.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "added": "2026-12-01T06:47:00Z"
+  },
+  {
+    "id": "2026-11-30-anthropic-claude-lattice-quantum-attack",
+    "date": "2026-11-30",
+    "added": "2026-12-01T04:47:00Z",
+    "cat": "research",
+    "title": "Anthropic, Claude’un kafes tabanlı kuantum sonrası şifrelemeye karşı bulduğu kuramsal saldırıyı yayımladı",
+    "summary": "Anthropic, henüz yayınlanmamış bir Claude modelinin ürettiği dört matematik makalesini paylaştı. Çalışma, ML-KEM ve ML-DSA gibi standartların dayandığı yapılandırılmış kafeslere karşı kuramsal bir kuantum algoritması öneriyor; ancak saldırı çok büyük anahtar boyutlarında işe yaradığı için bugünkü standartlar güvenli kabul ediliyor.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+  },
+  {
+    "id": "2026-11-30-mistral-clipstral-multimodal-embed",
+    "date": "2026-11-30",
+    "added": "2026-11-30T20:47:37Z",
+    "cat": "model",
+    "title": "Mistral, görsel ve video aramaya yönelik açık ağırlıklı Clipstral modelini yayınladı",
+    "summary": "Mistral, resmi adı Mistral Multimodal Embed olan 1,2 milyar parametreli Clipstral’ı açık ağırlıklı olarak yayımladı. Model görselleri, videoları ve çok dilli metni aynı vektör uzayına yerleştiriyor; şirkete göre 4 milyar parametreye kadarki açık modeller arasında en iyi görsel ve video erişim başarımını sunuyor.",
+    "source": "Mistral AI (X)",
+    "url": "https://x.com/MistralAI/status/2127405079850271079"
+  },
+  {
+    "id": "2026-11-30-anthropic-delays-next-model-pause",
+    "date": "2026-11-30",
+    "added": "2026-11-30T16:48:16Z",
+    "cat": "model",
+    "title": "Anthropic yeni öncü modellerinin çıkışını durdurdu, sonraki modelin eğitimini erteledi",
+    "summary": "Dario Amodei’nin yazısına göre Anthropic, kötüye kullanım sınıflandırıcıları yeterli olana dek yeni öncü modellerin genel kullanıma açılmasını askıya aldı ve sonraki modelin ön eğitimini en az altı hafta, Ocak’a kaydırdı. Şirket 100’ü aşkın çalışanı güvenliğe kaydırıyor ve öncü yapay zekâ için yasal hız sınırları öneriyor.",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "top": true
+  },
+  {
     "id": "2026-11-28-deepseek-v4-pro-loss-of-control-evaluation",
     "date": "2026-11-28",
     "added": "2026-11-29T14:47:37Z",
