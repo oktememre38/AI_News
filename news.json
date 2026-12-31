@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-31T18:47:22Z",
+  "checked": "2026-12-31T20:52:56Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2436,6 +2436,26 @@
       "summary": "Elon Musk, SpaceX’in yapay zekâ biriminin yeni modeli Grok 5’i geri bildirim için az sayıda kullanıcıya açtı. Musk, modelin bazı Tesla ve SpaceX mühendislik testlerinde yayımlanmış tüm öncü modelleri geçtiğini söyledi; ancak skor paylaşılmadı, genel çıkış tarihi de verilmedi ve API kataloğunda hâlâ Grok 4.7 var.",
       "source": "The Defiant",
       "url": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users"
+    },
+    {
+      "id": "2026-12-30-anthropic-opus-5-6-zdr-limit",
+      "date": "2026-12-30",
+      "added": "2026-12-31T20:52:56Z",
+      "cat": "model",
+      "title": "Anthropic, Claude Opus 5.6 için sıfır veri saklama anlaşmalı müşterilerde de 30 günlük kayıt tutacak",
+      "summary": "Anthropic, Opus 5.6’da istem ve yanıtları, sıfır veri saklama (ZDR) sözleşmesi olan API ve kurumsal müşteriler için de varsayılan olarak 30 gün saklayacak. Şirket bunu toplu jailbreak denemeleri ve devlet destekli casusluk gibi tehditleri yakalamak için gerekli gördüğünü, verileri eğitimde kullanmadığını söylüyor. Opus 5.5 muaf; bazı kurumsal müşteriler 5.5’e dönmeyi düşünebilir.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+    },
+    {
+      "id": "2026-12-30-spacex-grok-trained-on-claude",
+      "date": "2026-12-30",
+      "added": "2026-12-31T20:52:56Z",
+      "cat": "model",
+      "title": "NYT: SpaceX mühendisleri bir yılı aşkın süre Grok’u Claude yanıtlarıyla eğitti",
+      "summary": "New York Times’ın haberine göre SpaceX ekipleri Grok’u geliştirirken Claude’un yanıtlarını karşılaştırma ve zaman zaman eğitim verisi olarak kullandı; bu, Anthropic’in şartlarına aykırı. Erişim kesilince kişisel hesaplar ve üçüncü taraf sağlayıcılar kullanılmış, projeler sonradan kapatılmış.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
     }
   ]
 }
