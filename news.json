@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-31T04:46:33Z",
+  "checked": "2026-12-31T06:48:08Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2426,6 +2426,16 @@
       "summary": "Qwen ekibi, metinden görsele ve çok turlu görsel düzenleme yapan Qwen-Image-3.5’i çıkardı. Model 10 referans görsele ve şeffaf (RGBA) çıktıya destek veriyor; yalnızca Alibaba Cloud üzerinden, ağırlıkları kapalı sunuluyor.",
       "source": "MarkTechPost",
       "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+    },
+    {
+      "id": "2026-12-31-grok-5-limited-beta",
+      "date": "2026-12-31",
+      "added": "2026-12-31T06:48:08Z",
+      "cat": "model",
+      "title": "Musk, Grok 5’in sınırlı bir kullanıcı grubuna beta olarak açıldığını duyurdu",
+      "summary": "Elon Musk, SpaceX’in yapay zekâ biriminin yeni modeli Grok 5’i geri bildirim için az sayıda kullanıcıya açtı. Musk, modelin bazı Tesla ve SpaceX mühendislik testlerinde yayımlanmış tüm öncü modelleri geçtiğini söyledi; ancak skor paylaşılmadı, genel çıkış tarihi de verilmedi ve API kataloğunda hâlâ Grok 4.7 var.",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users"
     }
   ]
 }
