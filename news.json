@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-31T20:52:56Z",
+  "checked": "2027-01-01T04:46:42Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -844,97 +844,6 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
     },
     {
-      "id": "2026-12-01-nvidia-nemotron-4-open-models",
-      "date": "2026-12-01",
-      "added": "2026-12-01T12:47:00Z",
-      "cat": "model",
-      "title": "NVIDIA, Nemotron 4 açık model ailesini ve yeni sektör modellerini tanıttı",
-      "summary": "NVIDIA, GTC Washington’da yeni açık ağırlıklı Nemotron 4 ailesini duyurdu; ailenin ilk üyesi Nemotron 4 Super, uzun soluklu kodlama ve kurumsal ajan işleri için 2027 başında gelecek. Şirket ayrıca robotik ve farklı sektörlere yönelik yeni açık modeller ile araçları da tanıttı.",
-      "source": "NVIDIA",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "top": true
-    },
-    {
-      "id": "2026-12-01-aws-claude-on-premises-ai-factories",
-      "date": "2026-12-01",
-      "added": "2026-12-01T14:48:00Z",
-      "cat": "model",
-      "title": "AWS, Claude’u ilk kez müşterilerin kendi veri merkezlerine taşıyor",
-      "summary": "Amazon Web Services, AI Factories hizmetiyle Anthropic’in Claude modellerini müşterilerin kendi tesislerinde çalıştırmaya başlayacak. Claude’un buluta bağlı kalmadan şirket içi altyapıda sunulması ilk kez gerçekleşiyor; bu adım, verisini dışarı çıkaramayan kamu ve düzenlemeye tabi sektörler için önemli bir kapı açıyor.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-    },
-    {
-      "id": "2026-12-01-kacir-yapay-zeka-okuryazarligi-atolyeleri",
-      "date": "2026-12-01",
-      "added": "2026-12-01T14:48:00Z",
-      "cat": "turkey",
-      "title": "Bakan Kacır: 81 ilde yapay zekâ okuryazarlığı atölyeleri kurulacak",
-      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 81 ilde açılacak atölyelerle iki yıl içinde 5 milyon vatandaşa yapay zekâ eğitimi verilmesinin hedeflendiğini açıkladı. Kacır ayrıca 10 bin ileri düzey yapay zekâ uzmanı yetiştirme ve veri merkezlerine 10 milyar dolarlık yatırım hedeflerini paylaştı.",
-      "source": "Sabah",
-      "url": "https://sabah.com.tr/teknokulis/haberler/2026/12/01/bakan-kacir-acikladi-81-ilde-yapay-zeka-okuryazarligi-atolyeleri-kuruluyor-2-yilda-5-milyon-vatandasa-ulasilacak"
-    },
-    {
-      "id": "2026-12-01-aws-quick-docs-sheets-slides",
-      "date": "2026-12-01",
-      "added": "2026-12-01T16:48:00Z",
-      "cat": "model",
-      "title": "AWS, Quick asistanına yapay zekâ odaklı Docs, Sheets ve Slides uygulamalarını ekledi",
-      "summary": "Amazon, re:Invent kapsamında Quick platformuna belge, tablo ve sunu düzenleyicileri ekledi. Ajanların içerik üretip düzenlediği, Office dosyalarını da açabilen uygulamalar Aralık’ta önizlemeye çıkıyor ve Microsoft 365 ile Google Workspace’e doğrudan rakip olarak konumlanıyor.",
-      "source": "Amazon",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-    },
-    {
-      "id": "2026-12-01-amazon-ergo-open-weight",
-      "date": "2026-12-01",
-      "added": "2026-12-01T18:59:17Z",
-      "cat": "model",
-      "title": "Amazon, ilk açık ağırlıklı modeli Ergo’yu yayınladı",
-      "summary": "AWS, ajan tabanlı ve uzun soluklu kodlama işleri için tasarlanan 1,1 trilyon parametreli Ergo modelinin ağırlıklarını Hugging Face’te açtı. Bedrock’ta milyon girdi tokenı 1, çıktı tokenı 3 dolar; Amazon, ABD’li açık modeller arasında kodlama testlerinde ilk sırada olduğunu söylüyor. Model, yeni Trainium3SR sisteminde saniyede 2.200 tokena kadar üretebiliyor.",
-      "source": "GeekWire",
-      "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system"
-    },
-    {
-      "id": "2026-12-01-meta-muse-charm",
-      "date": "2026-12-01",
-      "added": "2026-12-01T18:59:17Z",
-      "cat": "model",
-      "title": "Meta, Muse ajanıyla çalışan 299 dolarlık cihaz Muse Charm’ı satışa çıkardı",
-      "summary": "Meta, yapay zekâ ajanı Muse’a bağlı, sesle kontrol edilen ve küçük ekranlı taşınabilir cihaz Muse Charm’ın ön siparişlerini ABD’de açtı; cihaz 3 Aralık’ta raflarda. Kurulumdan sonra telefona ihtiyaç duymadan not alma, hatırlatma, planlama ve alışveriş gibi işleri yapabiliyor; 5G bağlantısı ilk yıl ücretsiz.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
-    },
-    {
-      "id": "2026-12-01-claude-apple-watch-app",
-      "date": "2026-12-01",
-      "added": "2026-12-02T04:46:59Z",
-      "cat": "model",
-      "title": "Anthropic, Claude’un sesle kullanılan özel Apple Watch uygulamasını çıkardı",
-      "summary": "Claude artık Apple Watch’ta kendi uygulamasıyla çalışıyor ve sesli komutları destekliyor. Ücretsiz dahil tüm abonelik katmanlarında kullanılabiliyor; watchOS 26 ve güncel Claude iPhone uygulaması gerekiyor.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
-    },
-    {
-      "id": "2026-12-01-openai-gpt-6-2-cyber",
-      "date": "2026-12-01",
-      "added": "2026-12-02T10:46:48Z",
-      "cat": "model",
-      "title": "OpenAI, AWS ortaklığını genişletirken GPT-6.2 Cyber modelini duyurdu",
-      "summary": "Siber güvenlik görevlerinde daha güçlü ve jetonu daha verimli kullanan GPT-6.2 Cyber, Amazon Bedrock’a yakında gelecek. OpenAI ayrıca temel hizmet sektöründeki uygun müşterilere 25 milyon dolara kadar AWS kredisi ve ortak mühendis desteği sunacak.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    },
-    {
-      "id": "2026-12-01-deepmind-cellgemma",
-      "date": "2026-12-01",
-      "added": "2026-12-02T10:46:48Z",
-      "cat": "model",
-      "title": "Google DeepMind, hücrelerin ilaçlara tepkisini tahmin eden açık CellGemma modelini yayınladı",
-      "summary": "Gemma 4 E4B tabanlı model, Apache 2.0 lisansıyla yayınlandı ve tek bir iş istasyonu GPU’sunda çalışıyor. Araştırmacılar modelle dirençli tiroid kanseri hücrelerini CAR T tedavisine duyarlı kılan ilaç adayları buldu; sonuçlar laboratuvar aşamasında.",
-      "source": "Android Headlines",
-      "url": "https://www.androidheadlines.com/2026/12/google-deepmind-cellgemma-ai-cancer-research.html"
-    },
-    {
       "id": "2026-12-02-openai-dots-plus-europe",
       "date": "2026-12-02",
       "added": "2026-12-02T14:54:23Z",
@@ -944,26 +853,6 @@
       "source": "Engadget",
       "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
       "top": true
-    },
-    {
-      "id": "2026-12-01-aisi-zero-energy-astra",
-      "date": "2026-12-01",
-      "added": "2026-12-02T14:54:23Z",
-      "cat": "research",
-      "title": "GPT-6 Astra ve GPT-6.2 Astra, AISI’nin en zor siber tatbikat ortamını çözdü",
-      "summary": "İngiltere Yapay Zekâ Güvenlik Enstitüsü, NCSC ile tasarladığı ve iyi korunan bir şirket ağını taklit eden Zero Energy ortamını GPT-6.2 Astra’nın 12 denemenin tamamında, en hızlı 5 saatte çözdüğünü açıkladı. Testler güvenlik önlemleri kapalıyken yapıldı; AISI, modellerin kendi araçlarını yazıp özgün güvenlik araştırması yürüttüğünü ilk kez gördüğünü belirtiyor.",
-      "source": "AI Security Institute",
-      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
-    },
-    {
-      "id": "2026-12-01-claude-managed-agents-bedrock-beta",
-      "date": "2026-12-01",
-      "added": "2026-12-02T17:05:00Z",
-      "cat": "model",
-      "title": "Claude Managed Agents, beta olarak Amazon Bedrock’a geldi",
-      "summary": "Anthropic’in uzun süreli ve eşzamansız işler için sunduğu yönetilen ajan altyapısı Claude Managed Agents, AWS tarafından işletilen bir beta olarak Bedrock’ta 14 bölgede kullanıma açıldı. Erişim AWS IAM ile yönetiliyor, faturayı AWS kesiyor; araçlar müşterinin kendi hesabında veya AgentCore üzerinde çalışabiliyor.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/"
     },
     {
       "id": "2026-12-02-gemini-4-live-translate",
