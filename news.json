@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2027-01-01T04:46:42Z",
+  "checked": "2027-01-01T06:46:36Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2345,6 +2345,26 @@
       "summary": "New York Times’ın haberine göre SpaceX ekipleri Grok’u geliştirirken Claude’un yanıtlarını karşılaştırma ve zaman zaman eğitim verisi olarak kullandı; bu, Anthropic’in şartlarına aykırı. Erişim kesilince kişisel hesaplar ve üçüncü taraf sağlayıcılar kullanılmış, projeler sonradan kapatılmış.",
       "source": "The Decoder",
       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    },
+    {
+      "id": "2026-12-31-gemini-flash-price-doubles",
+      "date": "2026-12-31",
+      "added": "2027-01-01T06:46:36Z",
+      "cat": "model",
+      "title": "Google, Gemini 3.8 ve 3.6 Flash API fiyatlarını 1 Ocak’ta iki katına çıkardı",
+      "summary": "Google, tanıtım dönemi indirimi bitince Gemini 3.8 Flash ve 3.6 Flash için girdi fiyatını milyon token başına 1,50 dolara çıkardı. Toplu işlem ve önbellek indirimleri sürüyor; yoğun kullanan geliştiricilerin aylık faturası ciddi artabilir.",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/gemini-flash-price-doubles/"
+    },
+    {
+      "id": "2026-12-31-china-telecom-xing41-flash",
+      "date": "2026-12-31",
+      "added": "2027-01-01T06:46:36Z",
+      "cat": "model",
+      "title": "China Telecom, Huawei Ascend çipleriyle eğitilen 285 milyar parametreli Xing4.1-Flash’ı açtı",
+      "summary": "China Telecom’un XingChen laboratuvarı, 17 milyar parametresi etkin çalışan ve 1 milyon token bağlamlı Xing4.1-Flash modelini Apache 2.0 lisansıyla yayınladı. Model 8.192 Ascend 910C çipinde eğitildi; kodlama ve ajan testlerindeki sonuçlar şirketin kendi ölçümü.",
+      "source": "Pandaily",
+      "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
     }
   ]
 }
