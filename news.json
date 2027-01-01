@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2027-01-01T16:52:40Z",
+  "checked": "2027-01-01T18:46:42Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2397,6 +2397,17 @@
       "summary": "Dört kişilik ekibin yaklaşık 7,5 milyon dolarlık hesaplamayla eğittiği, 52,8 milyar aktif parametreli ve 1 milyon bağlamlı ön eğitim modeli Hugging Face’te ticari kullanıma açık lisansla yayınlandı. Şirketin kendi ölçümleri DeepSeek-V4-Pro-Base’i geçtiğini söylüyor; bağımsız doğrulama yok.",
       "source": "MLQ.ai",
       "url": "https://mlq.ai/news/river-ai-debuts-266t-parameter-river-1-base-with-504x-sparsity-and-1m-context/"
+    },
+    {
+      "id": "2027-01-01-openai-55-math-papers",
+      "date": "2027-01-01",
+      "added": "2027-01-01T18:46:42Z",
+      "cat": "research",
+      "title": "OpenAI, yılbaşı arifesinde yayımlanmamış modelinin yazdığı 55 matematik makalesini açtı; kozmik sansür çürütme iddiası öne çıktı",
+      "summary": "OpenAI, GitHub’da kara delik, akışkan ve sayı teorisi konularında 55 makale yayımladı. Bunlardan biri, Hawking’le yapılan 1997 bahsini etkileyebilecek bir “çıplak tekillik” iddiası taşıyor. Makaleler hakemli değil, bağımsız doğrulama henüz yok; Lean kanıtı yalnızca 27’sinde var.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openais-gravity-proof-may-settle-a-1997-bet-against-stephen-hawking",
+      "top": true
     }
   ]
 }
