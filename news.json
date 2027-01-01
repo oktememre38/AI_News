@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2027-01-01T06:46:36Z",
+  "checked": "2027-01-01T08:46:37Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -2365,6 +2365,38 @@
       "summary": "China Telecom’un XingChen laboratuvarı, 17 milyar parametresi etkin çalışan ve 1 milyon token bağlamlı Xing4.1-Flash modelini Apache 2.0 lisansıyla yayınladı. Model 8.192 Ascend 910C çipinde eğitildi; kodlama ve ajan testlerindeki sonuçlar şirketin kendi ölçümü.",
       "source": "Pandaily",
       "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
+    },
+    {
+      "id": "2026-12-31-anthropic-sift-data-sharing-audit",
+      "date": "2026-12-31",
+      "added": "2027-01-01T08:46:37Z",
+      "cat": "model",
+      "title": "Anthropic, Claude sohbet başlıklarını yanlışlıkla dolandırıcılık tespit firması Sift’e gönderdiğini kabul edip denetim başlattı",
+      "summary": "Şirket, Haziran 2024’ten beri web ve masaüstünde sohbet, proje ve artifact başlıklarının Sift’e gittiğini, tüm konuşmaların paylaşılmadığını söyledi. CTO özür diledi; tüm tedarikçi ilişkileri ve kendi veri toplama pratikleri denetlenecek, gizlilik ilkeleri yayımlanacak.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "top": true
+    },
+    {
+      "id": "2026-12-31-chatgpt-desktop-code-diff-upload",
+      "date": "2026-12-31",
+      "added": "2027-01-01T08:46:37Z",
+      "cat": "model",
+      "title": "ChatGPT Desktop, gizlilik ayarları kapalıyken bile yerel kod farklarını OpenAI’a gönderiyormuş; OpenAI hatayı kabul etti",
+      "summary": "Mooth adlı araştırmacılar uygulamanın, eğitim ve analitik kapalıyken bile .env dahil çalışma klasörü farklarını analitik uç noktasına yüklediğini gösterdi. OpenAI hatayı Haziran–Aralık dönemi için doğruladı ve verinin kullanılmadığını söyledi; geliştiricilere sırları yenilemeleri öneriliyor.",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/",
+      "top": true
+    },
+    {
+      "id": "2026-12-31-river-1-base-open-weight",
+      "date": "2026-12-31",
+      "added": "2027-01-01T08:46:37Z",
+      "cat": "model",
+      "title": "River AI, 2,66 trilyon parametreli açık ağırlıklı River-1-Base modelini yayınladı",
+      "summary": "Dört kişilik ekibin yaklaşık 7,5 milyon dolarlık hesaplamayla eğittiği, 52,8 milyar aktif parametreli ve 1 milyon bağlamlı ön eğitim modeli Hugging Face’te ticari kullanıma açık lisansla yayınlandı. Şirketin kendi ölçümleri DeepSeek-V4-Pro-Base’i geçtiğini söylüyor; bağımsız doğrulama yok.",
+      "source": "MLQ.ai",
+      "url": "https://mlq.ai/news/river-ai-debuts-266t-parameter-river-1-base-with-504x-sparsity-and-1m-context/"
     }
   ]
 }
