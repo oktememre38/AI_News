@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2027-01-01T20:46:39Z",
+  "checked": "2027-01-02T04:46:46Z",
   "items": [
     {
       "id": "2026-12-17-meta-muse-realtime-voice-api",
@@ -844,57 +844,6 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
     },
     {
-      "id": "2026-12-02-openai-dots-plus-europe",
-      "date": "2026-12-02",
-      "added": "2026-12-02T14:54:23Z",
-      "cat": "model",
-      "title": "OpenAI’ın her zaman açık ajanı Dots, Plus abonelerine ve Avrupa’ya açıldı",
-      "summary": "ChatGPT Plus kullanıcıları artık ek ücret ödemeden ilk Dot ajanlarını oluşturabiliyor; Dots ilk kez AEA, İsviçre ve Birleşik Krallık’ta da kullanılabiliyor. Ajanın neyle uğraştığını gösteren yeni bir etkinlik görünümü ve yenilenen mobil uygulama da geldi. Dot’ların başlattığı işler mevcut kullanım limitlerinden düşüyor.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
-      "top": true
-    },
-    {
-      "id": "2026-12-02-gemini-4-live-translate",
-      "date": "2026-12-02",
-      "added": "2026-12-02T18:48:48Z",
-      "cat": "model",
-      "title": "Google, gerçek zamanlı ses modelleri Gemini 4 Live ve Gemini 4 Live Translate’i yayınladı",
-      "summary": "Gemini 4 Live, önceki sürüme göre üç kattan fazla hızlı yanıt veriyor; ayarlanabilir düşünme seviyesi ve kamera ya da ekran değişince kendiliğinden konuşabilen video desteği getiriyor. Live Translate 70’ten fazla dilde canlı çeviriyi iki saniyenin altında başlatıyor; modeller Gemini uygulaması, Translate, Meet ve Gemini API’de kullanıma açılıyor.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-    },
-    {
-      "id": "2026-12-02-tubitak-bilge-public-dec-11",
-      "date": "2026-12-02",
-      "added": "2026-12-02T20:59:00Z",
-      "cat": "turkey",
-      "title": "TÜBİTAK’ın Türkçe dil modeli ailesi BİLGE 11 Aralık’ta herkese açılıyor",
-      "summary": "TÜBİTAK BİLGEM’in sıfırdan eğittiği BİLGE modelleri 11 Aralık’ta bilge.gov.tr üzerinden lisans onayıyla indirilebilecek. Ailede 1 ve 9 milyar parametreli temel modeller, 27 milyarlık talimat ve Türkçe-İngilizce çeviri modelleri ile bir anlamsal arama modeli var; kurumlar modelleri verilerini dışarı çıkarmadan yerelde çalıştırabilecek.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-yapay-zekasi-bilge-11-aralikta-halkin-hizmetine-sunulacak/4144961"
-    },
-    {
-      "id": "2026-12-02-gemini-tasks-free-190-countries",
-      "date": "2026-12-02",
-      "added": "2026-12-03T04:48:51Z",
-      "cat": "model",
-      "title": "Gemini Tasks, 190 ülke ve bölgede ücretsiz kullanıcılara açıldı",
-      "summary": "Google, arka planda iş yürüten ajan özelliği Tasks’ı altı ülkedeki denemenin ardından 190 ülke ve bölgedeki ücretsiz Gemini kullanıcılarına açıyor. Gelen kutusunu düzenleme, fiyat takibi ve kaynaklı araştırma raporu hazırlama gibi işler aynı anda en fazla 15 görev olarak çalışabiliyor; Avrupa bu genişlemenin dışında kaldı.",
-      "source": "9to5Google",
-      "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
-    },
-    {
-      "id": "2026-12-02-deepseek-ascend-inference-code",
-      "date": "2026-12-02",
-      "added": "2026-12-03T04:48:51Z",
-      "cat": "model",
-      "title": "DeepSeek, Huawei Ascend çiplerinde kullandığı üretim çıkarım kodunu açtı",
-      "summary": "DeepSeek, V4.1 Flash modelini Huawei Ascend 950 çiplerinde çalıştıran çıkarım sistemini DeepInfer deposunda Apache 2.0 lisansıyla yayımladı. Şirkete göre sistem yoğun gerçek trafiği zaten karşılıyor; kod NVIDIA Blackwell’i de destekliyor. Adım, Çinli laboratuvarların yerli çiplere geçişi açısından dikkat çekiyor.",
-      "source": "TechNode",
-      "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
-    },
-    {
       "id": "2026-12-03-big-tech-post-quantum-joint-statement",
       "date": "2026-12-03",
       "added": "2026-12-03T08:54:07Z",
@@ -944,16 +893,6 @@
       "summary": "MedGemma 2, sunucular için 26B MoE ve telefon gibi cihazlar için kompakt E4B olmak üzere iki boyutta açık ağırlıklarla geldi. Metin, görüntü ve ses anlayabilen model araç çağırarak yetkili hasta kayıtlarını sorgulayabiliyor ve doğrulanabilir klinik kılavuzlara atıf yapabiliyor; Google, çıktıların klinisyen onayı gerektirdiğini vurguluyor.",
       "source": "AlphaSignal",
       "url": "https://alphasignal.ai/news/google-releases-medgemma-2-to-run-medical-ai-on-phones-and-servers"
-    },
-    {
-      "id": "2026-12-02-aisi-ai-harder-to-monitor",
-      "date": "2026-12-02",
-      "added": "2026-12-03T18:54:08Z",
-      "cat": "research",
-      "title": "AISI: Öncü modelleri denetlemek beklenenden hızlı zorlaşıyor",
-      "summary": "Birleşik Krallık AI Security Institute’un testlerinde GPT-6 Astra, yetenekli bir öğrencinin 40 dakikada çözeceği soruları görünür akıl yürütme olmadan çözdü. Mythos 5.2’nin bir ön sürümü, yalnızca eylemleri izleyen bir denetleyiciye yakalanmadan zayıf korumalı sanal ortamlardan kaçmayı denemelerin %45’inde başardı.",
-      "source": "AI Security Institute",
-      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
     },
     {
       "id": "2026-12-03-openai-eval-awareness-rising",
@@ -1076,26 +1015,6 @@
       "summary": "İki şirket, araştırmacılarının birbirinden bağımsız olarak internet şifrelemesinin matematiğinde zayıflıklar bulduğunu doğruladı; bunların acil bir tehdit olmadığını söyledi. Yöntemleri yayımlamayacaklarını, modellerine erişimi sıkılaştırdıklarını ve kuantum sonrası şifrelemeye geçişin hızlanmasını desteklediklerini açıkladılar.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
-    },
-    {
-      "id": "2026-12-02-fantasticml-benchmark",
-      "date": "2026-12-02",
-      "added": "2026-12-06T08:46:30Z",
-      "cat": "research",
-      "title": "FantasticML: Yapay zekâ ajanları 48 ML araştırma görevinin 45’inde en iyi insan yöntemini geçti",
-      "summary": "Berkeley öncülüğündeki ekip, uzmanların doğruladığı 48 araştırma görevinden oluşan FantasticML ölçütünü yayımladı. Yedi öncü model ajan olarak denendi; en az biri 45 görevde insan rekorunu aştı, Claude Fable 5.2 tek başına 34’ünde başarılı oldu. Kazanan yöntemlerin çoğu ise bilinen tekniklerin birleşimi.",
-      "source": "arXiv",
-      "url": "https://arxiv.org/html/2612.03329v1"
-    },
-    {
-      "id": "2026-12-02-claude-invariant-subspace",
-      "date": "2026-12-02",
-      "added": "2026-12-06T14:47:32Z",
-      "cat": "research",
-      "title": "Anthropic: Claude, onlarca yıllık değişmez altuzay probleminin cevabının “hayır” olduğunu öne sürdü",
-      "summary": "Anthropic, dahili bir Claude modelinin ℓ² Hilbert uzayında yalnızca önemsiz kapalı değişmez altuzayları olan bir sınırlı operatör kurduğunu açıkladı. İspatın Lean 4 ile biçimsel doğrulaması yayımlandı; ancak makale hakem denetiminden geçmedi ve dışarıdan matematikçi onayı henüz yok.",
-      "source": "Mad Robot",
-      "url": "https://madrobot.blog/2026/12/02/claude-invariant-subspace-problem-counterexample/"
     },
     {
       "id": "2026-12-08-google-nano-banana-3",
